@@ -60,10 +60,10 @@ Austin Peay,,,,,3
 ,Austin Peay,11,10,2026,1
 ,Austin Peay,11,17,2026,1
 ,Austin Peay,12,28,2026,0
-Ball State,,,,,2
+Ball State,,,,,1
 ,Ball State,12,1,2030,0
 ,Ball State,12,1,2030,0
-,Ball State,11,23,2026,1
+,Ball State,11,23,2026,0
 ,Ball State,11,9,2026,1
 Baylor,,,,,0
 ,Baylor,12,1,2030,0
@@ -105,9 +105,9 @@ Bryant,,,,,1
 ,Bryant,11,20,2026,1
 Bucknell,,,,,0
 ,Bucknell,12,1,2030,0
-Buffalo,,,,,2
+Buffalo,,,,,1
 ,Buffalo,12,1,2030,0
-,Buffalo,11,23,2026,1
+,Buffalo,11,23,2026,0
 ,Buffalo,11,9,2026,1
 Butler,,,,,0
 ,Butler,12,1,2030,0
@@ -241,24 +241,24 @@ East Carolina,,,,,0
 ,East Carolina,12,1,2030,0
 ,East Carolina,12,1,2030,0
 ,East Carolina,11,26,2026,0
-East Tennessee State,,,,,2
+East Tennessee State,,,,,1
 ,East Tennessee State,12,1,2030,0
 ,East Tennessee State,12,1,2030,0
-,East Tennessee State,11,23,2026,1
+,East Tennessee State,11,23,2026,0
 ,East Tennessee State,11,5,2026,1
-East Texas A&M,,,,,1
+East Texas A&M,,,,,0
 ,East Texas A&M,12,1,2030,0
-,East Texas A&M,11,24,2026,1
-Eastern Illinois,,,,,2
+,East Texas A&M,11,24,2026,0
+Eastern Illinois,,,,,1
 ,Eastern Illinois,12,1,2030,0
 ,Eastern Illinois,12,1,2030,0
-,Eastern Illinois,11,23,2026,1
+,Eastern Illinois,11,23,2026,0
 ,Eastern Illinois,11,11,2026,1
-Eastern Kentucky,,,,,4
+Eastern Kentucky,,,,,3
 ,Eastern Kentucky,12,1,2030,0
 ,Eastern Kentucky,12,1,2030,0
 ,Eastern Kentucky,12,1,2030,0
-,Eastern Kentucky,11,22,2026,1
+,Eastern Kentucky,11,22,2026,0
 ,Eastern Kentucky,11,13,2026,1
 ,Eastern Kentucky,11,6,2026,1
 ,Eastern Kentucky,11,2,2026,1
@@ -335,10 +335,10 @@ Georgia Tech,,,,,0
 ,Georgia Tech,12,1,2030,0
 Gonzaga,,,,,0
 ,Gonzaga,12,1,2030,0
-Grambling State,,,,,1
+Grambling State,,,,,0
 ,Grambling State,12,1,2030,0
 ,Grambling State,12,1,2030,0
-,Grambling State,11,23,2026,1
+,Grambling State,11,23,2026,0
 Grand Canyon,,,,,0
 ,Grand Canyon,12,1,2030,0
 Green Bay,,,,,2
@@ -375,12 +375,12 @@ Houston Christian,,,,,2
 ,Houston Christian,12,1,2030,0
 ,Houston Christian,11,13,2026,1
 ,Houston Christian,11,3,2026,1
-Howard,,,,,1
+Howard,,,,,0
 ,Howard,12,1,2030,0
-,Howard,11,23,2026,1
-Idaho,,,,,3
+,Howard,11,23,2026,0
+Idaho,,,,,2
 ,Idaho,12,1,2030,0
-,Idaho,11,23,2026,1
+,Idaho,11,23,2026,0
 ,Idaho,11,8,2026,1
 ,Idaho,11,2,2026,1
 Idaho State,,,,,0
@@ -446,9 +446,9 @@ Kent State,,,,,1
 ,Kent State,11,6,2026,1
 Kentucky,,,,,0
 ,Kentucky,12,1,2030,0
-La Salle,,,,,1
+La Salle,,,,,0
 ,La Salle,12,1,2030,0
-,La Salle,11,23,2026,1
+,La Salle,11,23,2026,0
 Lafayette,,,,,2
 ,Lafayette,12,1,2030,0
 ,Lafayette,11,10,2026,1
@@ -458,9 +458,9 @@ Lamar,,,,,2
 ,Lamar,12,1,2030,0
 ,Lamar,11,11,2026,1
 ,Lamar,11,2,2026,1
-Le Moyne,,,,,2
+Le Moyne,,,,,1
 ,Le Moyne,12,1,2030,0
-,Le Moyne,11,23,2026,1
+,Le Moyne,11,23,2026,0
 ,Le Moyne,11,9,2026,1
 Lehigh,,,,,1
 ,Lehigh,12,1,2030,0
@@ -475,13 +475,13 @@ Lindenwood,,,,,2
 ,Lindenwood,12,1,2030,0
 ,Lindenwood,11,6,2026,1
 ,Lindenwood,11,5,2026,1
-Lipscomb,,,,,1
+Lipscomb,,,,,0
 ,Lipscomb,12,1,2030,0
-,Lipscomb,11,22,2026,1
-Little Rock,,,,,1
+,Lipscomb,11,22,2026,0
+Little Rock,,,,,0
 ,Little Rock,12,1,2030,0
 ,Little Rock,11,26,2026,0
-,Little Rock,11,24,2026,1
+,Little Rock,11,24,2026,0
 LIU,,,,,0
 ,LIU,12,1,2030,0
 Long Beach State,,,,,0
@@ -490,9 +490,9 @@ Longwood,,,,,2
 ,Longwood,12,1,2030,0
 ,Longwood,11,10,2026,1
 ,Longwood,11,2,2026,1
-Louisiana,,,,,2
+Louisiana,,,,,1
 ,Louisiana,12,1,2030,0
-,Louisiana,11,24,2026,1
+,Louisiana,11,24,2026,0
 ,Louisiana,11,9,2026,1
 Louisiana Monroe,,,,,2
 ,Louisiana Monroe,12,1,2030,0
@@ -548,9 +548,9 @@ Memphis,,,,,0
 Mercer,,,,,0
 ,Mercer,12,1,2030,0
 ,Mercer,12,1,2030,0
-Mercyhurst,,,,,2
+Mercyhurst,,,,,1
 ,Mercyhurst,12,1,2030,0
-,Mercyhurst,11,24,2026,1
+,Mercyhurst,11,24,2026,0
 ,Mercyhurst,11,6,2026,1
 Merrimack,,,,,0
 ,Merrimack,12,1,2030,0
@@ -586,10 +586,10 @@ Missouri State,,,,,2
 ,Missouri State,11,3,2026,1
 Monmouth,,,,,0
 ,Monmouth,12,1,2030,0
-Montana,,,,,2
+Montana,,,,,1
 ,Montana,12,1,2030,0
 ,Montana,12,1,2030,0
-,Montana,11,23,2026,1
+,Montana,11,23,2026,0
 ,Montana,11,4,2026,1
 Montana State,,,,,0
 ,Montana State,12,1,2030,0
@@ -612,9 +612,9 @@ Murray State,,,,,0
 ,Murray State,12,1,2030,0
 N.C. State,,,,,0
 ,N.C. State,12,1,2030,0
-Navy,,,,,2
+Navy,,,,,1
 ,Navy,12,1,2030,0
-,Navy,11,24,2026,1
+,Navy,11,24,2026,0
 ,Navy,11,8,2026,1
 Nebraska,,,,,0
 ,Nebraska,12,1,2030,0
@@ -665,18 +665,18 @@ North Carolina A&T,,,,,2
 ,North Carolina A&T,12,1,2030,0
 ,North Carolina A&T,11,14,2026,1
 ,North Carolina A&T,11,3,2026,1
-North Carolina Central,,,,,2
+North Carolina Central,,,,,1
 ,North Carolina Central,12,1,2030,0
 ,North Carolina Central,12,1,2030,0
-,North Carolina Central,11,23,2026,1
+,North Carolina Central,11,23,2026,0
 ,North Carolina Central,11,16,2026,1
 North Dakota,,,,,1
 ,North Dakota,12,1,2030,0
 ,North Dakota,11,19,2026,1
-North Dakota State,,,,,2
+North Dakota State,,,,,1
 ,North Dakota State,12,1,2030,0
 ,North Dakota State,12,1,2030,0
-,North Dakota State,11,23,2026,1
+,North Dakota State,11,23,2026,0
 ,North Dakota State,11,2,2026,1
 North Florida,,,,,1
 ,North Florida,12,1,2030,0
@@ -773,10 +773,10 @@ Prairie View A&M,,,,,2
 ,Prairie View A&M,12,1,2030,0
 ,Prairie View A&M,11,5,2026,1
 ,Prairie View A&M,11,2,2026,1
-Presbyterian,,,,,1
+Presbyterian,,,,,0
 ,Presbyterian,12,1,2030,0
 ,Presbyterian,12,1,2030,0
-,Presbyterian,11,24,2026,1
+,Presbyterian,11,24,2026,0
 Princeton,,,,,1
 ,Princeton,12,1,2030,0
 ,Princeton,11,2,2026,1
@@ -791,10 +791,10 @@ Purdue Fort Wayne,,,,,2
 ,Purdue Fort Wayne,11,6,2026,1
 Queens,,,,,0
 ,Queens,12,1,2030,0
-Quinnipiac,,,,,1
+Quinnipiac,,,,,0
 ,Quinnipiac,12,1,2030,0
 ,Quinnipiac,12,1,2030,0
-,Quinnipiac,11,24,2026,1
+,Quinnipiac,11,24,2026,0
 Radford,,,,,1
 ,Radford,12,1,2030,0
 ,Radford,11,14,2026,1
@@ -831,10 +831,10 @@ Saint Josephs,,,,,0
 Saint Louis,,,,,0
 ,Saint Louis,12,1,2030,0
 ,Saint Louis,12,1,2030,0
-Saint Marys,,,,,1
+Saint Marys,,,,,0
 ,Saint Marys,12,1,2030,0
 ,Saint Marys,12,1,2030,0
-,Saint Marys,11,22,2026,1
+,Saint Marys,11,22,2026,0
 Saint Peters,,,,,0
 ,Saint Peters,12,1,2030,0
 Sam Houston State,,,,,1
@@ -944,9 +944,9 @@ Stetson,,,,,1
 ,Stetson,12,1,2030,0
 ,Stetson,11,28,2026,0
 ,Stetson,11,16,2026,1
-Stonehill,,,,,2
+Stonehill,,,,,1
 ,Stonehill,12,1,2030,0
-,Stonehill,11,24,2026,1
+,Stonehill,11,24,2026,0
 ,Stonehill,11,2,2026,1
 Stony Brook,,,,,2
 ,Stony Brook,12,1,2030,0
@@ -1041,9 +1041,9 @@ UMass Lowell,,,,,1
 ,UMass Lowell,12,1,2030,0
 ,UMass Lowell,12,1,2030,0
 ,UMass Lowell,11,2,2026,1
-UMBC,,,,,2
+UMBC,,,,,1
 ,UMBC,12,1,2030,0
-,UMBC,11,22,2026,1
+,UMBC,11,22,2026,0
 ,UMBC,11,9,2026,1
 UMKC,,,,,1
 ,UMKC,12,1,2030,0
@@ -1116,10 +1116,10 @@ VMI,,,,,1
 ,VMI,12,1,2030,0
 ,VMI,12,1,2030,0
 ,VMI,11,13,2026,1
-Wagner,,,,,2
+Wagner,,,,,1
 ,Wagner,12,1,2030,0
 ,Wagner,12,1,2030,0
-,Wagner,11,24,2026,1
+,Wagner,11,24,2026,0
 ,Wagner,11,11,2026,1
 Wake Forest,,,,,0
 ,Wake Forest,12,1,2030,0
