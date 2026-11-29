@@ -8,12 +8,12 @@ Alabama State,0,0,0,0,0,0,0,0,0,1,0.1,0
 Albany,0,0,1,1,0,0,0,0,0,0,0.2,0
 Alcorn State,0,0,1,0,0,0,0,0,0,0,0.1,0
 American,0,0,1,1,0,0,0,0,0,1,0.3,0
-Appalachian State,0,1,1,1,0,0,0,0,0,1,0.4,0
+Appalachian State,0,1,1,1,0,0,0,0,0,0,0.3,0
 Arizona,1,1,1,1,1,0,1,1,1,1,0.9,0
 Arizona State,1,1,0,1,0,0,1,1,1,1,0.7,0
 Arkansas,1,1,1,1,1,0,1,1,1,1,0.9,0
 Arkansas Pine Bluff,0,1,1,1,0,0,0,0,0,1,0.4,0
-Arkansas State,0,0,1,0,0,0,0,0,1,1,0.3,0
+Arkansas State,0,0,1,0,0,0,1,0,1,1,0.4,0
 Army,0,0,1,1,0,0,0,0,0,1,0.3,0
 Auburn,1,0,1,0,0,0,0,0,1,0,0.3,0
 Austin Peay,0,0,1,1,0,0,0,0,1,0,0.3,0
@@ -56,7 +56,7 @@ Cleveland State,0,0,1,0,0,0,0,0,0,1,0.2,0
 Coastal Carolina,0,1,1,1,0,0,0,0,0,0,0.3,0
 Colgate,0,1,1,1,0,0,1,1,0,0,0.5,0
 Colorado,1,1,1,1,0,0,0,1,0,1,0.6,0
-Colorado State,1,0,1,0,0,0,1,0,1,1,0.5,0
+Colorado State,1,0,1,0,0,0,0,0,1,1,0.4,0
 Columbia,0,0,1,0,0,0,0,0,0,1,0.2,0
 Connecticut,1,1,1,1,1,0,1,1,1,1,0.9,0
 Coppin State,0,0,1,1,0,0,0,0,0,1,0.3,0
@@ -214,7 +214,7 @@ Northern Arizona,0,1,1,1,0,0,0,0,0,1,0.4,0
 Northern Colorado,0,1,1,1,0,0,0,1,1,1,0.6,0
 Northern Illinois,0,0,0,0,0,0,0,0,0,1,0.1,0
 Northern Iowa,0,0,0,0,1,0,0,0,0,0,0.1,0
-Northern Kentucky,0,1,1,1,0,0,0,1,1,1,0.6,0
+Northern Kentucky,0,1,1,1,0,0,0,1,1,0,0.5,0
 Northwestern,1,1,1,1,0,0,0,1,0,1,0.6,0
 Northwestern State,0,0,1,1,0,0,0,0,0,0,0.2,0
 Notre Dame,1,1,1,1,0,0,0,0,0,1,0.5,0
@@ -270,7 +270,7 @@ SIU Edwardsville,0,1,1,1,0,0,0,0,0,1,0.4,0
 SMU,1,1,1,1,0,0,1,1,1,1,0.8,0
 South Alabama,0,1,1,1,0,0,0,1,1,0,0.5,0
 South Carolina,1,1,1,1,0,0,0,1,0,1,0.6,0
-South Carolina State,0,0,1,1,0,0,0,0,0,1,0.3,0
+South Carolina State,0,0,1,1,0,0,0,0,0,0,0.2,0
 South Dakota,0,0,1,1,0,0,0,0,0,0,0.2,0
 South Dakota State,0,0,1,0,0,0,0,0,0,1,0.2,0
 South Florida,0,1,0,1,1,0,0,1,1,1,0.6,0
