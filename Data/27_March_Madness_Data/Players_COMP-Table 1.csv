@@ -130,53 +130,70 @@ Akron,,Akron,,,,,,,,,,,,,,,,,,,,,
 AKR_M_MUSIIMEKAMALI_23,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,marvin musiimekamali,23,0,6,1,0,0,0,0,1,2,3,1,0,0,0,1,2,0,AKR_M_MUSIIMEKAMALI_23
 ,AKR-UL-11-2,Akron,Louisiana,marvin musiimekamali,23,0,6,2,0,1,0,0,2,2,0,0,0,0,0,0,0,0,AKR_M_MUSIIMEKAMALI_23
+,AKR-BEL-11-24,Akron,Belmont,marvin musiimekamali,23,0,10,0,0,1,0,0,0,0,2,1,1,0,0,1,1,2,AKR_M_MUSIIMEKAMALI_23
 ,AKR-WRST-11-23,Akron,Wright State,marvin musiimekamali,23,0,8,0,0,1,0,1,0,0,3,0,0,1,1,2,1,0,AKR_M_MUSIIMEKAMALI_23
 ,AKR-BUCK-11-17,Akron,Bucknell,marvin musiimekamali,23,0,12,0,0,1,0,0,0,2,5,2,3,0,0,4,1,3,AKR_M_MUSIIMEKAMALI_23
 AKR_T_PERKINS_6,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,tai perkins,6,0,9,0,0,1,0,0,0,0,2,0,1,0,0,1,1,0,AKR_T_PERKINS_6
+,AKR-BEL-11-24,Akron,Belmont,tai perkins,6,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,AKR_T_PERKINS_6
 ,AKR-WRST-11-23,Akron,Wright State,tai perkins,6,0,5,1,0,1,0,1,1,2,0,0,0,0,0,0,0,1,AKR_T_PERKINS_6
 ,AKR-BUCK-11-17,Akron,Bucknell,tai perkins,6,0,19,8,2,6,2,6,2,5,2,1,0,0,0,1,1,0,AKR_T_PERKINS_6
 AKR_C_BARRE_5,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-UL-11-2,Akron,Louisiana,chabi barre,5,1,14,4,1,1,0,0,2,2,4,0,1,0,0,2,2,5,AKR_C_BARRE_5
 ,AKR-TULN-11-14,Akron,Tulane,chabi barre,5,1,16,5,1,4,0,1,3,4,10,1,1,0,0,4,6,0,AKR_C_BARRE_5
+,AKR-BEL-11-24,Akron,Belmont,chabi barre,5,0,11,0,0,2,0,0,0,0,2,0,0,0,1,2,0,2,AKR_C_BARRE_5
 ,AKR-WRST-11-23,Akron,Wright State,chabi barre,5,0,9,0,0,2,0,1,0,0,3,0,0,0,0,0,3,1,AKR_C_BARRE_5
 ,AKR-BUCK-11-17,Akron,Bucknell,chabi barre,5,1,7,0,0,0,0,0,0,0,3,0,3,0,0,0,3,2,AKR_C_BARRE_5
 AKR_C_WHITE_22,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,colin white,22,1,15,2,0,2,0,2,2,2,1,2,1,1,0,0,1,3,AKR_C_WHITE_22
 ,AKR-UL-11-2,Akron,Louisiana,colin white,22,1,16,9,2,5,2,3,3,4,4,1,2,0,1,1,3,0,AKR_C_WHITE_22
+,AKR-BEL-11-24,Akron,Belmont,colin white,22,1,18,6,2,4,2,4,0,0,3,0,1,0,1,2,1,1,AKR_C_WHITE_22
 ,AKR-WRST-11-23,Akron,Wright State,colin white,22,1,19,6,3,4,0,1,0,0,4,2,0,0,0,1,3,2,AKR_C_WHITE_22
 ,AKR-BUCK-11-17,Akron,Bucknell,colin white,22,1,16,3,1,3,0,0,1,1,2,1,0,0,0,1,1,1,AKR_C_WHITE_22
 AKR_K_ORIOL_11,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-UL-11-2,Akron,Louisiana,kamrin oriol,11,0,16,5,1,1,1,1,2,2,6,3,1,0,0,2,4,2,AKR_K_ORIOL_11
 ,AKR-TULN-11-14,Akron,Tulane,kamrin oriol,11,0,19,5,2,6,1,3,0,0,1,0,2,0,0,0,1,4,AKR_K_ORIOL_11
+,AKR-BEL-11-24,Akron,Belmont,kamrin oriol,11,0,29,34,12,19,8,13,2,3,1,1,1,3,0,0,1,1,AKR_K_ORIOL_11
 ,AKR-WRST-11-23,Akron,Wright State,kamrin oriol,11,0,19,9,4,8,1,4,0,0,2,1,1,1,0,0,2,0,AKR_K_ORIOL_11
 ,AKR-BUCK-11-17,Akron,Bucknell,kamrin oriol,11,0,11,2,1,7,0,4,0,0,1,0,0,0,0,0,1,0,AKR_K_ORIOL_11
 AKR_B_HAMMER_4,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,buddy hammer jr,4,0,17,11,5,6,0,1,1,2,6,2,2,1,0,3,3,3,AKR_B_HAMMER_4
 ,AKR-UL-11-2,Akron,Louisiana,buddy hammer jr,4,0,20,4,2,4,0,1,0,1,4,1,1,0,0,1,3,1,AKR_B_HAMMER_4
+,AKR-BEL-11-24,Akron,Belmont,buddy hammer jr,4,1,14,8,2,4,0,1,4,5,3,0,2,1,0,2,1,2,AKR_B_HAMMER_4
 ,AKR-WRST-11-23,Akron,Wright State,buddy hammer jr,4,1,23,5,2,6,0,1,1,2,5,1,0,0,0,1,4,5,AKR_B_HAMMER_4
 ,AKR-BUCK-11-17,Akron,Bucknell,buddy hammer jr,4,0,19,6,2,7,0,2,2,2,3,1,0,0,0,0,3,5,AKR_B_HAMMER_4
 AKR_Z_HALLIGAN_21,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-UL-11-2,Akron,Louisiana,zach halligan,21,0,21,0,0,2,0,2,0,0,2,1,0,0,0,0,2,3,AKR_Z_HALLIGAN_21
 ,AKR-TULN-11-14,Akron,Tulane,zach halligan,21,0,22,3,1,3,1,2,0,0,2,1,0,1,1,1,1,4,AKR_Z_HALLIGAN_21
+,AKR-BEL-11-24,Akron,Belmont,zach halligan,21,0,20,4,1,1,0,0,2,2,5,0,0,0,0,1,4,1,AKR_Z_HALLIGAN_21
 ,AKR-WRST-11-23,Akron,Wright State,zach halligan,21,0,23,3,1,1,1,1,0,0,2,1,1,0,1,0,2,2,AKR_Z_HALLIGAN_21
 ,AKR-BUCK-11-17,Akron,Bucknell,zach halligan,21,0,27,2,0,1,0,1,2,2,4,0,0,4,0,1,3,3,AKR_Z_HALLIGAN_21
 AKR_T_STAVESKIE_2,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,tahj staveskie,2,1,30,11,4,14,3,11,0,1,5,2,3,0,0,1,4,3,AKR_T_STAVESKIE_2
 ,AKR-UL-11-2,Akron,Louisiana,tahj staveskie,2,1,38,16,5,16,5,15,1,2,3,3,5,0,0,0,3,1,AKR_T_STAVESKIE_2
+,AKR-BEL-11-24,Akron,Belmont,tahj staveskie,2,1,28,14,5,15,2,8,2,2,5,4,2,0,0,1,4,3,AKR_T_STAVESKIE_2
 ,AKR-WRST-11-23,Akron,Wright State,tahj staveskie,2,1,34,15,5,15,4,13,1,2,4,3,2,0,0,0,4,2,AKR_T_STAVESKIE_2
 ,AKR-BUCK-11-17,Akron,Bucknell,tahj staveskie,2,1,31,10,4,16,2,12,0,0,5,1,3,0,0,1,4,1,AKR_T_STAVESKIE_2
 AKR_E_MAHAFFEY_12,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-TULN-11-14,Akron,Tulane,evan mahaffey,12,1,31,10,5,9,0,0,0,3,6,5,1,0,1,3,3,1,AKR_E_MAHAFFEY_12
 ,AKR-UL-11-2,Akron,Louisiana,evan mahaffey,12,1,33,16,6,8,0,0,4,5,11,3,2,1,1,3,8,2,AKR_E_MAHAFFEY_12
+,AKR-BEL-11-24,Akron,Belmont,evan mahaffey,12,1,26,11,5,8,0,1,1,4,4,3,1,1,1,3,1,0,AKR_E_MAHAFFEY_12
 ,AKR-WRST-11-23,Akron,Wright State,evan mahaffey,12,1,34,12,5,11,1,1,1,4,2,4,0,3,1,1,1,1,AKR_E_MAHAFFEY_12
 ,AKR-BUCK-11-17,Akron,Bucknell,evan mahaffey,12,1,33,13,6,8,1,2,0,0,8,0,1,1,3,2,6,2,AKR_E_MAHAFFEY_12
 AKR_T_PENCE_8,,,,,,,,,,,,,,,,,,,,,,,
 ,AKR-UL-11-2,Akron,Louisiana,ty pence,8,1,34,19,6,12,2,7,5,5,8,2,3,1,0,0,8,1,AKR_T_PENCE_8
 ,AKR-TULN-11-14,Akron,Tulane,ty pence,8,1,35,17,7,18,2,10,1,2,5,1,0,0,2,0,5,1,AKR_T_PENCE_8
+,AKR-BEL-11-24,Akron,Belmont,ty pence,8,1,23,3,1,5,1,2,0,0,8,2,0,0,0,1,7,2,AKR_T_PENCE_8
 ,AKR-WRST-11-23,Akron,Wright State,ty pence,8,1,25,13,5,11,1,4,2,4,0,1,1,0,0,0,0,4,AKR_T_PENCE_8
 ,AKR-BUCK-11-17,Akron,Bucknell,ty pence,8,1,25,5,2,9,0,3,1,3,6,1,3,0,1,5,1,0,AKR_T_PENCE_8
+AKR_D_CHRISTION_19,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Akron,Belmont,devan christion,19,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,AKR_D_CHRISTION_19
+AKR_M_BURTON_10,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Akron,Belmont,max burton,10,0,2,3,1,1,1,1,0,0,0,0,1,0,0,0,0,2,AKR_M_BURTON_10
+AKR_R_JONES_15,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Akron,Belmont,rj jones,15,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,AKR_R_JONES_15
 AKR_E_WILSON_1,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Akron,Belmont,exavier wilson,1,0,13,4,2,2,0,0,0,0,1,3,0,1,0,1,0,0,AKR_E_WILSON_1
 ,AKR-WRST-11-23,Akron,Wright State,exavier wilson,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,AKR_E_WILSON_1
 Alabama,,Alabama,,,,,,,,,,,,,,,,,,,,,
 ALA_T_BOUIE_4,,,,,,,,,,,,,,,,,,,,,,,
@@ -671,28 +688,33 @@ ARIZ_M_BRNOVIC_35,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-UCLA-11-2,Arizona,UCLA,maksim brnovic,35,0,11,0,0,1,0,1,0,0,3,1,0,0,0,1,2,0,ARIZ_M_BRNOVIC_35
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,maksim brnovic,35,0,13,5,2,4,1,2,0,0,2,0,0,0,0,2,0,1,ARIZ_M_BRNOVIC_35
 ,ARIZ-CP-11-5,Arizona,Cal Poly,maksim brnovic,35,0,17,5,2,5,0,1,1,2,3,1,0,1,0,1,2,1,ARIZ_M_BRNOVIC_35
+,ARIZ-PROV-11-24,Arizona,Providence,maksim brnovic,35,0,16,5,1,1,1,1,2,2,3,1,2,0,0,1,2,2,ARIZ_M_BRNOVIC_35
 ,ARIZ-CSU-11-23,Arizona,Colorado State,maksim brnovic,35,0,11,5,2,3,1,2,0,0,0,0,1,0,0,0,0,0,ARIZ_M_BRNOVIC_35
 ,ARIZ-CONN-11-18,Arizona,Connecticut,maksim brnovic,35,0,4,0,0,0,0,0,0,2,2,0,0,0,0,0,2,0,ARIZ_M_BRNOVIC_35
 ARIZ_E_OTTEN_30,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,evan otten,30,0,6,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,ARIZ_E_OTTEN_30
 ,ARIZ-AUB-11-13,Arizona,Auburn,evan otten,30,0,8,2,1,1,0,0,0,0,1,0,0,0,0,1,0,2,ARIZ_E_OTTEN_30
 ,ARIZ-CP-11-5,Arizona,Cal Poly,evan otten,30,0,9,1,0,0,0,0,1,4,7,1,1,1,1,3,4,1,ARIZ_E_OTTEN_30
+,ARIZ-PROV-11-24,Arizona,Providence,evan otten,30,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,ARIZ_E_OTTEN_30
 ,ARIZ-CONN-11-18,Arizona,Connecticut,evan otten,30,0,3,0,0,0,0,0,0,0,0,0,0,0,1,0,0,4,ARIZ_E_OTTEN_30
 ARIZ_B_JAMES_6,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-UCLA-11-2,Arizona,UCLA,bryce james,6,1,6,0,0,3,0,2,0,0,0,1,0,0,0,0,0,0,ARIZ_B_JAMES_6
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,bryce james,6,1,13,3,1,3,1,3,0,0,0,2,1,2,1,0,0,1,ARIZ_B_JAMES_6
 ,ARIZ-CP-11-5,Arizona,Cal Poly,bryce james,6,1,17,5,2,5,1,2,0,0,1,2,1,2,0,1,0,3,ARIZ_B_JAMES_6
+,ARIZ-PROV-11-24,Arizona,Providence,bryce james,6,0,7,0,0,1,0,1,0,0,1,0,0,0,0,1,0,2,ARIZ_B_JAMES_6
 ,ARIZ-CSU-11-23,Arizona,Colorado State,bryce james,6,0,3,3,1,1,1,1,0,0,0,0,0,0,0,0,0,2,ARIZ_B_JAMES_6
 ARIZ_U_JARUSEVICIUS_12,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-UCLA-11-2,Arizona,UCLA,ugnius jarusevicius,12,0,6,0,0,0,0,0,0,0,2,1,0,0,0,0,2,1,ARIZ_U_JARUSEVICIUS_12
 ,ARIZ-CP-11-5,Arizona,Cal Poly,ugnius jarusevicius,12,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,ARIZ_U_JARUSEVICIUS_12
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,ugnius jarusevicius,12,0,9,2,1,2,0,0,0,0,2,0,0,2,0,0,2,1,ARIZ_U_JARUSEVICIUS_12
+,ARIZ-PROV-11-24,Arizona,Providence,ugnius jarusevicius,12,0,7,2,1,1,0,0,0,0,1,0,0,0,0,0,1,5,ARIZ_U_JARUSEVICIUS_12
 ,ARIZ-CSU-11-23,Arizona,Colorado State,ugnius jarusevicius,12,0,11,2,1,2,0,0,0,0,4,0,0,0,1,2,2,2,ARIZ_U_JARUSEVICIUS_12
 ARIZ_C_HOLMES_2,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-UCLA-11-2,Arizona,UCLA,cameron holmes,2,0,11,1,0,2,0,1,1,2,1,1,0,0,1,1,0,2,ARIZ_C_HOLMES_2
 ,ARIZ-AUB-11-13,Arizona,Auburn,cameron holmes,2,0,14,0,0,0,0,0,0,0,1,0,2,2,0,0,1,1,ARIZ_C_HOLMES_2
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,cameron holmes,2,0,20,6,3,4,0,1,0,0,0,2,0,1,0,0,0,0,ARIZ_C_HOLMES_2
 ,ARIZ-CP-11-5,Arizona,Cal Poly,cameron holmes,2,0,21,13,5,9,1,2,2,2,3,1,0,1,0,2,1,1,ARIZ_C_HOLMES_2
+,ARIZ-PROV-11-24,Arizona,Providence,cameron holmes,2,0,22,4,1,5,0,2,2,2,5,3,0,1,0,0,5,2,ARIZ_C_HOLMES_2
 ,ARIZ-CSU-11-23,Arizona,Colorado State,cameron holmes,2,0,12,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,ARIZ_C_HOLMES_2
 ,ARIZ-CONN-11-18,Arizona,Connecticut,cameron holmes,2,0,12,1,0,1,0,1,1,2,3,0,0,1,0,2,1,4,ARIZ_C_HOLMES_2
 ARIZ_J_MANDAQUIT_23,,,,,,,,,,,,,,,,,,,,,,,
@@ -700,6 +722,7 @@ ARIZ_J_MANDAQUIT_23,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,jj mandaquit,23,0,27,9,3,4,3,4,0,0,2,7,0,1,0,0,2,1,ARIZ_J_MANDAQUIT_23
 ,ARIZ-AUB-11-13,Arizona,Auburn,jj mandaquit,23,1,31,6,0,0,0,0,6,6,2,0,1,0,0,0,2,3,ARIZ_J_MANDAQUIT_23
 ,ARIZ-UCLA-11-2,Arizona,UCLA,jj mandaquit,23,0,32,3,1,6,1,4,0,0,2,6,0,1,0,0,2,2,ARIZ_J_MANDAQUIT_23
+,ARIZ-PROV-11-24,Arizona,Providence,jj mandaquit,23,1,26,5,1,2,1,1,2,2,4,2,2,1,0,0,4,1,ARIZ_J_MANDAQUIT_23
 ,ARIZ-CSU-11-23,Arizona,Colorado State,jj mandaquit,23,1,35,15,5,7,4,6,1,1,1,3,1,1,0,0,1,2,ARIZ_J_MANDAQUIT_23
 ,ARIZ-CONN-11-18,Arizona,Connecticut,jj mandaquit,23,1,32,11,3,7,3,6,2,2,3,3,0,0,0,0,3,0,ARIZ_J_MANDAQUIT_23
 ARIZ_M_KRIVAS_13,,,,,,,,,,,,,,,,,,,,,,,
@@ -707,6 +730,7 @@ ARIZ_M_KRIVAS_13,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,motiejus krivas,13,1,26,16,7,9,0,1,2,3,7,1,1,0,0,2,5,2,ARIZ_M_KRIVAS_13
 ,ARIZ-AUB-11-13,Arizona,Auburn,motiejus krivas,13,1,29,16,5,11,0,1,6,7,12,4,3,1,3,3,9,4,ARIZ_M_KRIVAS_13
 ,ARIZ-UCLA-11-2,Arizona,UCLA,motiejus krivas,13,1,31,8,2,4,0,0,4,5,9,1,4,0,6,1,8,3,ARIZ_M_KRIVAS_13
+,ARIZ-PROV-11-24,Arizona,Providence,motiejus krivas,13,1,25,20,7,9,1,1,5,5,7,3,3,1,4,2,5,0,ARIZ_M_KRIVAS_13
 ,ARIZ-CSU-11-23,Arizona,Colorado State,motiejus krivas,13,1,29,17,6,9,2,3,3,6,7,5,1,1,1,1,6,4,ARIZ_M_KRIVAS_13
 ,ARIZ-CONN-11-18,Arizona,Connecticut,motiejus krivas,13,1,37,18,7,8,0,0,4,5,12,2,5,1,4,3,9,4,ARIZ_M_KRIVAS_13
 ARIZ_C_HOLT_3,,,,,,,,,,,,,,,,,,,,,,,
@@ -714,6 +738,7 @@ ARIZ_C_HOLT_3,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,caleb holt,3,1,27,17,8,15,1,7,0,0,5,3,3,3,1,0,5,4,ARIZ_C_HOLT_3
 ,ARIZ-UCLA-11-2,Arizona,UCLA,caleb holt,3,1,27,7,2,7,0,4,3,3,7,0,0,0,0,2,5,4,ARIZ_C_HOLT_3
 ,ARIZ-AUB-11-13,Arizona,Auburn,caleb holt,3,1,37,24,8,19,4,6,4,5,9,0,2,5,0,2,7,1,ARIZ_C_HOLT_3
+,ARIZ-PROV-11-24,Arizona,Providence,caleb holt,3,1,29,21,6,9,3,4,6,9,6,1,0,1,0,0,6,0,ARIZ_C_HOLT_3
 ,ARIZ-CSU-11-23,Arizona,Colorado State,caleb holt,3,1,31,20,8,14,2,3,2,3,9,4,1,1,0,3,6,3,ARIZ_C_HOLT_3
 ,ARIZ-CONN-11-18,Arizona,Connecticut,caleb holt,3,1,35,19,5,10,1,2,8,8,6,1,3,3,1,1,5,4,ARIZ_C_HOLT_3
 ARIZ_D_DIXON_7,,,,,,,,,,,,,,,,,,,,,,,
@@ -721,6 +746,7 @@ ARIZ_D_DIXON_7,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-CP-11-5,Arizona,Cal Poly,derek dixon,7,1,31,9,4,8,1,5,0,0,2,5,3,2,0,0,2,1,ARIZ_D_DIXON_7
 ,ARIZ-AUB-11-13,Arizona,Auburn,derek dixon,7,1,37,11,4,12,1,6,2,2,5,2,2,0,0,1,4,1,ARIZ_D_DIXON_7
 ,ARIZ-UCLA-11-2,Arizona,UCLA,derek dixon,7,1,38,18,5,17,4,12,4,4,5,1,3,1,0,1,4,3,ARIZ_D_DIXON_7
+,ARIZ-PROV-11-24,Arizona,Providence,derek dixon,7,1,30,12,4,10,3,7,1,2,1,1,4,2,0,0,1,1,ARIZ_D_DIXON_7
 ,ARIZ-CSU-11-23,Arizona,Colorado State,derek dixon,7,1,32,10,4,12,2,8,0,0,0,1,0,0,0,0,0,0,ARIZ_D_DIXON_7
 ,ARIZ-CONN-11-18,Arizona,Connecticut,derek dixon,7,1,38,16,5,14,4,9,2,2,1,1,1,0,0,1,0,0,ARIZ_D_DIXON_7
 ARIZ_I_KHARCHENKOV_8,,,,,,,,,,,,,,,,,,,,,,,
@@ -728,9 +754,13 @@ ARIZ_I_KHARCHENKOV_8,,,,,,,,,,,,,,,,,,,,,,,
 ,ARIZ-NAU-11-10,Arizona,Northern Arizona,ivan kharchenkov,8,1,30,20,7,10,0,2,6,9,7,7,1,1,0,1,6,2,ARIZ_I_KHARCHENKOV_8
 ,ARIZ-AUB-11-13,Arizona,Auburn,ivan kharchenkov,8,1,38,19,9,19,1,1,0,2,8,2,4,1,0,0,8,2,ARIZ_I_KHARCHENKOV_8
 ,ARIZ-UCLA-11-2,Arizona,UCLA,ivan kharchenkov,8,1,38,38,12,20,2,6,12,16,10,1,3,1,0,3,7,4,ARIZ_I_KHARCHENKOV_8
+,ARIZ-PROV-11-24,Arizona,Providence,ivan kharchenkov,8,1,29,15,6,13,1,2,2,2,6,8,2,1,0,2,4,2,ARIZ_I_KHARCHENKOV_8
 ,ARIZ-CSU-11-23,Arizona,Colorado State,ivan kharchenkov,8,1,34,24,8,15,0,3,8,9,6,6,3,4,1,0,6,2,ARIZ_I_KHARCHENKOV_8
 ,ARIZ-CONN-11-18,Arizona,Connecticut,ivan kharchenkov,8,1,39,20,7,12,2,4,4,4,5,7,6,2,0,3,2,3,ARIZ_I_KHARCHENKOV_8
+ARIZ_E_AIYAMENKHUE_14,,,,,,,,,,,,,,,,,,,,,,,
+,ARIZ-PROV-11-24,Arizona,Providence,endurance aiyamenkhue,14,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,ARIZ_E_AIYAMENKHUE_14
 ARIZ_A_ARNOLD_22,,,,,,,,,,,,,,,,,,,,,,,
+,ARIZ-PROV-11-24,Arizona,Providence,addison arnold,22,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,ARIZ_A_ARNOLD_22
 ,ARIZ-CSU-11-23,Arizona,Colorado State,addison arnold,22,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,ARIZ_A_ARNOLD_22
 Arizona State,,Arizona State,,,,,,,,,,,,,,,,,,,,,
 ASU_A_NYUON_9,,,,,,,,,,,,,,,,,,,,,,,
@@ -1427,52 +1457,69 @@ Belmont,,Belmont,,,,,,,,,,,,,,,,,,,,,
 BEL_C_GERSMEHL_23,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-LIP-11-10,Belmont,Lipscomb,charlie gersmehl,23,0,5,2,0,0,0,0,2,2,1,0,1,0,1,0,1,0,BEL_C_GERSMEHL_23
 ,BEL-FUR-11-14,Belmont,Furman,charlie gersmehl,23,0,15,2,1,1,0,0,0,0,3,0,1,0,1,0,3,0,BEL_C_GERSMEHL_23
+,AKR-BEL-11-24,Belmont,Akron,charlie gersmehl,23,0,11,0,0,0,0,0,0,0,3,0,0,0,0,0,3,1,BEL_C_GERSMEHL_23
 BEL_C_HAYNES_13,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-LIP-11-10,Belmont,Lipscomb,cooper haynes,13,0,7,2,1,3,0,2,0,0,1,0,0,0,0,0,1,0,BEL_C_HAYNES_13
 ,BEL-FUR-11-14,Belmont,Furman,cooper haynes,13,0,8,5,2,4,1,2,0,0,0,0,0,0,0,0,0,0,BEL_C_HAYNES_13
+,AKR-BEL-11-24,Belmont,Akron,cooper haynes,13,0,12,5,2,5,1,3,0,1,0,0,0,0,0,0,0,0,BEL_C_HAYNES_13
 BEL_K_FISH_11,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-LIP-11-10,Belmont,Lipscomb,kayden fish,11,0,11,5,2,4,0,0,1,2,2,0,1,1,0,1,1,0,BEL_K_FISH_11
 ,BEL-FUR-11-14,Belmont,Furman,kayden fish,11,0,13,4,0,3,0,1,4,4,2,1,1,1,0,0,2,1,BEL_K_FISH_11
 ,BEL-USI-11-2,Belmont,Southern Indiana,kayden fish,11,0,13,6,2,3,0,0,2,2,3,1,3,1,0,0,3,3,BEL_K_FISH_11
+,AKR-BEL-11-24,Belmont,Akron,kayden fish,11,0,10,2,1,3,0,0,0,0,1,1,0,0,0,1,0,1,BEL_K_FISH_11
 ,BEL-YALE-11-23,Belmont,Yale,kayden fish,11,0,14,8,4,6,0,0,0,1,2,0,1,0,0,1,1,3,BEL_K_FISH_11
 BEL_A_RISTIC_4,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-USI-11-2,Belmont,Southern Indiana,aleksa ristic,4,0,12,5,2,3,1,1,0,0,1,0,3,1,0,0,1,0,BEL_A_RISTIC_4
 ,BEL-FUR-11-14,Belmont,Furman,aleksa ristic,4,0,23,2,1,5,0,1,0,1,7,4,2,0,0,1,6,2,BEL_A_RISTIC_4
 ,BEL-LIP-11-10,Belmont,Lipscomb,aleksa ristic,4,0,25,10,4,10,1,4,1,2,5,7,2,0,0,0,5,1,BEL_A_RISTIC_4
+,AKR-BEL-11-24,Belmont,Akron,aleksa ristic,4,0,15,4,2,5,0,1,0,0,2,2,2,0,0,2,0,2,BEL_A_RISTIC_4
 ,BEL-YALE-11-23,Belmont,Yale,aleksa ristic,4,0,14,2,1,3,0,1,0,0,0,2,1,0,0,0,0,0,BEL_A_RISTIC_4
 BEL_M_ZOBRIST_1,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-FUR-11-14,Belmont,Furman,matthew zobrist,1,0,14,0,0,1,0,1,0,0,1,0,1,0,0,0,1,1,BEL_M_ZOBRIST_1
 ,BEL-USI-11-2,Belmont,Southern Indiana,matthew zobrist,1,0,15,2,1,2,0,1,0,1,0,2,0,1,0,0,0,2,BEL_M_ZOBRIST_1
 ,BEL-LIP-11-10,Belmont,Lipscomb,matthew zobrist,1,0,19,5,2,5,0,2,1,1,1,1,1,2,0,0,1,0,BEL_M_ZOBRIST_1
+,AKR-BEL-11-24,Belmont,Akron,matthew zobrist,1,0,12,1,0,2,0,2,1,2,0,1,0,1,0,0,0,0,BEL_M_ZOBRIST_1
 ,BEL-YALE-11-23,Belmont,Yale,matthew zobrist,1,0,17,6,2,3,2,3,0,0,0,0,0,1,0,0,0,0,BEL_M_ZOBRIST_1
 BEL_E_SAGE_0,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-USI-11-2,Belmont,Southern Indiana,ethan sage,0,0,19,7,2,4,1,3,2,4,3,0,0,1,0,2,1,2,BEL_E_SAGE_0
 ,BEL-LIP-11-10,Belmont,Lipscomb,ethan sage,0,1,24,0,0,2,0,1,0,0,2,1,1,0,0,1,1,5,BEL_E_SAGE_0
 ,BEL-FUR-11-14,Belmont,Furman,ethan sage,0,1,28,9,3,4,1,2,2,2,3,0,3,1,0,0,3,2,BEL_E_SAGE_0
+,AKR-BEL-11-24,Belmont,Akron,ethan sage,0,1,13,2,1,2,0,1,0,0,1,4,0,2,0,0,1,2,BEL_E_SAGE_0
 ,BEL-YALE-11-23,Belmont,Yale,ethan sage,0,1,19,4,2,7,0,4,0,0,1,1,1,0,1,0,1,2,BEL_E_SAGE_0
 BEL_J_JENKINS_10,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-FUR-11-14,Belmont,Furman,jabez jenkins,10,1,19,10,3,5,0,0,4,8,3,1,2,1,0,1,2,4,BEL_J_JENKINS_10
 ,BEL-USI-11-2,Belmont,Southern Indiana,jabez jenkins,10,1,19,10,3,4,0,1,4,5,4,1,2,1,0,2,2,3,BEL_J_JENKINS_10
 ,BEL-LIP-11-10,Belmont,Lipscomb,jabez jenkins,10,1,31,14,6,12,0,0,2,3,10,0,2,0,0,4,6,4,BEL_J_JENKINS_10
+,AKR-BEL-11-24,Belmont,Akron,jabez jenkins,10,1,23,10,4,12,2,5,0,2,3,0,2,1,0,1,2,3,BEL_J_JENKINS_10
 ,BEL-YALE-11-23,Belmont,Yale,jabez jenkins,10,1,23,4,1,3,0,1,2,2,5,0,1,0,0,1,4,1,BEL_J_JENKINS_10
 BEL_I_WEST_3,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-LIP-11-10,Belmont,Lipscomb,isaiah west,3,1,19,4,2,4,0,0,0,0,4,5,0,1,0,1,3,5,BEL_I_WEST_3
 ,BEL-FUR-11-14,Belmont,Furman,isaiah west,3,1,20,8,3,4,0,0,2,4,5,0,2,1,2,1,4,5,BEL_I_WEST_3
 ,BEL-USI-11-2,Belmont,Southern Indiana,isaiah west,3,1,28,5,2,6,1,2,0,0,8,1,3,0,0,0,8,2,BEL_I_WEST_3
+,AKR-BEL-11-24,Belmont,Akron,isaiah west,3,1,16,6,3,5,0,1,0,0,3,0,1,0,0,1,2,1,BEL_I_WEST_3
 ,BEL-YALE-11-23,Belmont,Yale,isaiah west,3,1,29,9,3,4,1,1,2,3,5,3,0,1,0,0,5,1,BEL_I_WEST_3
 BEL_V_NEUGEBAUER_9,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-FUR-11-14,Belmont,Furman,vincent neugebauer,9,1,22,17,7,9,0,0,3,4,6,2,1,0,2,3,3,2,BEL_V_NEUGEBAUER_9
 ,BEL-LIP-11-10,Belmont,Lipscomb,vincent neugebauer,9,1,23,10,5,8,0,0,0,0,4,0,3,1,0,3,1,0,BEL_V_NEUGEBAUER_9
 ,BEL-USI-11-2,Belmont,Southern Indiana,vincent neugebauer,9,1,27,7,3,3,0,0,1,3,2,2,5,2,3,1,1,5,BEL_V_NEUGEBAUER_9
+,AKR-BEL-11-24,Belmont,Akron,vincent neugebauer,9,1,23,12,5,8,0,0,2,4,6,0,2,1,2,4,2,3,BEL_V_NEUGEBAUER_9
 ,BEL-YALE-11-23,Belmont,Yale,vincent neugebauer,9,1,25,13,6,8,0,0,1,2,8,3,3,1,2,2,6,1,BEL_V_NEUGEBAUER_9
 BEL_E_DILLON_5,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-USI-11-2,Belmont,Southern Indiana,eoin dillon,5,1,28,6,2,8,1,5,1,2,8,0,2,1,0,2,6,1,BEL_E_DILLON_5
+,AKR-BEL-11-24,Belmont,Akron,eoin dillon,5,0,28,4,2,6,0,3,0,0,4,0,1,0,0,1,3,1,BEL_E_DILLON_5
 ,BEL-YALE-11-23,Belmont,Yale,eoin dillon,5,0,27,7,2,7,2,7,1,2,3,1,1,1,0,1,2,0,BEL_E_DILLON_5
 BEL_J_SMILEY_2,,,,,,,,,,,,,,,,,,,,,,,
 ,BEL-LIP-11-10,Belmont,Lipscomb,jack smiley,2,1,36,23,8,18,5,10,2,2,3,1,2,1,0,0,3,1,BEL_J_SMILEY_2
 ,BEL-USI-11-2,Belmont,Southern Indiana,jack smiley,2,1,36,24,10,18,2,6,2,2,3,4,1,2,0,0,3,2,BEL_J_SMILEY_2
 ,BEL-FUR-11-14,Belmont,Furman,jack smiley,2,1,38,15,3,14,1,6,8,8,4,6,1,3,0,1,3,1,BEL_J_SMILEY_2
+,AKR-BEL-11-24,Belmont,Akron,jack smiley,2,1,29,13,6,11,1,5,0,0,1,2,1,0,0,0,1,1,BEL_J_SMILEY_2
 ,BEL-YALE-11-23,Belmont,Yale,jack smiley,2,1,32,15,5,10,3,6,2,2,4,5,3,1,0,2,2,2,BEL_J_SMILEY_2
+BEL_C_KNOWLES_22,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Belmont,Akron,cooper knowles,22,0,5,2,0,0,0,0,2,2,0,0,0,0,0,0,0,0,BEL_C_KNOWLES_22
+BEL_G_LEMKE_33,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Belmont,Akron,graydon lemke,33,0,2,3,1,1,1,1,0,0,0,0,0,0,0,0,0,0,BEL_G_LEMKE_33
+BEL_E_BROWN_8,,,,,,,,,,,,,,,,,,,,,,,
+,AKR-BEL-11-24,Belmont,Akron,eli brown,8,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,BEL_E_BROWN_8
 Bethune Cookman,,Bethune Cookman,,,,,,,,,,,,,,,,,,,,,
 BCU_I_EZUMA_15,,,,,,,,,,,,,,,,,,,,,,,
 ,BCU-GCU-11-7,Bethune Cookman,Grand Canyon,ij ezuma,15,0,3,2,0,1,0,0,2,2,2,0,2,0,0,2,0,2,BCU_I_EZUMA_15
@@ -2325,6 +2372,7 @@ BYU_N_PICKENS_2,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-MTST-11-12,BYU,Montana State,nate pickens,2,0,12,1,0,2,0,2,1,2,0,1,0,1,0,0,0,2,BYU_N_PICKENS_2
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,nate pickens,2,0,17,5,2,5,1,4,0,0,1,1,1,0,0,1,0,0,BYU_N_PICKENS_2
 ,BYU-QUC-11-10,BYU,Queens,nate pickens,2,0,19,15,4,6,3,5,4,5,2,1,1,2,0,1,1,0,BYU_N_PICKENS_2
+,BYU-MISS-11-24,BYU,Ole Miss,nate pickens,2,0,23,3,1,4,1,3,0,0,2,0,2,2,0,0,2,3,BYU_N_PICKENS_2
 ,BYU-WASH-11-23,BYU,Washington,nate pickens,2,0,19,6,2,2,2,2,0,0,0,1,0,0,0,0,0,5,BYU_N_PICKENS_2
 ,BYU-UNCO-11-18,BYU,Northern Colorado,nate pickens,2,0,18,0,0,1,0,1,0,0,5,1,1,0,1,2,3,1,BYU_N_PICKENS_2
 BYU_D_BAKER_25,,,,,,,,,,,,,,,,,,,,,,,
@@ -2336,16 +2384,19 @@ BYU_B_BAHR_13,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-MTST-11-12,BYU,Montana State,brooks bahr,13,0,10,5,1,3,0,1,3,3,0,1,1,1,0,0,0,1,BYU_B_BAHR_13
 ,BYU-OSU-11-2,BYU,Ohio State,brooks bahr,13,0,14,2,1,2,0,0,0,0,1,2,0,0,0,0,1,3,BYU_B_BAHR_13
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,brooks bahr,13,0,15,0,0,2,0,0,0,0,3,5,2,0,0,1,2,0,BYU_B_BAHR_13
+,BYU-MISS-11-24,BYU,Ole Miss,brooks bahr,13,0,13,6,2,2,0,0,2,3,2,0,3,1,0,1,1,5,BYU_B_BAHR_13
 ,BYU-WASH-11-23,BYU,Washington,brooks bahr,13,0,19,2,1,2,0,0,0,0,6,4,1,2,0,3,3,1,BYU_B_BAHR_13
 ,BYU-UNCO-11-18,BYU,Northern Colorado,brooks bahr,13,0,18,13,6,6,0,0,1,1,3,4,1,5,0,1,2,3,BYU_B_BAHR_13
 BYU_B_KOZLOWSKI_4,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,brody kozlowski,4,0,10,1,0,3,0,3,1,2,2,1,0,0,0,1,1,2,BYU_B_KOZLOWSKI_4
+,BYU-MISS-11-24,BYU,Ole Miss,brody kozlowski,4,0,2,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,BYU_B_KOZLOWSKI_4
 ,BYU-UNCO-11-18,BYU,Northern Colorado,brody kozlowski,4,0,5,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,BYU_B_KOZLOWSKI_4
 BYU_K_MBOUP_7,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-OSU-11-2,BYU,Ohio State,khadim mboup,7,0,14,3,1,1,0,0,1,3,2,0,1,1,0,1,1,3,BYU_K_MBOUP_7
 ,BYU-QUC-11-10,BYU,Queens,khadim mboup,7,0,15,4,2,3,0,0,0,0,5,0,1,0,2,2,3,1,BYU_K_MBOUP_7
 ,BYU-MTST-11-12,BYU,Montana State,khadim mboup,7,0,15,2,1,2,0,0,0,0,6,0,0,0,2,1,5,3,BYU_K_MBOUP_7
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,khadim mboup,7,0,16,4,2,6,0,1,0,0,8,1,1,0,0,3,5,2,BYU_K_MBOUP_7
+,BYU-MISS-11-24,BYU,Ole Miss,khadim mboup,7,0,17,0,0,1,0,0,0,1,7,0,2,1,0,3,4,0,BYU_K_MBOUP_7
 ,BYU-WASH-11-23,BYU,Washington,khadim mboup,7,0,21,5,2,2,0,0,1,5,5,0,0,1,0,1,4,3,BYU_K_MBOUP_7
 ,BYU-UNCO-11-18,BYU,Northern Colorado,khadim mboup,7,0,18,8,2,4,0,1,4,4,7,1,1,0,1,3,4,2,BYU_K_MBOUP_7
 BYU_T_BETSEY_9,,,,,,,,,,,,,,,,,,,,,,,
@@ -2353,6 +2404,7 @@ BYU_T_BETSEY_9,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-QUC-11-10,BYU,Queens,tyler betsey,9,1,21,6,2,5,2,5,0,0,4,0,2,1,1,1,3,2,BYU_T_BETSEY_9
 ,BYU-MTST-11-12,BYU,Montana State,tyler betsey,9,1,23,7,3,6,1,4,0,0,6,1,1,1,0,2,4,0,BYU_T_BETSEY_9
 ,BYU-OSU-11-2,BYU,Ohio State,tyler betsey,9,1,31,15,5,6,4,5,1,2,7,0,3,0,0,2,5,1,BYU_T_BETSEY_9
+,BYU-MISS-11-24,BYU,Ole Miss,tyler betsey,9,1,30,0,0,6,0,6,0,0,3,2,1,0,0,0,3,3,BYU_T_BETSEY_9
 ,BYU-WASH-11-23,BYU,Washington,tyler betsey,9,1,34,13,4,11,1,6,4,4,5,0,0,0,0,2,3,2,BYU_T_BETSEY_9
 ,BYU-UNCO-11-18,BYU,Northern Colorado,tyler betsey,9,1,26,10,4,8,2,5,0,0,5,1,0,1,0,2,3,2,BYU_T_BETSEY_9
 BYU_J_WAHLIN_10,,,,,,,,,,,,,,,,,,,,,,,
@@ -2360,6 +2412,7 @@ BYU_J_WAHLIN_10,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,jake wahlin,10,0,17,10,4,5,1,2,1,1,2,2,0,1,2,1,1,0,BYU_J_WAHLIN_10
 ,BYU-MTST-11-12,BYU,Montana State,jake wahlin,10,0,20,7,3,4,1,2,0,2,4,0,0,0,0,0,4,2,BYU_J_WAHLIN_10
 ,BYU-QUC-11-10,BYU,Queens,jake wahlin,10,0,21,7,2,3,2,3,1,2,6,2,2,1,0,0,6,3,BYU_J_WAHLIN_10
+,BYU-MISS-11-24,BYU,Ole Miss,jake wahlin,10,1,26,2,1,5,0,4,0,0,6,0,2,1,1,2,4,3,BYU_J_WAHLIN_10
 ,BYU-WASH-11-23,BYU,Washington,jake wahlin,10,1,32,8,3,8,0,4,2,3,2,2,3,1,0,0,2,1,BYU_J_WAHLIN_10
 ,BYU-UNCO-11-18,BYU,Northern Colorado,jake wahlin,10,1,22,9,4,6,1,3,0,0,3,3,2,3,0,0,3,1,BYU_J_WAHLIN_10
 BYU_J_KOHLER_0,,,,,,,,,,,,,,,,,,,,,,,
@@ -2367,6 +2420,7 @@ BYU_J_KOHLER_0,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-MTST-11-12,BYU,Montana State,jaxon kohler,0,1,24,12,5,5,2,2,0,0,6,3,4,0,0,1,5,1,BYU_J_KOHLER_0
 ,BYU-QUC-11-10,BYU,Queens,jaxon kohler,0,1,25,15,5,8,3,3,2,2,8,2,2,0,2,3,5,1,BYU_J_KOHLER_0
 ,BYU-OSU-11-2,BYU,Ohio State,jaxon kohler,0,1,25,11,4,7,0,1,3,3,7,1,2,1,0,2,5,0,BYU_J_KOHLER_0
+,BYU-MISS-11-24,BYU,Ole Miss,jaxon kohler,0,1,26,8,2,6,0,2,4,6,10,0,3,0,1,8,2,1,BYU_J_KOHLER_0
 ,BYU-WASH-11-23,BYU,Washington,jaxon kohler,0,1,18,15,6,10,1,4,2,2,5,1,4,1,0,3,2,4,BYU_J_KOHLER_0
 ,BYU-UNCO-11-18,BYU,Northern Colorado,jaxon kohler,0,1,20,16,7,11,2,5,0,0,5,0,3,0,0,1,4,3,BYU_J_KOHLER_0
 BYU_R_WRIGHT_1,,,,,,,,,,,,,,,,,,,,,,,
@@ -2379,6 +2433,7 @@ BYU_B_BRANCH_3,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,bruce branch iii,3,1,26,17,5,9,2,4,5,6,6,1,3,2,2,1,5,2,BYU_B_BRANCH_3
 ,BYU-OSU-11-2,BYU,Ohio State,bruce branch iii,3,1,27,10,4,10,0,3,2,2,3,3,1,0,0,0,3,4,BYU_B_BRANCH_3
 ,BYU-QUC-11-10,BYU,Queens,bruce branch iii,3,1,28,15,6,12,2,8,1,4,6,3,2,1,1,0,6,4,BYU_B_BRANCH_3
+,BYU-MISS-11-24,BYU,Ole Miss,bruce branch iii,3,1,29,10,5,13,0,6,0,3,7,2,6,0,1,1,6,2,BYU_B_BRANCH_3
 ,BYU-WASH-11-23,BYU,Washington,bruce branch iii,3,1,25,10,3,6,0,1,4,12,6,3,2,0,3,2,4,4,BYU_B_BRANCH_3
 ,BYU-UNCO-11-18,BYU,Northern Colorado,bruce branch iii,3,1,25,16,5,14,2,7,4,6,3,6,2,3,1,0,3,4,BYU_B_BRANCH_3
 BYU_C_CHANDLER_5,,,,,,,,,,,,,,,,,,,,,,,
@@ -2386,6 +2441,7 @@ BYU_C_CHANDLER_5,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-OMA-11-6,BYU,Nebraska Omaha,collin chandler,5,1,27,18,6,7,3,4,3,4,4,5,0,0,0,0,4,1,BYU_C_CHANDLER_5
 ,BYU-MTST-11-12,BYU,Montana State,collin chandler,5,1,29,11,4,8,3,5,0,0,3,1,1,2,0,0,3,3,BYU_C_CHANDLER_5
 ,BYU-OSU-11-2,BYU,Ohio State,collin chandler,5,1,32,15,5,14,2,9,3,5,4,1,0,1,0,1,3,1,BYU_C_CHANDLER_5
+,BYU-MISS-11-24,BYU,Ole Miss,collin chandler,5,1,34,34,9,18,3,6,13,14,8,0,4,2,0,1,7,2,BYU_C_CHANDLER_5
 ,BYU-WASH-11-23,BYU,Washington,collin chandler,5,1,30,24,6,12,3,6,9,10,5,2,3,0,1,1,4,2,BYU_C_CHANDLER_5
 ,BYU-UNCO-11-18,BYU,Northern Colorado,collin chandler,5,1,22,20,7,11,2,5,4,4,2,4,3,1,1,1,1,2,BYU_C_CHANDLER_5
 BYU_P_OSTOJIC_33,,,,,,,,,,,,,,,,,,,,,,,
@@ -5933,59 +5989,71 @@ FIU,,FIU,,,,,,,,,,,,,,,,,,,,,
 FIU_J_PAYNE_24,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,jaylin payne,24,0,6,7,3,3,1,1,0,0,2,0,1,0,0,1,1,1,FIU_J_PAYNE_24
 ,FIU-UWF-11-6,FIU,West Florida,jaylin payne,24,0,9,2,1,2,0,1,0,0,3,0,2,0,1,2,1,2,FIU_J_PAYNE_24
+,FIU-SUU-11-24,FIU,Southern Utah,jaylin payne,24,0,18,9,4,5,0,1,1,2,3,3,1,0,1,1,2,2,FIU_J_PAYNE_24
 ,FIU-LBSU-11-23,FIU,Long Beach State,jaylin payne,24,0,13,6,3,3,0,0,0,0,1,0,2,0,0,1,0,4,FIU_J_PAYNE_24
 ,FIU-UAB-11-17,FIU,UAB,jaylin payne,24,0,7,4,2,3,0,0,0,0,0,0,0,0,0,0,0,1,FIU_J_PAYNE_24
 FIU_A_HOLST_8,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,andreas holst,8,0,7,9,3,5,3,5,0,0,0,0,0,0,0,0,0,0,FIU_A_HOLST_8
+,FIU-SUU-11-24,FIU,Southern Utah,andreas holst,8,0,7,3,1,3,1,2,0,0,1,0,0,0,1,0,1,0,FIU_A_HOLST_8
 ,FIU-LBSU-11-23,FIU,Long Beach State,andreas holst,8,0,10,12,4,5,4,5,0,0,2,0,0,1,2,0,2,3,FIU_A_HOLST_8
 ,FIU-UAB-11-17,FIU,UAB,andreas holst,8,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,FIU_A_HOLST_8
 FIU_H_CUEVAS_12,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,huascar cuevas,12,0,12,2,1,2,0,1,0,0,0,2,0,0,0,0,0,0,FIU_H_CUEVAS_12
+,FIU-SUU-11-24,FIU,Southern Utah,huascar cuevas,12,0,10,0,0,3,0,2,0,0,0,0,1,0,0,0,0,1,FIU_H_CUEVAS_12
 ,FIU-LBSU-11-23,FIU,Long Beach State,huascar cuevas,12,0,15,5,1,3,1,3,2,2,4,1,1,1,0,0,4,0,FIU_H_CUEVAS_12
 ,FIU-UAB-11-17,FIU,UAB,huascar cuevas,12,0,9,0,0,3,0,2,0,0,4,1,1,0,0,1,3,0,FIU_H_CUEVAS_12
 FIU_S_NDIAYE_6,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,seydina ndiaye,6,1,19,6,3,3,0,0,0,0,6,0,0,0,4,0,6,3,FIU_S_NDIAYE_6
 ,FIU-UWF-11-6,FIU,West Florida,seydina ndiaye,6,1,27,6,1,2,0,0,4,4,7,0,1,0,3,2,5,3,FIU_S_NDIAYE_6
+,FIU-SUU-11-24,FIU,Southern Utah,seydina ndiaye,6,1,15,2,1,3,0,0,0,0,3,1,1,0,3,2,1,4,FIU_S_NDIAYE_6
 ,FIU-LBSU-11-23,FIU,Long Beach State,seydina ndiaye,6,1,18,4,2,3,0,1,0,0,4,0,4,1,2,1,3,3,FIU_S_NDIAYE_6
 ,FIU-UAB-11-17,FIU,UAB,seydina ndiaye,6,1,23,2,1,1,0,0,0,0,7,1,1,0,1,2,5,4,FIU_S_NDIAYE_6
 FIU_M_BLAZER_11,,,,,,,,,,,,,,,,,,,,,,,
 ,FIU-UWF-11-6,FIU,West Florida,mason blazer,11,1,19,2,1,6,0,3,0,0,4,2,0,1,1,0,4,4,FIU_M_BLAZER_11
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,mason blazer,11,1,20,8,3,6,0,2,2,2,3,0,3,1,1,1,2,1,FIU_M_BLAZER_11
+,FIU-SUU-11-24,FIU,Southern Utah,mason blazer,11,0,26,10,4,8,0,4,2,2,6,2,4,2,0,2,4,4,FIU_M_BLAZER_11
 ,FIU-LBSU-11-23,FIU,Long Beach State,mason blazer,11,0,10,5,2,4,1,2,0,0,2,1,0,0,0,0,2,2,FIU_M_BLAZER_11
 ,FIU-UAB-11-17,FIU,UAB,mason blazer,11,1,21,11,4,11,0,4,3,4,5,1,1,0,0,4,1,5,FIU_M_BLAZER_11
 FIU_N_MENDY_2,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,noah mendy,2,0,19,2,1,1,0,0,0,0,5,0,1,0,2,3,2,2,FIU_N_MENDY_2
 ,FIU-UWF-11-6,FIU,West Florida,noah mendy,2,0,28,12,3,10,2,8,4,6,6,2,2,1,1,3,3,3,FIU_N_MENDY_2
+,FIU-SUU-11-24,FIU,Southern Utah,noah mendy,2,1,25,2,1,3,0,2,0,0,3,1,0,2,1,1,2,3,FIU_N_MENDY_2
 ,FIU-LBSU-11-23,FIU,Long Beach State,noah mendy,2,1,27,6,2,4,0,2,2,4,1,1,0,4,0,1,0,2,FIU_N_MENDY_2
 ,FIU-UAB-11-17,FIU,UAB,noah mendy,2,0,19,7,3,6,1,2,0,0,3,0,1,0,0,1,2,3,FIU_N_MENDY_2
 FIU_J_ROMAN_4,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,justin roman,4,0,20,7,3,4,0,1,1,1,4,3,1,0,1,0,4,3,FIU_J_ROMAN_4
 ,FIU-UWF-11-6,FIU,West Florida,justin roman,4,0,25,4,2,9,0,6,0,0,10,3,0,2,2,2,8,1,FIU_J_ROMAN_4
+,FIU-SUU-11-24,FIU,Southern Utah,justin roman,4,1,23,2,1,4,0,1,0,0,4,2,2,2,0,1,3,2,FIU_J_ROMAN_4
 ,FIU-LBSU-11-23,FIU,Long Beach State,justin roman,4,1,20,6,2,3,0,1,2,2,1,0,1,1,0,1,0,5,FIU_J_ROMAN_4
 ,FIU-UAB-11-17,FIU,UAB,justin roman,4,0,19,2,0,3,0,0,2,2,3,1,2,1,1,1,2,2,FIU_J_ROMAN_4
 FIU_C_CAULKER_5,,,,,,,,,,,,,,,,,,,,,,,
 ,FIU-UWF-11-6,FIU,West Florida,corey caulker,5,1,26,11,4,9,2,5,1,1,6,4,2,1,0,0,6,5,FIU_C_CAULKER_5
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,corey caulker,5,1,32,10,3,10,2,5,2,2,4,1,0,1,0,1,3,3,FIU_C_CAULKER_5
+,FIU-SUU-11-24,FIU,Southern Utah,corey caulker,5,0,19,2,0,2,0,1,2,2,4,1,3,2,0,0,4,1,FIU_C_CAULKER_5
 ,FIU-LBSU-11-23,FIU,Long Beach State,corey caulker,5,0,19,3,1,1,1,1,0,0,1,2,3,0,0,0,1,2,FIU_C_CAULKER_5
 ,FIU-UAB-11-17,FIU,UAB,corey caulker,5,1,28,12,4,10,2,7,2,3,2,3,2,0,0,1,1,2,FIU_C_CAULKER_5
 FIU_T_BEAMER_3,,,,,,,,,,,,,,,,,,,,,,,
 ,FIU-UWF-11-6,FIU,West Florida,trey beamer,3,1,29,25,8,14,3,5,6,6,2,4,2,1,1,0,2,4,FIU_T_BEAMER_3
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,trey beamer,3,1,31,29,13,24,1,4,2,2,3,2,3,3,1,1,2,2,FIU_T_BEAMER_3
+,FIU-SUU-11-24,FIU,Southern Utah,trey beamer,3,1,28,31,11,15,2,5,7,7,3,6,0,2,0,0,3,1,FIU_T_BEAMER_3
 ,FIU-LBSU-11-23,FIU,Long Beach State,trey beamer,3,1,33,16,6,15,2,6,2,4,2,3,2,3,0,0,2,2,FIU_T_BEAMER_3
 ,FIU-UAB-11-17,FIU,UAB,trey beamer,3,1,32,21,10,19,1,5,0,1,3,1,5,1,0,1,2,0,FIU_T_BEAMER_3
 FIU_T_SAINE_1,,,,,,,,,,,,,,,,,,,,,,,
 ,FGCU-FIU-11-13,FIU,Florida Gulf Coast,tijan saine jr,1,1,33,9,3,11,1,6,2,2,4,3,1,1,0,1,3,1,FIU_T_SAINE_1
 ,FIU-UWF-11-6,FIU,West Florida,tijan saine jr,1,1,36,23,5,10,3,6,10,10,4,0,2,2,0,1,3,1,FIU_T_SAINE_1
+,FIU-SUU-11-24,FIU,Southern Utah,tijan saine jr,1,1,28,20,7,15,4,8,2,3,4,1,3,1,0,3,1,1,FIU_T_SAINE_1
 ,FIU-LBSU-11-23,FIU,Long Beach State,tijan saine jr,1,1,35,16,4,10,0,4,8,11,4,5,0,1,0,0,4,2,FIU_T_SAINE_1
 ,FIU-UAB-11-17,FIU,UAB,tijan saine jr,1,1,32,23,8,15,3,8,4,7,4,1,1,0,0,1,3,0,FIU_T_SAINE_1
+FIU_C_HALL_7,,,,,,,,,,,,,,,,,,,,,,,
+,FIU-SUU-11-24,FIU,Southern Utah,cj hall,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FIU_C_HALL_7
+,FIU-UAB-11-17,FIU,UAB,cj hall,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FIU_C_HALL_7
 FIU_C_RING_9,,,,,,,,,,,,,,,,,,,,,,,
 ,FIU-UAB-11-17,FIU,UAB,chiang ring,9,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FIU_C_RING_9
-FIU_C_HALL_7,,,,,,,,,,,,,,,,,,,,,,,
-,FIU-UAB-11-17,FIU,UAB,cj hall,7,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FIU_C_HALL_7
 Florida,,Florida,,,,,,,,,,,,,,,,,,,,,
 FLA_J_LAY_13,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,jones lay,13,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FLA_J_LAY_13
 ,FLA-MRMK-11-13,Florida,Merrimack,jones lay,13,0,5,0,0,0,0,0,0,0,2,0,0,0,0,0,2,0,FLA_J_LAY_13
+,FLA-MILW-11-24,Florida,Milwaukee,jones lay,13,0,7,2,1,1,0,0,0,0,3,0,2,0,3,0,3,1,FLA_J_LAY_13
 ,FLA-WVU-11-19,Florida,West Virginia,jones lay,13,0,18,3,1,2,0,0,1,2,7,0,2,1,1,2,5,2,FLA_J_LAY_13
 FLA_V_MIKIC_12,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,viktor mikic,12,0,4,2,0,2,0,1,2,4,3,0,2,0,0,2,1,2,FLA_V_MIKIC_12
@@ -5993,9 +6061,11 @@ FLA_V_MIKIC_12,,,,,,,,,,,,,,,,,,,,,,,
 FLA_A_KOVATCHEV_8,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-MRMK-11-13,Florida,Merrimack,alex kovatchev,8,0,4,6,2,3,2,2,0,0,0,0,0,0,0,0,0,0,FLA_A_KOVATCHEV_8
 ,FLA-JAX-11-5,Florida,Jacksonville,alex kovatchev,8,0,5,1,0,1,0,1,1,2,1,0,2,0,0,0,1,0,FLA_A_KOVATCHEV_8
+,FLA-MILW-11-24,Florida,Milwaukee,alex kovatchev,8,0,2,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,FLA_A_KOVATCHEV_8
 FLA_A_BROWN_3,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,aj brown,3,0,5,3,1,2,1,2,0,0,2,0,1,0,1,0,2,0,FLA_A_BROWN_3
 ,FLA-MRMK-11-13,Florida,Merrimack,aj brown,3,0,8,6,2,3,1,2,1,1,0,0,0,0,0,0,0,1,FLA_A_BROWN_3
+,FLA-MILW-11-24,Florida,Milwaukee,aj brown,3,0,7,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,FLA_A_BROWN_3
 ,FLA-WVU-11-19,Florida,West Virginia,aj brown,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,FLA_A_BROWN_3
 FLA_A_BUTAJEVAS_25,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-MRMK-11-13,Florida,Merrimack,arturas butajevas,25,0,7,2,0,2,0,0,2,2,1,2,0,0,0,1,0,0,FLA_A_BUTAJEVAS_25
@@ -6003,6 +6073,7 @@ FLA_A_BUTAJEVAS_25,,,,,,,,,,,,,,,,,,,,,,,
 FLA_A_LLOYD_4,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,alex lloyd,4,0,8,0,0,1,0,1,0,0,1,0,0,1,0,0,1,2,FLA_A_LLOYD_4
 ,FLA-MRMK-11-13,Florida,Merrimack,alex lloyd,4,1,28,11,4,7,3,6,0,0,2,2,2,2,1,0,2,1,FLA_A_LLOYD_4
+,FLA-MILW-11-24,Florida,Milwaukee,alex lloyd,4,0,8,3,1,2,1,1,0,0,0,0,0,0,0,0,0,1,FLA_A_LLOYD_4
 ,FLA-WVU-11-19,Florida,West Virginia,alex lloyd,4,0,12,8,3,5,0,2,2,3,1,1,0,1,0,1,0,0,FLA_A_LLOYD_4
 ,FLA-ND-11-17,Florida,Notre Dame,alex lloyd,4,0,11,3,1,3,0,0,1,1,0,2,1,0,0,0,0,1,FLA_A_LLOYD_4
 FLA_D_PETROVIC_19,,,,,,,,,,,,,,,,,,,,,,,
@@ -6010,6 +6081,7 @@ FLA_D_PETROVIC_19,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-FSU-11-10,Florida,Florida State,domen petrovic,19,0,11,3,1,4,1,4,0,0,3,2,2,0,1,0,3,1,FLA_D_PETROVIC_19
 ,FLA-JAX-11-5,Florida,Jacksonville,domen petrovic,19,0,13,2,1,4,0,2,0,0,1,0,0,0,0,1,0,0,FLA_D_PETROVIC_19
 ,FLA-MRMK-11-13,Florida,Merrimack,domen petrovic,19,0,14,2,1,3,0,2,0,0,3,3,0,0,0,1,2,0,FLA_D_PETROVIC_19
+,FLA-MILW-11-24,Florida,Milwaukee,domen petrovic,19,0,4,0,0,1,0,1,0,0,0,1,0,0,0,0,0,1,FLA_D_PETROVIC_19
 ,FLA-WVU-11-19,Florida,West Virginia,domen petrovic,19,0,5,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,FLA_D_PETROVIC_19
 ,FLA-HOU-11-18,Florida,Houston,domen petrovic,19,0,7,0,0,2,0,1,0,0,0,1,0,0,0,0,0,0,FLA_D_PETROVIC_19
 ,FLA-ND-11-17,Florida,Notre Dame,domen petrovic,19,0,9,2,1,1,0,0,0,0,3,0,1,0,0,1,2,1,FLA_D_PETROVIC_19
@@ -6018,6 +6090,7 @@ FLA_I_BROWN_20,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-FSU-11-10,Florida,Florida State,isaiah brown,20,0,12,9,3,6,2,3,1,2,3,0,0,1,0,2,1,2,FLA_I_BROWN_20
 ,FLA-MIA-11-2,Florida,Miami FL,isaiah brown,20,0,14,7,2,2,1,1,2,2,3,0,0,0,0,1,2,3,FLA_I_BROWN_20
 ,FLA-MRMK-11-13,Florida,Merrimack,isaiah brown,20,0,16,2,1,2,0,1,0,0,3,0,0,1,1,1,2,1,FLA_I_BROWN_20
+,FLA-MILW-11-24,Florida,Milwaukee,isaiah brown,20,0,8,0,0,1,0,1,0,0,1,0,0,0,0,0,1,1,FLA_I_BROWN_20
 ,FLA-WVU-11-19,Florida,West Virginia,isaiah brown,20,0,16,4,2,5,0,1,0,0,3,1,0,0,0,1,2,0,FLA_I_BROWN_20
 ,FLA-HOU-11-18,Florida,Houston,isaiah brown,20,0,11,2,1,2,0,1,0,0,1,0,1,0,0,1,0,1,FLA_I_BROWN_20
 ,FLA-ND-11-17,Florida,Notre Dame,isaiah brown,20,0,21,5,2,5,1,2,0,0,3,1,0,1,1,2,1,4,FLA_I_BROWN_20
@@ -6026,6 +6099,7 @@ FLA_U_KLAVZAR_7,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-MIA-11-2,Florida,Miami FL,urban klavzar,7,0,19,9,3,7,2,6,1,2,2,1,1,0,0,0,2,1,FLA_U_KLAVZAR_7
 ,FLA-JAX-11-5,Florida,Jacksonville,urban klavzar,7,0,21,12,4,8,3,5,1,2,1,1,0,0,0,0,1,0,FLA_U_KLAVZAR_7
 ,FLA-MRMK-11-13,Florida,Merrimack,urban klavzar,7,0,22,8,2,7,1,5,3,3,3,2,1,0,0,0,3,0,FLA_U_KLAVZAR_7
+,FLA-MILW-11-24,Florida,Milwaukee,urban klavzar,7,1,34,7,3,11,1,8,0,0,0,2,1,1,0,0,0,1,FLA_U_KLAVZAR_7
 ,FLA-WVU-11-19,Florida,West Virginia,urban klavzar,7,1,34,17,6,11,3,6,2,2,2,2,2,2,0,0,2,2,FLA_U_KLAVZAR_7
 ,FLA-HOU-11-18,Florida,Houston,urban klavzar,7,0,17,14,5,7,4,4,0,0,3,0,0,0,0,1,2,4,FLA_U_KLAVZAR_7
 ,FLA-ND-11-17,Florida,Notre Dame,urban klavzar,7,0,31,24,5,11,3,5,11,11,1,1,2,1,0,0,1,1,FLA_U_KLAVZAR_7
@@ -6034,6 +6108,7 @@ FLA_D_ABERDEEN_1,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,denzel aberdeen,1,1,24,12,4,9,4,5,0,0,2,0,1,1,0,0,2,1,FLA_D_ABERDEEN_1
 ,FLA-FSU-11-10,Florida,Florida State,denzel aberdeen,1,1,27,7,2,9,1,4,2,2,1,3,1,0,0,0,1,0,FLA_D_ABERDEEN_1
 ,FLA-MIA-11-2,Florida,Miami FL,denzel aberdeen,1,1,30,7,3,9,0,4,1,1,0,2,2,0,0,0,0,0,FLA_D_ABERDEEN_1
+,FLA-MILW-11-24,Florida,Milwaukee,denzel aberdeen,1,1,33,14,6,14,2,5,0,1,0,1,1,0,0,0,0,1,FLA_D_ABERDEEN_1
 ,FLA-WVU-11-19,Florida,West Virginia,denzel aberdeen,1,1,33,12,3,6,3,5,3,4,3,5,2,1,0,0,3,3,FLA_D_ABERDEEN_1
 ,FLA-HOU-11-18,Florida,Houston,denzel aberdeen,1,1,34,26,9,13,6,9,2,2,0,2,2,0,0,0,0,2,FLA_D_ABERDEEN_1
 ,FLA-ND-11-17,Florida,Notre Dame,denzel aberdeen,1,1,30,13,4,7,2,3,3,4,5,3,0,0,1,0,5,1,FLA_D_ABERDEEN_1
@@ -6042,6 +6117,7 @@ FLA_A_CONDON_21,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,alex condon,21,1,25,12,3,6,1,2,5,6,12,8,3,0,3,4,8,1,FLA_A_CONDON_21
 ,FLA-MIA-11-2,Florida,Miami FL,alex condon,21,1,26,11,4,7,0,1,3,4,7,3,1,1,1,1,6,4,FLA_A_CONDON_21
 ,FLA-FSU-11-10,Florida,Florida State,alex condon,21,1,34,9,4,7,0,1,1,5,10,2,5,1,0,2,8,3,FLA_A_CONDON_21
+,FLA-MILW-11-24,Florida,Milwaukee,alex condon,21,1,31,7,2,8,0,2,3,6,11,7,1,1,2,3,8,0,FLA_A_CONDON_21
 ,FLA-WVU-11-19,Florida,West Virginia,alex condon,21,1,34,17,6,9,1,2,4,6,6,3,3,1,4,1,5,2,FLA_A_CONDON_21
 ,FLA-HOU-11-18,Florida,Houston,alex condon,21,1,33,6,2,8,1,3,1,3,5,4,3,1,1,1,4,3,FLA_A_CONDON_21
 ,FLA-ND-11-17,Florida,Notre Dame,alex condon,21,1,33,19,8,15,1,3,2,5,10,5,4,1,1,5,5,2,FLA_A_CONDON_21
@@ -6050,6 +6126,7 @@ FLA_R_CHINYELU_9,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-MRMK-11-13,Florida,Merrimack,rueben chinyelu,9,1,24,12,5,6,0,0,2,2,6,2,1,1,0,1,5,1,FLA_R_CHINYELU_9
 ,FLA-MIA-11-2,Florida,Miami FL,rueben chinyelu,9,1,29,6,1,3,0,0,4,8,14,3,3,0,3,3,11,5,FLA_R_CHINYELU_9
 ,FLA-FSU-11-10,Florida,Florida State,rueben chinyelu,9,1,31,8,2,3,0,0,4,6,6,0,1,0,1,1,5,4,FLA_R_CHINYELU_9
+,FLA-MILW-11-24,Florida,Milwaukee,rueben chinyelu,9,1,31,25,10,12,1,1,4,4,16,1,1,0,2,8,8,0,FLA_R_CHINYELU_9
 ,FLA-WVU-11-19,Florida,West Virginia,rueben chinyelu,9,1,12,2,0,0,0,0,2,2,4,2,3,0,0,2,2,5,FLA_R_CHINYELU_9
 ,FLA-HOU-11-18,Florida,Houston,rueben chinyelu,9,1,30,6,2,6,0,0,2,2,7,2,2,1,0,2,5,3,FLA_R_CHINYELU_9
 ,FLA-ND-11-17,Florida,Notre Dame,rueben chinyelu,9,1,21,6,3,5,0,0,0,3,3,0,3,1,0,0,3,4,FLA_R_CHINYELU_9
@@ -6064,6 +6141,7 @@ FLA_T_HAUGH_10,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Florida,Jacksonville,thomas haugh,10,1,26,14,5,8,2,4,2,2,7,4,1,1,0,2,5,0,FLA_T_HAUGH_10
 ,FLA-FSU-11-10,Florida,Florida State,thomas haugh,10,1,34,21,4,8,3,6,10,12,10,0,0,1,1,3,7,3,FLA_T_HAUGH_10
 ,FLA-MIA-11-2,Florida,Miami FL,thomas haugh,10,1,38,19,6,13,4,8,3,8,10,4,0,2,1,5,5,2,FLA_T_HAUGH_10
+,FLA-MILW-11-24,Florida,Milwaukee,thomas haugh,10,1,35,16,5,10,4,5,2,4,8,1,2,0,0,2,6,0,FLA_T_HAUGH_10
 ,FLA-WVU-11-19,Florida,West Virginia,thomas haugh,10,1,35,22,7,9,4,5,4,4,5,1,3,0,0,1,4,3,FLA_T_HAUGH_10
 ,FLA-HOU-11-18,Florida,Houston,thomas haugh,10,1,39,18,6,11,4,7,2,2,1,4,3,0,1,0,1,1,FLA_T_HAUGH_10
 ,FLA-ND-11-17,Florida,Notre Dame,thomas haugh,10,1,36,14,5,8,1,3,3,3,9,4,2,0,1,4,5,1,FLA_T_HAUGH_10
@@ -7145,22 +7223,29 @@ GONZ_N_SOUSA_7,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-LSU-11-14,Gonzaga,LSU,nathan de sousa,7,0,4,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,GONZ_N_SOUSA_7
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,nathan de sousa,7,0,12,3,0,0,0,0,3,4,1,3,1,1,0,0,1,5,GONZ_N_SOUSA_7
 ,GONZ-PUR-11-2,Gonzaga,Purdue,nathan de sousa,7,0,17,3,1,1,0,0,1,2,1,4,1,0,0,0,1,2,GONZ_N_SOUSA_7
+,GONZ-KSU-11-24,Gonzaga,Kansas State,nathan de sousa,7,0,15,12,5,7,0,2,2,2,1,3,0,1,0,0,1,0,GONZ_N_SOUSA_7
 ,GONZ-MTST-11-17,Gonzaga,Montana State,nathan de sousa,7,0,16,9,4,5,0,1,1,1,1,0,3,1,0,0,1,2,GONZ_N_SOUSA_7
 GONZ_P_JEFFERSON_32,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,parker jefferson,32,0,4,0,0,1,0,0,0,0,3,0,1,0,0,0,3,0,GONZ_P_JEFFERSON_32
+,GONZ-KSU-11-24,Gonzaga,Kansas State,parker jefferson,32,0,6,2,1,3,0,1,0,0,0,0,0,0,0,0,0,2,GONZ_P_JEFFERSON_32
 GONZ_S_FUNCHES_33,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,sam funches,33,0,4,3,0,0,0,0,3,4,0,0,0,0,1,0,0,1,GONZ_S_FUNCHES_33
+,GONZ-KSU-11-24,Gonzaga,Kansas State,sam funches,33,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,GONZ_S_FUNCHES_33
 GONZ_L_FOSTER_0,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,luca foster,0,0,5,5,2,2,1,1,0,0,2,0,0,0,1,0,2,0,GONZ_L_FOSTER_0
+,GONZ-KSU-11-24,Gonzaga,Kansas State,luca foster,0,0,8,7,3,3,1,1,0,0,2,0,0,1,0,0,2,2,GONZ_L_FOSTER_0
 GONZ_J_EKANGA_3,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,juwan ekanga,3,0,6,3,1,2,1,2,0,0,1,1,0,0,0,0,1,2,GONZ_J_EKANGA_3
+,GONZ-KSU-11-24,Gonzaga,Kansas State,juwan ekanga,3,0,8,3,1,3,1,1,0,0,3,1,1,0,0,0,3,0,GONZ_J_EKANGA_3
 GONZ_C_WIGGINS_9,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-LSU-11-14,Gonzaga,LSU,chauncey wiggins,9,0,12,3,1,3,1,2,0,0,3,0,0,0,0,2,1,0,GONZ_C_WIGGINS_9
+,GONZ-KSU-11-24,Gonzaga,Kansas State,chauncey wiggins,9,0,21,9,3,8,3,8,0,0,4,0,1,1,1,1,3,1,GONZ_C_WIGGINS_9
 ,GONZ-MTST-11-17,Gonzaga,Montana State,chauncey wiggins,9,0,13,3,1,5,1,5,0,0,2,1,0,0,0,1,1,1,GONZ_C_WIGGINS_9
 GONZ_X_LEE_5,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-LSU-11-14,Gonzaga,LSU,xaivian lee,5,1,13,9,4,7,1,3,0,0,1,2,2,0,0,0,1,4,GONZ_X_LEE_5
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,xaivian lee,5,1,28,6,1,5,1,3,3,4,1,10,1,0,0,0,1,0,GONZ_X_LEE_5
 ,GONZ-PUR-11-2,Gonzaga,Purdue,xaivian lee,5,1,29,18,4,7,3,4,7,9,4,3,1,0,0,0,4,3,GONZ_X_LEE_5
+,GONZ-KSU-11-24,Gonzaga,Kansas State,xaivian lee,5,1,22,11,3,5,1,1,4,5,9,11,2,1,0,1,8,0,GONZ_X_LEE_5
 ,GONZ-MTST-11-17,Gonzaga,Montana State,xaivian lee,5,0,24,8,2,5,0,2,4,4,7,6,4,0,0,1,6,2,GONZ_X_LEE_5
 GONZ_J_BENNETT_2,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-PUR-11-2,Gonzaga,Purdue,javon bennett,2,0,13,5,1,3,1,3,2,2,2,0,0,0,0,0,2,0,GONZ_J_BENNETT_2
@@ -7171,26 +7256,33 @@ GONZ_M_DIOP_35,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-PUR-11-2,Gonzaga,Purdue,massamba diop,35,1,16,7,2,3,1,1,2,2,2,1,2,0,1,0,2,4,GONZ_M_DIOP_35
 ,GONZ-LSU-11-14,Gonzaga,LSU,massamba diop,35,1,22,7,3,6,0,0,1,2,3,0,1,0,1,1,2,1,GONZ_M_DIOP_35
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,massamba diop,35,1,33,12,5,8,1,1,1,2,7,0,0,1,0,2,5,4,GONZ_M_DIOP_35
+,GONZ-KSU-11-24,Gonzaga,Kansas State,massamba diop,35,1,24,18,8,11,2,2,0,0,7,0,0,0,0,3,4,4,GONZ_M_DIOP_35
 ,GONZ-MTST-11-17,Gonzaga,Montana State,massamba diop,35,1,23,2,1,3,0,0,0,2,9,1,3,3,1,3,6,1,GONZ_M_DIOP_35
 GONZ_I_ALMANSA_13,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-LSU-11-14,Gonzaga,LSU,izan almansa,13,0,21,8,4,10,0,1,0,1,7,0,0,1,1,4,3,4,GONZ_I_ALMANSA_13
 ,GONZ-PUR-11-2,Gonzaga,Purdue,izan almansa,13,0,29,11,4,6,0,1,3,3,4,0,1,0,0,1,3,4,GONZ_I_ALMANSA_13
+,GONZ-KSU-11-24,Gonzaga,Kansas State,izan almansa,13,0,20,4,2,7,0,1,0,1,3,1,1,0,0,1,2,2,GONZ_I_ALMANSA_13
 ,GONZ-MTST-11-17,Gonzaga,Montana State,izan almansa,13,0,29,12,4,7,1,4,3,4,6,1,2,1,0,1,5,3,GONZ_I_ALMANSA_13
 GONZ_B_HUFF_34,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,braden huff,34,1,25,20,9,13,0,1,2,3,0,1,0,1,1,0,0,3,GONZ_B_HUFF_34
 ,GONZ-LSU-11-14,Gonzaga,LSU,braden huff,34,1,36,18,8,16,0,1,2,2,13,1,2,1,1,6,7,2,GONZ_B_HUFF_34
 ,GONZ-PUR-11-2,Gonzaga,Purdue,braden huff,34,1,36,10,4,11,0,0,2,4,7,2,1,1,0,5,2,1,GONZ_B_HUFF_34
+,GONZ-KSU-11-24,Gonzaga,Kansas State,braden huff,34,1,21,11,4,9,0,2,3,4,6,4,0,4,0,2,4,0,GONZ_B_HUFF_34
 ,GONZ-MTST-11-17,Gonzaga,Montana State,braden huff,34,1,29,21,7,9,1,1,6,6,7,0,0,0,1,4,3,1,GONZ_B_HUFF_34
 GONZ_I_HARWELL_1,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-PUR-11-2,Gonzaga,Purdue,isiah harwell,1,1,27,2,1,4,0,2,0,2,2,3,2,1,0,1,1,4,GONZ_I_HARWELL_1
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,isiah harwell,1,1,30,22,8,10,4,6,2,4,5,0,1,3,0,2,3,1,GONZ_I_HARWELL_1
 ,GONZ-LSU-11-14,Gonzaga,LSU,isiah harwell,1,1,32,14,6,13,2,4,0,0,2,0,0,0,1,1,1,1,GONZ_I_HARWELL_1
+,GONZ-KSU-11-24,Gonzaga,Kansas State,isiah harwell,1,1,23,15,6,12,2,7,1,1,4,2,1,1,3,2,2,1,GONZ_I_HARWELL_1
 ,GONZ-MTST-11-17,Gonzaga,Montana State,isiah harwell,1,1,23,3,1,2,0,0,1,2,2,1,1,0,1,0,2,1,GONZ_I_HARWELL_1
 GONZ_D_FOGLE_4,,,,,,,,,,,,,,,,,,,,,,,
 ,GONZ-NMSU-11-7,Gonzaga,New Mexico State,davis fogle,4,1,33,22,8,13,3,6,3,4,4,6,1,2,0,2,2,2,GONZ_D_FOGLE_4
 ,GONZ-PUR-11-2,Gonzaga,Purdue,davis fogle,4,1,34,22,6,18,1,5,9,10,5,2,1,2,0,1,4,1,GONZ_D_FOGLE_4
 ,GONZ-LSU-11-14,Gonzaga,LSU,davis fogle,4,1,36,15,5,13,1,5,4,7,8,6,1,2,0,2,6,2,GONZ_D_FOGLE_4
+,GONZ-KSU-11-24,Gonzaga,Kansas State,davis fogle,4,1,23,9,3,6,1,2,2,4,4,4,1,0,0,1,3,2,GONZ_D_FOGLE_4
 ,GONZ-MTST-11-17,Gonzaga,Montana State,davis fogle,4,1,32,16,6,14,1,4,3,6,9,3,2,0,0,3,6,1,GONZ_D_FOGLE_4
+GONZ_A_METZ_14,,,,,,,,,,,,,,,,,,,,,,,
+,GONZ-KSU-11-24,Gonzaga,Kansas State,alonzo metz,14,0,3,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,GONZ_A_METZ_14
 Grambling State,,Grambling State,,,,,,,,,,,,,,,,,,,,,
 GRAM_I_ERIMS_8,,,,,,,,,,,,,,,,,,,,,,,
 ,GRAM-TEX-11-9,Grambling State,Texas,imoh erims,8,0,4,2,1,2,0,1,0,0,1,0,0,0,0,0,1,1,GRAM_I_ERIMS_8
@@ -8338,17 +8430,20 @@ Indiana,,Indiana,,,,,,,,,,,,,,,,,,,,,
 IU_C_SOKOLOV_17,,,,,,,,,,,,,,,,,,,,,,,
 ,BELL-IU-11-5,Indiana,Bellarmine,clemens sokolov,17,0,3,6,2,2,0,0,2,2,3,0,0,0,0,3,0,0,IU_C_SOKOLOV_17
 ,EIU-IU-11-2,Indiana,Eastern Illinois,clemens sokolov,17,0,4,2,0,0,0,0,2,2,3,0,1,0,0,1,2,1,IU_C_SOKOLOV_17
+,IU-JAX-11-24,Indiana,Jacksonville,clemens sokolov,17,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,IU_C_SOKOLOV_17
 IU_D_SNIVELY_10,,,,,,,,,,,,,,,,,,,,,,,
 ,BELL-IU-11-5,Indiana,Bellarmine,drew snively,10,0,4,2,1,5,0,3,0,0,2,0,0,1,0,2,0,0,IU_D_SNIVELY_10
 ,EIU-IU-11-2,Indiana,Eastern Illinois,drew snively,10,0,4,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,IU_D_SNIVELY_10
 IU_V_KARVALA_24,,,,,,,,,,,,,,,,,,,,,,,
 ,BELL-IU-11-5,Indiana,Bellarmine,vaughn karvala,24,0,5,0,0,1,0,1,0,0,1,0,0,0,0,0,1,1,IU_V_KARVALA_24
 ,EIU-IU-11-2,Indiana,Eastern Illinois,vaughn karvala,24,0,6,0,0,0,0,0,0,0,1,0,2,0,0,0,1,0,IU_V_KARVALA_24
+,IU-JAX-11-24,Indiana,Jacksonville,vaughn karvala,24,0,3,0,0,0,0,0,0,0,2,0,1,0,0,0,2,0,IU_V_KARVALA_24
 IU_T_SISLEY_11,,,,,,,,,,,,,,,,,,,,,,,
 ,IU-SYR-11-9,Indiana,Syracuse,trent sisley,11,0,9,0,0,1,0,1,0,0,1,1,0,0,0,0,1,0,IU_T_SISLEY_11
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,trent sisley,11,0,10,2,1,3,0,2,0,0,3,0,0,0,0,1,2,0,IU_T_SISLEY_11
 ,EIU-IU-11-2,Indiana,Eastern Illinois,trent sisley,11,0,16,7,3,5,1,2,0,0,1,0,1,1,0,0,1,0,IU_T_SISLEY_11
 ,BELL-IU-11-5,Indiana,Bellarmine,trent sisley,11,0,17,2,1,2,0,0,0,0,6,1,1,0,0,2,4,0,IU_T_SISLEY_11
+,IU-JAX-11-24,Indiana,Jacksonville,trent sisley,11,0,10,0,0,3,0,1,0,0,2,0,0,0,0,2,0,2,IU_T_SISLEY_11
 ,IU-UK-11-20,Indiana,Kentucky,trent sisley,11,0,7,5,1,1,1,1,2,2,1,0,0,0,0,1,0,2,IU_T_SISLEY_11
 ,ARK-IU-11-17,Indiana,Arkansas,trent sisley,11,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,IU_T_SISLEY_11
 IU_S_YIGITOGLU_21,,,,,,,,,,,,,,,,,,,,,,,
@@ -8356,6 +8451,7 @@ IU_S_YIGITOGLU_21,,,,,,,,,,,,,,,,,,,,,,,
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,samet yigitoglu,21,1,17,18,9,10,0,0,0,3,6,1,0,0,0,1,5,2,IU_S_YIGITOGLU_21
 ,EIU-IU-11-2,Indiana,Eastern Illinois,samet yigitoglu,21,1,18,8,4,5,0,0,0,1,7,1,1,0,2,5,2,0,IU_S_YIGITOGLU_21
 ,IU-SYR-11-9,Indiana,Syracuse,samet yigitoglu,21,1,26,8,3,6,0,0,2,3,10,3,1,1,0,2,8,1,IU_S_YIGITOGLU_21
+,IU-JAX-11-24,Indiana,Jacksonville,samet yigitoglu,21,1,23,13,6,7,0,0,1,4,15,1,4,1,0,11,4,1,IU_S_YIGITOGLU_21
 ,IU-UK-11-20,Indiana,Kentucky,samet yigitoglu,21,1,17,9,3,4,0,0,3,3,5,0,2,1,0,1,4,1,IU_S_YIGITOGLU_21
 ,ARK-IU-11-17,Indiana,Arkansas,samet yigitoglu,21,1,27,17,5,11,0,0,7,8,10,0,2,1,0,3,7,4,IU_S_YIGITOGLU_21
 IU_T_MANHERTZ_0,,,,,,,,,,,,,,,,,,,,,,,
@@ -8363,6 +8459,7 @@ IU_T_MANHERTZ_0,,,,,,,,,,,,,,,,,,,,,,,
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,trevor manhertz,0,0,14,10,4,5,1,2,1,2,5,1,1,0,0,1,4,2,IU_T_MANHERTZ_0
 ,EIU-IU-11-2,Indiana,Eastern Illinois,trevor manhertz,0,0,15,11,3,6,2,5,3,4,2,0,1,1,0,1,1,0,IU_T_MANHERTZ_0
 ,BELL-IU-11-5,Indiana,Bellarmine,trevor manhertz,0,0,19,9,3,4,2,3,1,3,5,2,0,0,1,1,4,2,IU_T_MANHERTZ_0
+,IU-JAX-11-24,Indiana,Jacksonville,trevor manhertz,0,0,8,2,1,3,0,2,0,0,0,0,2,0,0,0,0,2,IU_T_MANHERTZ_0
 ,IU-UK-11-20,Indiana,Kentucky,trevor manhertz,0,0,7,4,1,2,0,1,2,2,4,1,0,0,0,2,2,1,IU_T_MANHERTZ_0
 ,ARK-IU-11-17,Indiana,Arkansas,trevor manhertz,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,IU_T_MANHERTZ_0
 IU_S_ALEXIS_4,,,,,,,,,,,,,,,,,,,,,,,
@@ -8370,6 +8467,7 @@ IU_S_ALEXIS_4,,,,,,,,,,,,,,,,,,,,,,,
 ,EIU-IU-11-2,Indiana,Eastern Illinois,sam alexis,4,0,15,6,2,3,0,0,2,2,1,2,0,1,0,1,0,1,IU_S_ALEXIS_4
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,sam alexis,4,0,18,5,2,4,0,0,1,3,5,0,2,0,2,3,2,5,IU_S_ALEXIS_4
 ,BELL-IU-11-5,Indiana,Bellarmine,sam alexis,4,0,24,12,5,6,0,0,2,2,6,0,2,0,0,4,2,3,IU_S_ALEXIS_4
+,IU-JAX-11-24,Indiana,Jacksonville,sam alexis,4,0,16,6,2,4,0,0,2,2,3,0,0,1,0,1,2,2,IU_S_ALEXIS_4
 ,IU-UK-11-20,Indiana,Kentucky,sam alexis,4,0,23,4,2,4,0,0,0,0,5,1,0,1,1,2,3,0,IU_S_ALEXIS_4
 ,ARK-IU-11-17,Indiana,Arkansas,sam alexis,4,0,17,1,0,4,0,0,1,2,2,0,0,1,3,2,0,3,IU_S_ALEXIS_4
 IU_A_SHERRELL_22,,,,,,,,,,,,,,,,,,,,,,,
@@ -8377,6 +8475,7 @@ IU_A_SHERRELL_22,,,,,,,,,,,,,,,,,,,,,,,
 ,BELL-IU-11-5,Indiana,Bellarmine,aiden sherrell,22,1,23,12,5,6,1,1,1,2,6,2,1,1,2,2,4,1,IU_A_SHERRELL_22
 ,EIU-IU-11-2,Indiana,Eastern Illinois,aiden sherrell,22,1,25,9,3,11,0,4,3,4,6,1,0,2,1,2,4,1,IU_A_SHERRELL_22
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,aiden sherrell,22,1,30,11,2,7,1,3,6,6,8,0,2,1,1,2,6,1,IU_A_SHERRELL_22
+,IU-JAX-11-24,Indiana,Jacksonville,aiden sherrell,22,1,30,14,5,7,0,2,4,4,4,0,1,1,3,0,4,0,IU_A_SHERRELL_22
 ,IU-UK-11-20,Indiana,Kentucky,aiden sherrell,22,1,33,16,5,13,4,6,2,2,7,1,1,1,2,3,4,2,IU_A_SHERRELL_22
 ,ARK-IU-11-17,Indiana,Arkansas,aiden sherrell,22,1,25,17,7,9,0,1,3,3,6,1,1,1,0,2,4,5,IU_A_SHERRELL_22
 IU_B_LINDSAY_2,,,,,,,,,,,,,,,,,,,,,,,
@@ -8384,6 +8483,7 @@ IU_B_LINDSAY_2,,,,,,,,,,,,,,,,,,,,,,,
 ,EIU-IU-11-2,Indiana,Eastern Illinois,bryce lindsay,2,0,24,14,4,9,3,5,3,4,1,1,1,2,0,0,1,2,IU_B_LINDSAY_2
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,bryce lindsay,2,0,25,15,4,9,3,8,4,4,2,1,2,1,0,0,2,1,IU_B_LINDSAY_2
 ,IU-SYR-11-9,Indiana,Syracuse,bryce lindsay,2,0,25,11,3,11,0,5,5,7,1,1,2,0,0,1,0,2,IU_B_LINDSAY_2
+,IU-JAX-11-24,Indiana,Jacksonville,bryce lindsay,2,0,23,7,2,7,1,5,2,2,1,1,2,1,0,0,1,0,IU_B_LINDSAY_2
 ,IU-UK-11-20,Indiana,Kentucky,bryce lindsay,2,0,31,20,5,15,3,12,7,9,3,1,1,0,0,0,3,1,IU_B_LINDSAY_2
 ,ARK-IU-11-17,Indiana,Arkansas,bryce lindsay,2,0,25,8,3,8,2,4,0,1,3,5,0,0,0,2,1,0,IU_B_LINDSAY_2
 IU_D_HARRIS_1,,,,,,,,,,,,,,,,,,,,,,,
@@ -8391,6 +8491,7 @@ IU_D_HARRIS_1,,,,,,,,,,,,,,,,,,,,,,,
 ,EIU-IU-11-2,Indiana,Eastern Illinois,darren harris,1,1,23,7,1,7,0,3,5,6,4,1,0,1,0,2,2,1,IU_D_HARRIS_1
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,darren harris,1,1,27,4,1,4,1,2,1,2,4,2,2,0,0,0,4,2,IU_D_HARRIS_1
 ,IU-SYR-11-9,Indiana,Syracuse,darren harris,1,1,31,20,4,12,2,8,10,10,3,3,1,1,0,0,3,3,IU_D_HARRIS_1
+,IU-JAX-11-24,Indiana,Jacksonville,darren harris,1,1,32,13,2,8,2,7,7,9,4,4,1,0,0,0,4,0,IU_D_HARRIS_1
 ,IU-UK-11-20,Indiana,Kentucky,darren harris,1,1,34,15,2,6,2,6,9,9,4,0,0,0,0,2,2,1,IU_D_HARRIS_1
 ,ARK-IU-11-17,Indiana,Arkansas,darren harris,1,1,34,18,3,7,2,5,10,11,7,2,1,0,0,1,6,2,IU_D_HARRIS_1
 IU_J_MUSTAF_3,,,,,,,,,,,,,,,,,,,,,,,
@@ -8398,6 +8499,7 @@ IU_J_MUSTAF_3,,,,,,,,,,,,,,,,,,,,,,,
 ,EIU-IU-11-2,Indiana,Eastern Illinois,jaeden mustaf,3,1,24,8,2,3,0,1,4,5,3,2,3,3,0,0,3,1,IU_J_MUSTAF_3
 ,IU-TNTC-11-12,Indiana,Tennessee Tech,jaeden mustaf,3,1,29,11,2,3,0,0,7,10,2,3,3,1,1,1,1,1,IU_J_MUSTAF_3
 ,IU-SYR-11-9,Indiana,Syracuse,jaeden mustaf,3,1,33,18,7,11,2,3,2,3,7,1,1,0,0,3,4,3,IU_J_MUSTAF_3
+,IU-JAX-11-24,Indiana,Jacksonville,jaeden mustaf,3,1,30,13,4,10,1,4,4,4,5,2,1,1,0,2,3,2,IU_J_MUSTAF_3
 ,IU-UK-11-20,Indiana,Kentucky,jaeden mustaf,3,1,20,2,0,5,0,1,2,2,2,3,0,1,0,1,1,4,IU_J_MUSTAF_3
 ,ARK-IU-11-17,Indiana,Arkansas,jaeden mustaf,3,1,35,12,2,4,0,0,8,8,4,3,2,1,0,2,2,3,IU_J_MUSTAF_3
 IU_M_BURTON_5,,,,,,,,,,,,,,,,,,,,,,,
@@ -8405,6 +8507,7 @@ IU_M_BURTON_5,,,,,,,,,,,,,,,,,,,,,,,
 ,EIU-IU-11-2,Indiana,Eastern Illinois,markus burton,5,1,24,19,7,8,3,3,2,4,2,5,1,2,0,0,2,4,IU_M_BURTON_5
 ,BELL-IU-11-5,Indiana,Bellarmine,markus burton,5,1,25,2,0,7,0,2,2,2,2,4,1,0,0,1,1,5,IU_M_BURTON_5
 ,IU-SYR-11-9,Indiana,Syracuse,markus burton,5,1,32,20,7,12,3,4,3,3,3,4,3,3,0,0,3,2,IU_M_BURTON_5
+,IU-JAX-11-24,Indiana,Jacksonville,markus burton,5,1,24,14,6,9,2,2,0,1,2,6,2,1,0,0,2,5,IU_M_BURTON_5
 ,IU-UK-11-20,Indiana,Kentucky,markus burton,5,1,28,15,6,12,2,3,1,2,1,6,1,0,0,0,1,1,IU_M_BURTON_5
 ,ARK-IU-11-17,Indiana,Arkansas,markus burton,5,1,28,8,3,9,1,2,1,2,2,4,4,1,0,1,1,1,IU_M_BURTON_5
 Indiana State,,Indiana State,,,,,,,,,,,,,,,,,,,,,
@@ -8862,63 +8965,74 @@ Jacksonville,,Jacksonville,,,,,,,,,,,,,,,,,,,,,
 JAX_M_PALMER_44,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-KC-11-9,Jacksonville,UMKC,maddox palmer,44,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,JAX_M_PALMER_44
 ,FLA-JAX-11-5,Jacksonville,Florida,maddox palmer,44,0,5,0,0,0,0,0,0,0,1,0,0,1,0,0,1,0,JAX_M_PALMER_44
+,IU-JAX-11-24,Jacksonville,Indiana,maddox palmer,44,0,2,2,0,0,0,0,2,2,1,0,0,0,0,1,0,0,JAX_M_PALMER_44
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,maddox palmer,44,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,JAX_M_PALMER_44
 ,JAX-UGA-11-16,Jacksonville,Georgia,maddox palmer,44,0,11,2,1,5,0,1,0,0,1,0,1,0,0,1,0,3,JAX_M_PALMER_44
 JAX_J_NEWELL_7,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,jaden newell,7,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,JAX_J_NEWELL_7
 ,JAX-KC-11-9,Jacksonville,UMKC,jaden newell,7,0,13,3,1,1,0,0,1,4,3,1,0,0,0,2,1,3,JAX_J_NEWELL_7
+,IU-JAX-11-24,Jacksonville,Indiana,jaden newell,7,0,22,0,0,0,0,0,0,0,4,0,1,1,1,1,3,4,JAX_J_NEWELL_7
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,jaden newell,7,0,6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,JAX_J_NEWELL_7
 ,JAX-LR-11-19,Jacksonville,Little Rock,jaden newell,7,0,11,0,0,0,0,0,0,0,2,1,2,0,0,0,2,3,JAX_J_NEWELL_7
 ,JAX-UGA-11-16,Jacksonville,Georgia,jaden newell,7,0,18,1,0,2,0,0,1,3,5,0,1,0,0,2,3,5,JAX_J_NEWELL_7
 JAX_E_ROBERTS_5,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,evan roberts,5,0,6,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,JAX_E_ROBERTS_5
+,IU-JAX-11-24,Jacksonville,Indiana,evan roberts,5,0,4,0,0,2,0,1,0,0,0,0,1,0,0,0,0,0,JAX_E_ROBERTS_5
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,evan roberts,5,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,JAX_E_ROBERTS_5
 ,JAX-UGA-11-16,Jacksonville,Georgia,evan roberts,5,0,11,4,1,3,0,1,2,2,2,1,1,0,0,1,1,1,JAX_E_ROBERTS_5
 JAX_L_BUCKINGHAM_2,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,lyndell buckingham jr,2,0,7,6,2,5,0,2,2,2,2,0,0,2,0,0,2,1,JAX_L_BUCKINGHAM_2
 ,JAX-KC-11-9,Jacksonville,UMKC,lyndell buckingham jr,2,0,10,3,1,4,1,3,0,0,3,1,0,0,0,0,3,1,JAX_L_BUCKINGHAM_2
+,IU-JAX-11-24,Jacksonville,Indiana,lyndell buckingham jr,2,0,29,15,5,11,3,7,2,3,3,0,0,3,0,0,3,0,JAX_L_BUCKINGHAM_2
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,lyndell buckingham jr,2,0,6,0,0,3,0,2,0,0,1,0,1,0,0,0,1,2,JAX_L_BUCKINGHAM_2
 ,JAX-LR-11-19,Jacksonville,Little Rock,lyndell buckingham jr,2,0,12,5,2,2,0,0,1,2,4,1,0,1,0,3,1,1,JAX_L_BUCKINGHAM_2
 ,JAX-UGA-11-16,Jacksonville,Georgia,lyndell buckingham jr,2,0,12,7,2,5,0,2,3,6,3,0,1,0,0,0,3,1,JAX_L_BUCKINGHAM_2
 JAX_S_MBINGAZO_35,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-KC-11-9,Jacksonville,UMKC,sam mbingazo,35,1,9,0,0,1,0,0,0,0,1,0,0,0,0,0,1,5,JAX_S_MBINGAZO_35
 ,FLA-JAX-11-5,Jacksonville,Florida,sam mbingazo,35,1,18,3,0,0,0,0,3,4,0,0,2,0,0,0,0,3,JAX_S_MBINGAZO_35
+,IU-JAX-11-24,Jacksonville,Indiana,sam mbingazo,35,1,14,0,0,0,0,0,0,1,1,0,1,1,0,1,0,3,JAX_S_MBINGAZO_35
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,sam mbingazo,35,1,18,2,0,0,0,0,2,2,3,0,1,0,0,2,1,4,JAX_S_MBINGAZO_35
 ,JAX-LR-11-19,Jacksonville,Little Rock,sam mbingazo,35,0,20,2,0,1,0,0,2,6,4,0,0,1,1,3,1,4,JAX_S_MBINGAZO_35
 ,JAX-UGA-11-16,Jacksonville,Georgia,sam mbingazo,35,1,14,0,0,3,0,0,0,0,2,0,0,0,0,2,0,3,JAX_S_MBINGAZO_35
 JAX_R_STIRLING_25,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-KC-11-9,Jacksonville,UMKC,rex stirling,25,0,11,1,0,0,0,0,1,2,2,0,1,1,0,1,1,2,JAX_R_STIRLING_25
 ,FLA-JAX-11-5,Jacksonville,Florida,rex stirling,25,0,18,5,1,4,0,2,3,4,4,0,1,1,0,2,2,2,JAX_R_STIRLING_25
+,IU-JAX-11-24,Jacksonville,Indiana,rex stirling,25,0,28,4,2,4,0,2,0,0,0,0,1,1,0,0,0,2,JAX_R_STIRLING_25
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,rex stirling,25,0,3,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,JAX_R_STIRLING_25
 ,JAX-LR-11-19,Jacksonville,Little Rock,rex stirling,25,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,JAX_R_STIRLING_25
 ,JAX-UGA-11-16,Jacksonville,Georgia,rex stirling,25,0,14,4,1,4,0,0,2,3,4,0,1,0,0,4,0,1,JAX_R_STIRLING_25
 JAX_J_MORROW_22,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,james morrow,22,1,16,9,3,6,2,3,1,1,3,0,0,2,0,0,3,4,JAX_J_MORROW_22
 ,JAX-KC-11-9,Jacksonville,UMKC,james morrow,22,1,24,2,0,1,0,0,2,2,5,0,2,1,0,1,4,3,JAX_J_MORROW_22
+,IU-JAX-11-24,Jacksonville,Indiana,james morrow,22,1,10,0,0,1,0,0,0,0,1,0,1,1,0,0,1,4,JAX_J_MORROW_22
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,james morrow,22,1,30,3,1,5,0,1,1,2,5,1,2,1,1,4,1,1,JAX_J_MORROW_22
 ,JAX-LR-11-19,Jacksonville,Little Rock,james morrow,22,1,11,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,JAX_J_MORROW_22
 ,JAX-UGA-11-16,Jacksonville,Georgia,james morrow,22,1,22,6,2,5,1,4,1,2,6,1,0,0,1,0,6,2,JAX_J_MORROW_22
 JAX_N_TURNER_6,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,nehemiah turner,6,0,16,7,2,7,1,1,2,2,2,0,0,1,1,1,1,4,JAX_N_TURNER_6
 ,JAX-KC-11-9,Jacksonville,UMKC,nehemiah turner,6,0,18,10,4,8,0,0,2,5,3,0,0,0,1,1,2,3,JAX_N_TURNER_6
+,IU-JAX-11-24,Jacksonville,Indiana,nehemiah turner,6,0,4,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,JAX_N_TURNER_6
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,nehemiah turner,6,0,16,5,2,5,0,0,1,2,5,0,0,0,0,4,1,4,JAX_N_TURNER_6
 ,JAX-LR-11-19,Jacksonville,Little Rock,nehemiah turner,6,1,9,2,1,4,0,0,0,0,0,0,0,0,1,0,0,0,JAX_N_TURNER_6
 ,JAX-UGA-11-16,Jacksonville,Georgia,nehemiah turner,6,0,9,10,3,5,0,0,4,6,3,1,1,0,0,3,0,3,JAX_N_TURNER_6
 JAX_E_STERCK_34,,,,,,,,,,,,,,,,,,,,,,,
 ,FLA-JAX-11-5,Jacksonville,Florida,evan sterck,34,0,17,3,1,5,1,2,0,0,0,1,0,2,0,0,0,2,JAX_E_STERCK_34
 ,JAX-KC-11-9,Jacksonville,UMKC,evan sterck,34,0,24,8,2,4,1,2,3,4,4,2,0,0,0,0,4,1,JAX_E_STERCK_34
+,IU-JAX-11-24,Jacksonville,Indiana,evan sterck,34,1,30,8,2,8,1,4,3,4,4,4,2,0,0,1,3,1,JAX_E_STERCK_34
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,evan sterck,34,0,19,7,3,7,1,5,0,0,3,2,1,1,0,0,3,4,JAX_E_STERCK_34
 ,JAX-LR-11-19,Jacksonville,Little Rock,evan sterck,34,0,25,11,4,10,3,6,0,0,1,2,2,1,1,1,0,3,JAX_E_STERCK_34
 ,JAX-UGA-11-16,Jacksonville,Georgia,evan sterck,34,0,11,3,1,4,1,3,0,0,1,1,0,1,0,0,1,2,JAX_E_STERCK_34
 JAX_C_WILLIAMS_1,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-KC-11-9,Jacksonville,UMKC,caleb williams,1,1,23,6,2,9,2,6,0,0,3,2,1,1,0,2,1,2,JAX_C_WILLIAMS_1
 ,FLA-JAX-11-5,Jacksonville,Florida,caleb williams,1,1,26,3,1,6,1,4,0,0,1,1,1,1,0,1,0,0,JAX_C_WILLIAMS_1
+,IU-JAX-11-24,Jacksonville,Indiana,caleb williams,1,1,27,9,3,6,1,2,2,3,3,1,2,0,0,0,3,3,JAX_C_WILLIAMS_1
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,caleb williams,1,1,26,5,2,7,1,5,0,0,2,4,0,1,0,0,2,2,JAX_C_WILLIAMS_1
 ,JAX-LR-11-19,Jacksonville,Little Rock,caleb williams,1,1,34,5,2,8,1,5,0,0,2,1,1,1,1,0,2,4,JAX_C_WILLIAMS_1
 ,JAX-UGA-11-16,Jacksonville,Georgia,caleb williams,1,1,22,5,2,7,0,4,1,2,3,6,2,1,0,1,2,1,JAX_C_WILLIAMS_1
 JAX_J_PHILLIPS_0,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-KC-11-9,Jacksonville,UMKC,jamie phillips jr,0,1,29,18,7,12,2,5,2,4,4,3,1,0,0,0,4,2,JAX_J_PHILLIPS_0
 ,FLA-JAX-11-5,Jacksonville,Florida,jamie phillips jr,0,1,32,10,5,14,0,4,0,0,2,4,2,1,0,0,2,2,JAX_J_PHILLIPS_0
+,IU-JAX-11-24,Jacksonville,Indiana,jamie phillips jr,0,1,27,23,9,20,2,8,3,3,2,0,2,2,0,0,2,3,JAX_J_PHILLIPS_0
 ,CARK-JAX-11-21,Jacksonville,Central Arkansas,jamie phillips jr,0,1,37,21,7,17,1,9,6,8,11,5,0,1,1,1,10,1,JAX_J_PHILLIPS_0
 ,JAX-LR-11-19,Jacksonville,Little Rock,jamie phillips jr,0,1,37,12,5,15,1,5,1,2,7,4,1,1,0,0,7,0,JAX_J_PHILLIPS_0
 ,JAX-UGA-11-16,Jacksonville,Georgia,jamie phillips jr,0,1,26,13,5,9,3,6,0,2,5,2,2,1,0,1,4,3,JAX_J_PHILLIPS_0
@@ -8929,8 +9043,10 @@ JAX_H_WOOD_8,,,,,,,,,,,,,,,,,,,,,,,
 ,JAX-LR-11-19,Jacksonville,Little Rock,hayden wood,8,1,38,35,9,14,6,10,11,11,2,1,2,1,0,0,2,3,JAX_H_WOOD_8
 ,JAX-UGA-11-16,Jacksonville,Georgia,hayden wood,8,1,27,7,3,11,1,3,0,0,5,0,1,0,1,3,2,1,JAX_H_WOOD_8
 JAX_L_KATZ_9,,,,,,,,,,,,,,,,,,,,,,,
+,IU-JAX-11-24,Jacksonville,Indiana,lj katz,9,0,1,3,1,3,1,3,0,0,0,0,0,0,0,0,0,0,JAX_L_KATZ_9
 ,JAX-UGA-11-16,Jacksonville,Georgia,lj katz,9,0,3,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,JAX_L_KATZ_9
 JAX_R_LOUX_12,,,,,,,,,,,,,,,,,,,,,,,
+,IU-JAX-11-24,Jacksonville,Indiana,roman loux,12,0,2,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,JAX_R_LOUX_12
 ,JAX-UGA-11-16,Jacksonville,Georgia,roman loux,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,JAX_R_LOUX_12
 Jacksonville State,,Jacksonville State,,,,,,,,,,,,,,,,,,,,,
 JXST_M_CHRISTIE_9,,,,,,,,,,,,,,,,,,,,,,,
@@ -9153,16 +9269,19 @@ KSU_J_ROCK_35,,,,,,,,,,,,,,,,,,,,,,,
 ,KSU-SDST-11-3,Kansas State,South Dakota State,jt rock,35,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,KSU_J_ROCK_35
 ,CREI-KSU-11-10,Kansas State,Creighton,jt rock,35,0,10,2,0,0,0,0,2,2,0,2,2,1,0,0,0,2,KSU_J_ROCK_35
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,jt rock,35,0,10,3,1,3,0,1,1,2,5,1,0,1,2,0,5,1,KSU_J_ROCK_35
+,GONZ-KSU-11-24,Kansas State,Gonzaga,jt rock,35,1,16,3,0,2,0,1,3,4,2,0,2,0,1,0,2,0,KSU_J_ROCK_35
 ,CAM-KSU-11-20,Kansas State,Campbell,jt rock,35,0,2,0,0,1,0,1,0,0,1,0,0,0,0,0,1,1,KSU_J_ROCK_35
 ,KSU-MONT-11-16,Kansas State,Montana,jt rock,35,0,10,2,1,1,0,0,0,0,2,0,1,0,1,0,2,1,KSU_J_ROCK_35
 KSU_A_KOSTIC_47,,,,,,,,,,,,,,,,,,,,,,,
 ,KSU-SDST-11-3,Kansas State,South Dakota State,andrej kostic,47,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,KSU_A_KOSTIC_47
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,andrej kostic,47,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,KSU_A_KOSTIC_47
+,GONZ-KSU-11-24,Kansas State,Gonzaga,andrej kostic,47,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,KSU_A_KOSTIC_47
 ,KSU-MONT-11-16,Kansas State,Montana,andrej kostic,47,0,11,6,2,5,2,5,0,0,2,1,0,1,0,0,2,1,KSU_A_KOSTIC_47
 KSU_J_ALEXANDER_0,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,jaylen alexander,0,0,5,0,0,0,0,0,0,0,0,2,1,1,0,0,0,2,KSU_J_ALEXANDER_0
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,jaylen alexander,0,0,12,8,3,3,2,2,0,2,1,2,1,1,0,1,0,0,KSU_J_ALEXANDER_0
 ,KSU-SDST-11-3,Kansas State,South Dakota State,jaylen alexander,0,0,15,4,2,4,0,1,0,2,0,2,2,4,0,0,0,0,KSU_J_ALEXANDER_0
+,GONZ-KSU-11-24,Kansas State,Gonzaga,jaylen alexander,0,0,22,5,1,5,1,4,2,2,3,4,6,1,0,1,2,0,KSU_J_ALEXANDER_0
 ,CAM-KSU-11-20,Kansas State,Campbell,jaylen alexander,0,0,22,4,2,9,0,2,0,0,2,4,1,3,0,1,1,2,KSU_J_ALEXANDER_0
 ,KSU-MONT-11-16,Kansas State,Montana,jaylen alexander,0,0,21,9,4,8,0,3,1,1,3,3,2,5,0,0,3,0,KSU_J_ALEXANDER_0
 KSU_M_GILHOOL_13,,,,,,,,,,,,,,,,,,,,,,,
@@ -9173,51 +9292,61 @@ KSU_D_LINDSAY_4,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,dez lindsay,4,0,10,6,3,3,0,0,0,0,2,0,2,2,0,0,2,0,KSU_D_LINDSAY_4
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,dez lindsay,4,1,15,7,3,8,1,5,0,0,3,3,3,2,1,1,2,1,KSU_D_LINDSAY_4
 ,KSU-SDST-11-3,Kansas State,South Dakota State,dez lindsay,4,1,21,2,0,3,0,0,2,2,5,1,1,1,0,0,5,1,KSU_D_LINDSAY_4
+,GONZ-KSU-11-24,Kansas State,Gonzaga,dez lindsay,4,0,18,16,6,12,2,5,2,3,2,0,1,0,0,1,1,2,KSU_D_LINDSAY_4
 ,CAM-KSU-11-20,Kansas State,Campbell,dez lindsay,4,0,15,2,0,2,0,1,2,2,2,2,0,1,0,1,1,2,KSU_D_LINDSAY_4
 ,KSU-MONT-11-16,Kansas State,Montana,dez lindsay,4,0,17,10,4,7,0,1,2,2,3,2,0,0,1,0,3,3,KSU_D_LINDSAY_4
 KSU_P_NDIAYE_22,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,pape ndiaye,22,0,10,2,1,1,0,0,0,0,2,0,1,0,1,1,1,0,KSU_P_NDIAYE_22
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,pape ndiaye,22,1,11,2,1,1,0,0,0,0,4,0,2,0,1,1,3,2,KSU_P_NDIAYE_22
 ,KSU-SDST-11-3,Kansas State,South Dakota State,pape ndiaye,22,0,18,18,5,8,0,1,8,8,8,1,1,0,1,4,4,4,KSU_P_NDIAYE_22
+,GONZ-KSU-11-24,Kansas State,Gonzaga,pape ndiaye,22,0,17,5,2,4,0,1,1,1,5,0,1,1,3,0,5,1,KSU_P_NDIAYE_22
 ,CAM-KSU-11-20,Kansas State,Campbell,pape ndiaye,22,0,7,0,0,1,0,1,0,0,3,0,1,0,0,1,2,1,KSU_P_NDIAYE_22
 ,KSU-MONT-11-16,Kansas State,Montana,pape ndiaye,22,0,12,4,2,2,0,0,0,0,5,1,0,1,2,2,3,0,KSU_P_NDIAYE_22
 KSU_T_MALOVEC_88,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,timo malovec,88,0,14,4,1,2,1,2,1,2,1,1,1,0,0,0,1,1,KSU_T_MALOVEC_88
+,GONZ-KSU-11-24,Kansas State,Gonzaga,timo malovec,88,1,25,9,3,6,1,3,2,3,3,0,2,0,0,0,3,3,KSU_T_MALOVEC_88
 ,CAM-KSU-11-20,Kansas State,Campbell,timo malovec,88,1,23,5,2,8,1,4,0,1,4,0,1,0,0,3,1,1,KSU_T_MALOVEC_88
 ,KSU-MONT-11-16,Kansas State,Montana,timo malovec,88,1,22,12,4,7,0,3,4,6,3,4,1,0,0,0,3,0,KSU_T_MALOVEC_88
 KSU_B_VICE_6,,,,,,,,,,,,,,,,,,,,,,,
 ,KSU-SDST-11-3,Kansas State,South Dakota State,brock vice,6,1,15,2,1,2,0,1,0,0,3,2,3,1,1,0,3,3,KSU_B_VICE_6
 ,CREI-KSU-11-10,Kansas State,Creighton,brock vice,6,1,17,8,2,3,1,2,3,3,2,6,4,1,0,0,2,3,KSU_B_VICE_6
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,brock vice,6,0,17,8,3,5,2,3,0,1,2,0,1,1,0,0,2,2,KSU_B_VICE_6
+,GONZ-KSU-11-24,Kansas State,Gonzaga,brock vice,6,1,26,11,4,9,1,4,2,3,4,0,0,0,1,0,4,4,KSU_B_VICE_6
 ,CAM-KSU-11-20,Kansas State,Campbell,brock vice,6,1,24,15,6,10,2,4,1,2,10,2,1,1,1,4,6,1,KSU_B_VICE_6
 ,KSU-MONT-11-16,Kansas State,Montana,brock vice,6,1,16,10,5,5,0,0,0,0,10,0,0,0,0,3,7,0,KSU_B_VICE_6
 KSU_M_WHEELER_11,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,montana wheeler,11,0,16,4,1,3,0,2,2,2,2,1,1,0,0,0,2,2,KSU_M_WHEELER_11
 ,KSU-SDST-11-3,Kansas State,South Dakota State,montana wheeler,11,0,17,2,0,4,0,4,2,4,0,1,0,0,0,0,0,1,KSU_M_WHEELER_11
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,montana wheeler,11,0,19,12,4,8,1,4,3,3,2,3,0,0,0,0,2,1,KSU_M_WHEELER_11
+,GONZ-KSU-11-24,Kansas State,Gonzaga,montana wheeler,11,0,13,2,0,5,0,3,2,2,1,1,0,1,0,0,1,1,KSU_M_WHEELER_11
 ,CAM-KSU-11-20,Kansas State,Campbell,montana wheeler,11,0,13,4,2,4,0,1,0,1,2,2,1,0,0,0,2,1,KSU_M_WHEELER_11
 ,KSU-MONT-11-16,Kansas State,Montana,montana wheeler,11,0,15,0,0,2,0,1,0,0,0,1,1,0,0,0,0,2,KSU_M_WHEELER_11
 KSU_J_SCHUTT_2,,,,,,,,,,,,,,,,,,,,,,,
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,jaden schutt,2,1,28,9,3,6,3,6,0,0,5,4,2,2,0,1,4,2,KSU_J_SCHUTT_2
 ,CREI-KSU-11-10,Kansas State,Creighton,jaden schutt,2,1,30,14,5,9,4,7,0,0,1,3,3,1,0,1,0,3,KSU_J_SCHUTT_2
 ,KSU-SDST-11-3,Kansas State,South Dakota State,jaden schutt,2,1,35,6,2,6,2,6,0,0,3,2,0,0,0,0,3,2,KSU_J_SCHUTT_2
+,GONZ-KSU-11-24,Kansas State,Gonzaga,jaden schutt,2,1,23,2,1,3,0,2,0,0,3,2,1,0,0,1,2,3,KSU_J_SCHUTT_2
 ,CAM-KSU-11-20,Kansas State,Campbell,jaden schutt,2,1,32,15,5,15,5,12,0,0,3,3,1,1,0,0,3,2,KSU_J_SCHUTT_2
 ,KSU-MONT-11-16,Kansas State,Montana,jaden schutt,2,1,23,5,1,4,1,4,2,4,2,2,1,0,0,0,2,1,KSU_J_SCHUTT_2
 KSU_I_ABRAHAM_7,,,,,,,,,,,,,,,,,,,,,,,
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,isaiah abraham,7,1,32,8,2,8,0,3,4,6,5,3,1,1,0,2,3,3,KSU_I_ABRAHAM_7
 ,KSU-SDST-11-3,Kansas State,South Dakota State,isaiah abraham,7,1,32,16,6,7,2,3,2,2,2,0,3,0,1,1,1,1,KSU_I_ABRAHAM_7
 ,CREI-KSU-11-10,Kansas State,Creighton,isaiah abraham,7,1,33,12,3,7,1,3,5,6,9,1,1,0,0,2,7,1,KSU_I_ABRAHAM_7
+,GONZ-KSU-11-24,Kansas State,Gonzaga,isaiah abraham,7,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,KSU_I_ABRAHAM_7
 ,CAM-KSU-11-20,Kansas State,Campbell,isaiah abraham,7,1,28,7,3,12,1,3,0,0,5,4,1,1,0,4,1,1,KSU_I_ABRAHAM_7
 ,KSU-MONT-11-16,Kansas State,Montana,isaiah abraham,7,1,22,16,7,11,2,3,0,0,3,0,1,2,0,1,2,1,KSU_I_ABRAHAM_7
 KSU_B_RECHSTEINER_1,,,,,,,,,,,,,,,,,,,,,,,
 ,CREI-KSU-11-10,Kansas State,Creighton,brandon rechsteiner,1,1,32,26,9,16,6,12,2,2,5,4,5,1,0,1,4,1,KSU_B_RECHSTEINER_1
 ,CSUN-KSU-11-6,Kansas State,Cal State Northridge,brandon rechsteiner,1,1,32,26,8,17,6,15,4,4,3,5,4,1,0,0,3,1,KSU_B_RECHSTEINER_1
 ,KSU-SDST-11-3,Kansas State,South Dakota State,brandon rechsteiner,1,1,34,16,6,17,4,11,0,0,7,3,0,0,0,0,7,0,KSU_B_RECHSTEINER_1
+,GONZ-KSU-11-24,Kansas State,Gonzaga,brandon rechsteiner,1,1,28,8,3,12,2,6,0,0,0,3,2,1,0,0,0,1,KSU_B_RECHSTEINER_1
 ,CAM-KSU-11-20,Kansas State,Campbell,brandon rechsteiner,1,1,34,18,7,15,4,10,0,0,5,3,2,0,0,1,4,1,KSU_B_RECHSTEINER_1
 ,KSU-MONT-11-16,Kansas State,Montana,brandon rechsteiner,1,1,24,10,3,6,2,4,2,2,4,5,0,0,0,1,3,1,KSU_B_RECHSTEINER_1
 KSU_N_STARK_33,,,,,,,,,,,,,,,,,,,,,,,
+,GONZ-KSU-11-24,Kansas State,Gonzaga,nash stark,33,0,2,0,0,1,0,1,0,0,0,0,0,1,0,0,0,0,KSU_N_STARK_33
 ,KSU-MONT-11-16,Kansas State,Montana,nash stark,33,0,2,0,0,1,0,1,0,0,1,0,0,0,0,0,1,0,KSU_N_STARK_33
 KSU_D_HUTCHERSON_3,,,,,,,,,,,,,,,,,,,,,,,
+,GONZ-KSU-11-24,Kansas State,Gonzaga,devin hutcherson,3,0,4,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,KSU_D_HUTCHERSON_3
 ,KSU-MONT-11-16,Kansas State,Montana,devin hutcherson,3,0,5,2,1,1,0,0,0,0,2,0,0,0,0,1,1,0,KSU_D_HUTCHERSON_3
 Kennesaw State,,Kennesaw State,,,,,,,,,,,,,,,,,,,,,
 KENN_C_BEAUMONT_1,,,,,,,,,,,,,,,,,,,,,,,
@@ -11793,6 +11922,7 @@ MIA_D_GOODE_0,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNA-11-13,Miami FL,North Alabama,desean goode,0,0,7,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1,MIA_D_GOODE_0
 ,MIA-UNF-11-9,Miami FL,North Florida,desean goode,0,0,7,0,0,1,0,1,0,0,4,0,0,0,0,1,3,0,MIA_D_GOODE_0
 ,MIA-WAG-11-6,Miami FL,Wagner,desean goode,0,0,7,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,MIA_D_GOODE_0
+,MIA-TCU-11-24,Miami FL,TCU,desean goode,0,0,2,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,MIA_D_GOODE_0
 ,MAN-MIA-11-20,Miami FL,Manhattan,desean goode,0,0,6,2,1,1,0,0,0,0,1,2,0,0,0,0,1,0,MIA_D_GOODE_0
 ,MIA-RID-11-17,Miami FL,Rider,desean goode,0,0,8,0,0,0,0,0,0,2,3,0,1,0,0,1,2,0,MIA_D_GOODE_0
 MIA_M_RENEAU_5,,,,,,,,,,,,,,,,,,,,,,,
@@ -11800,11 +11930,13 @@ MIA_M_RENEAU_5,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNF-11-9,Miami FL,North Florida,malik reneau,5,1,18,16,7,10,1,3,1,3,5,1,1,2,0,2,3,0,MIA_M_RENEAU_5
 ,MIA-WAG-11-6,Miami FL,Wagner,malik reneau,5,1,23,12,5,7,0,0,2,2,4,1,3,2,1,3,1,3,MIA_M_RENEAU_5
 ,FLA-MIA-11-2,Miami FL,Florida,malik reneau,5,1,23,5,1,6,1,1,2,4,4,1,1,0,0,2,2,5,MIA_M_RENEAU_5
+,MIA-TCU-11-24,Miami FL,TCU,malik reneau,5,1,29,11,5,10,1,2,0,0,8,2,3,0,0,3,5,4,MIA_M_RENEAU_5
 MIA_R_MILLER_6,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-WAG-11-6,Miami FL,Wagner,robert miller iii,6,0,9,7,3,4,0,0,1,1,0,0,0,0,0,0,0,3,MIA_R_MILLER_6
 ,MIA-UNA-11-13,Miami FL,North Alabama,robert miller iii,6,0,15,4,2,2,0,0,0,0,1,0,0,1,0,0,1,3,MIA_R_MILLER_6
 ,MIA-UNF-11-9,Miami FL,North Florida,robert miller iii,6,0,17,10,5,7,0,0,0,1,8,1,0,1,2,6,2,1,MIA_R_MILLER_6
 ,FLA-MIA-11-2,Miami FL,Florida,robert miller iii,6,0,17,6,2,2,0,0,2,2,2,0,0,0,0,1,1,4,MIA_R_MILLER_6
+,MIA-TCU-11-24,Miami FL,TCU,robert miller iii,6,0,13,6,3,5,0,1,0,0,4,0,1,1,0,3,1,2,MIA_R_MILLER_6
 ,MAN-MIA-11-20,Miami FL,Manhattan,robert miller iii,6,0,17,6,2,2,0,0,2,2,2,0,0,0,1,2,0,4,MIA_R_MILLER_6
 ,MIA-RID-11-17,Miami FL,Rider,robert miller iii,6,0,13,10,2,3,0,0,6,8,5,0,0,0,0,3,2,2,MIA_R_MILLER_6
 MIA_N_DORN_3,,,,,,,,,,,,,,,,,,,,,,,
@@ -11812,6 +11944,7 @@ MIA_N_DORN_3,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-WAG-11-6,Miami FL,Wagner,nick dorn,3,0,15,3,1,4,1,4,0,0,2,0,2,0,0,0,2,1,MIA_N_DORN_3
 ,MIA-UNF-11-9,Miami FL,North Florida,nick dorn,3,0,19,8,3,9,2,8,0,0,3,0,1,0,0,0,3,1,MIA_N_DORN_3
 ,MIA-UNA-11-13,Miami FL,North Alabama,nick dorn,3,0,20,18,6,12,6,12,0,0,1,2,0,1,0,0,1,1,MIA_N_DORN_3
+,MIA-TCU-11-24,Miami FL,TCU,nick dorn,3,0,14,0,0,4,0,4,0,0,2,0,0,0,0,2,0,3,MIA_N_DORN_3
 ,MAN-MIA-11-20,Miami FL,Manhattan,nick dorn,3,0,14,21,7,11,7,11,0,0,1,1,0,0,0,0,1,2,MIA_N_DORN_3
 ,MIA-RID-11-17,Miami FL,Rider,nick dorn,3,0,21,7,1,3,0,2,5,6,3,0,0,0,0,0,3,0,MIA_N_DORN_3
 MIA_B_BLAND_1,,,,,,,,,,,,,,,,,,,,,,,
@@ -11819,6 +11952,7 @@ MIA_B_BLAND_1,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNF-11-9,Miami FL,North Florida,brent bland,1,0,14,2,1,4,0,3,0,0,1,0,1,0,1,0,1,1,MIA_B_BLAND_1
 ,MIA-WAG-11-6,Miami FL,Wagner,brent bland,1,0,14,9,3,9,3,7,0,0,3,1,0,0,0,0,3,0,MIA_B_BLAND_1
 ,MIA-UNA-11-13,Miami FL,North Alabama,brent bland,1,0,20,26,9,14,8,13,0,0,5,0,1,2,0,1,4,1,MIA_B_BLAND_1
+,MIA-TCU-11-24,Miami FL,TCU,brent bland,1,0,8,1,0,2,0,2,1,2,1,0,0,0,0,1,0,1,MIA_B_BLAND_1
 ,MAN-MIA-11-20,Miami FL,Manhattan,brent bland,1,0,17,3,1,5,1,4,0,0,1,2,0,1,0,1,0,2,MIA_B_BLAND_1
 ,MIA-RID-11-17,Miami FL,Rider,brent bland,1,0,17,3,1,3,0,2,1,2,3,1,2,2,0,0,3,1,MIA_B_BLAND_1
 MIA_C_GASKINS_11,,,,,,,,,,,,,,,,,,,,,,,
@@ -11826,6 +11960,7 @@ MIA_C_GASKINS_11,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNA-11-13,Miami FL,North Alabama,caleb gaskins,11,1,20,9,3,9,3,8,0,0,6,1,2,0,1,0,6,4,MIA_C_GASKINS_11
 ,MIA-UNF-11-9,Miami FL,North Florida,caleb gaskins,11,1,23,12,5,11,2,5,0,0,5,2,3,0,0,1,4,1,MIA_C_GASKINS_11
 ,MIA-WAG-11-6,Miami FL,Wagner,caleb gaskins,11,1,29,11,5,8,1,3,0,1,6,1,1,0,0,1,5,2,MIA_C_GASKINS_11
+,MIA-TCU-11-24,Miami FL,TCU,caleb gaskins,11,1,31,17,5,10,3,6,4,5,5,2,2,0,0,1,4,3,MIA_C_GASKINS_11
 ,MAN-MIA-11-20,Miami FL,Manhattan,caleb gaskins,11,1,30,13,4,12,0,4,5,5,8,6,0,3,0,3,5,2,MIA_C_GASKINS_11
 ,MIA-RID-11-17,Miami FL,Rider,caleb gaskins,11,1,29,14,5,10,2,4,2,4,8,0,1,1,0,4,4,1,MIA_C_GASKINS_11
 MIA_D_ALLEN_35,,,,,,,,,,,,,,,,,,,,,,,
@@ -11833,6 +11968,7 @@ MIA_D_ALLEN_35,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNF-11-9,Miami FL,North Florida,dante allen,35,0,18,8,4,9,0,4,0,0,5,2,3,2,0,1,4,1,MIA_D_ALLEN_35
 ,FLA-MIA-11-2,Miami FL,Florida,dante allen,35,0,22,3,0,3,0,2,3,4,4,3,1,0,0,1,3,0,MIA_D_ALLEN_35
 ,MIA-UNA-11-13,Miami FL,North Alabama,dante allen,35,0,30,7,2,7,1,4,2,2,6,12,1,1,0,0,6,1,MIA_D_ALLEN_35
+,MIA-TCU-11-24,Miami FL,TCU,dante allen,35,0,25,10,5,8,0,1,0,0,3,2,2,0,0,0,3,1,MIA_D_ALLEN_35
 ,MAN-MIA-11-20,Miami FL,Manhattan,dante allen,35,1,22,10,3,6,1,2,3,3,6,3,1,1,0,1,5,2,MIA_D_ALLEN_35
 ,MIA-RID-11-17,Miami FL,Rider,dante allen,35,1,25,14,6,12,0,4,2,2,6,0,0,3,2,3,3,3,MIA_D_ALLEN_35
 MIA_S_CYRIL_2,,,,,,,,,,,,,,,,,,,,,,,
@@ -11840,6 +11976,7 @@ MIA_S_CYRIL_2,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNF-11-9,Miami FL,North Florida,somto cyril,2,1,20,10,2,4,0,0,6,8,8,0,0,2,4,2,6,2,MIA_S_CYRIL_2
 ,MIA-UNA-11-13,Miami FL,North Alabama,somto cyril,2,1,23,4,2,3,0,0,0,1,5,0,2,1,2,2,3,1,MIA_S_CYRIL_2
 ,FLA-MIA-11-2,Miami FL,Florida,somto cyril,2,1,28,13,4,5,0,0,5,6,7,1,0,1,0,4,3,4,MIA_S_CYRIL_2
+,MIA-TCU-11-24,Miami FL,TCU,somto cyril,2,1,15,2,1,3,0,0,0,1,3,0,2,0,1,2,1,5,MIA_S_CYRIL_2
 ,MAN-MIA-11-20,Miami FL,Manhattan,somto cyril,2,1,21,11,5,6,0,0,1,7,8,0,3,0,4,5,3,2,MIA_S_CYRIL_2
 ,MIA-RID-11-17,Miami FL,Rider,somto cyril,2,1,22,15,6,8,0,0,3,4,8,0,2,0,3,4,4,2,MIA_S_CYRIL_2
 MIA_S_HENDERSON_7,,,,,,,,,,,,,,,,,,,,,,,
@@ -11847,6 +11984,7 @@ MIA_S_HENDERSON_7,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-UNF-11-9,Miami FL,North Florida,shelton henderson,7,1,26,14,7,14,0,1,0,0,7,4,1,1,0,4,3,0,MIA_S_HENDERSON_7
 ,MIA-WAG-11-6,Miami FL,Wagner,shelton henderson,7,1,27,19,8,12,0,3,3,3,3,5,1,3,0,0,3,1,MIA_S_HENDERSON_7
 ,FLA-MIA-11-2,Miami FL,Florida,shelton henderson,7,1,32,7,2,13,0,2,3,4,9,0,3,2,0,2,7,3,MIA_S_HENDERSON_7
+,MIA-TCU-11-24,Miami FL,TCU,shelton henderson,7,1,26,13,4,9,0,0,5,6,1,2,1,3,0,1,0,5,MIA_S_HENDERSON_7
 ,MAN-MIA-11-20,Miami FL,Manhattan,shelton henderson,7,1,29,21,8,11,0,0,5,6,8,2,0,2,1,2,6,0,MIA_S_HENDERSON_7
 ,MIA-RID-11-17,Miami FL,Rider,shelton henderson,7,1,20,12,5,9,0,1,2,5,10,3,1,2,0,5,5,3,MIA_S_HENDERSON_7
 MIA_A_LEWIS_55,,,,,,,,,,,,,,,,,,,,,,,
@@ -11854,6 +11992,7 @@ MIA_A_LEWIS_55,,,,,,,,,,,,,,,,,,,,,,,
 ,MIA-WAG-11-6,Miami FL,Wagner,acaden lewis,55,1,29,5,2,5,0,2,1,1,2,4,0,1,0,0,2,1,MIA_A_LEWIS_55
 ,MIA-UNF-11-9,Miami FL,North Florida,acaden lewis,55,1,33,2,1,8,0,2,0,0,5,8,3,2,1,0,5,1,MIA_A_LEWIS_55
 ,FLA-MIA-11-2,Miami FL,Florida,acaden lewis,55,1,36,24,9,20,2,8,4,5,4,1,4,1,0,0,4,1,MIA_A_LEWIS_55
+,MIA-TCU-11-24,Miami FL,TCU,acaden lewis,55,1,37,11,3,12,0,5,5,8,2,4,4,1,0,1,1,2,MIA_A_LEWIS_55
 ,MAN-MIA-11-20,Miami FL,Manhattan,acaden lewis,55,1,33,13,5,12,0,1,3,5,7,7,2,1,0,2,5,2,MIA_A_LEWIS_55
 ,MIA-RID-11-17,Miami FL,Rider,acaden lewis,55,1,30,13,5,12,0,1,3,4,6,4,2,1,1,0,6,1,MIA_A_LEWIS_55
 MIA_C_BIRDEN_8,,,,,,,,,,,,,,,,,,,,,,,
@@ -12159,6 +12298,7 @@ MILW_A_AMADOU_21,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-TCU-11-13,Milwaukee,TCU,al amadou,21,1,8,0,0,0,0,0,0,0,0,0,1,0,3,0,0,3,MILW_A_AMADOU_21
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,al amadou,21,0,14,11,4,4,1,1,2,2,3,0,1,0,0,1,2,1,MILW_A_AMADOU_21
 ,MILW-USC-11-2,Milwaukee,USC,al amadou,21,0,15,2,1,1,0,0,0,0,2,0,0,1,0,0,2,2,MILW_A_AMADOU_21
+,FLA-MILW-11-24,Milwaukee,Florida,al amadou,21,1,15,13,5,5,3,3,0,0,1,1,1,0,0,1,0,3,MILW_A_AMADOU_21
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,al amadou,21,1,8,0,0,0,0,0,0,0,0,0,0,2,0,0,0,3,MILW_A_AMADOU_21
 MILW_S_MURCHISON_9,,,,,,,,,,,,,,,,,,,,,,,
 ,INST-MILW-11-11,Milwaukee,Indiana State,simeon murchison,9,0,10,2,1,1,0,0,0,0,4,0,0,0,0,1,3,1,MILW_S_MURCHISON_9
@@ -12169,11 +12309,13 @@ MILW_A_WOMACK_24,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-TCU-11-13,Milwaukee,TCU,aaron womack iii,24,0,15,3,1,6,1,3,0,0,4,0,1,0,1,0,4,0,MILW_A_WOMACK_24
 ,INST-MILW-11-11,Milwaukee,Indiana State,aaron womack iii,24,0,16,5,2,4,1,2,0,0,4,0,0,0,1,0,4,1,MILW_A_WOMACK_24
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,aaron womack iii,24,0,22,14,5,11,4,8,0,0,3,0,0,0,3,0,3,0,MILW_A_WOMACK_24
+,FLA-MILW-11-24,Milwaukee,Florida,aaron womack iii,24,0,18,0,0,4,0,2,0,0,4,1,0,0,1,1,3,1,MILW_A_WOMACK_24
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,aaron womack iii,24,0,20,2,1,6,0,2,0,0,5,2,2,0,1,2,3,1,MILW_A_WOMACK_24
 MILW_I_DORCEUS_2,,,,,,,,,,,,,,,,,,,,,,,
 ,INST-MILW-11-11,Milwaukee,Indiana State,isaiah dorceus,2,0,16,3,1,3,0,0,1,2,2,2,0,0,0,0,2,1,MILW_I_DORCEUS_2
 ,MILW-USC-11-2,Milwaukee,USC,isaiah dorceus,2,1,16,10,3,7,2,5,2,2,3,2,4,2,0,1,2,0,MILW_I_DORCEUS_2
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,isaiah dorceus,2,1,17,2,1,4,0,3,0,0,3,1,2,0,0,1,2,1,MILW_I_DORCEUS_2
+,FLA-MILW-11-24,Milwaukee,Florida,isaiah dorceus,2,0,18,7,3,5,1,1,0,0,0,0,0,0,0,0,0,0,MILW_I_DORCEUS_2
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,isaiah dorceus,2,0,8,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,MILW_I_DORCEUS_2
 MILW_J_LOVELACE_22,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-USC-11-2,Milwaukee,USC,john lovelace jr,22,0,16,6,3,6,0,2,0,0,0,0,0,1,0,0,0,0,MILW_J_LOVELACE_22
@@ -12181,24 +12323,28 @@ MILW_C_JACKSON_11,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-USC-11-2,Milwaukee,USC,chandler jackson,11,1,18,3,1,4,1,3,0,0,1,3,1,1,0,0,1,1,MILW_C_JACKSON_11
 ,INST-MILW-11-11,Milwaukee,Indiana State,chandler jackson,11,1,30,11,4,10,2,4,1,1,2,2,3,2,0,0,2,2,MILW_C_JACKSON_11
 ,MILW-TCU-11-13,Milwaukee,TCU,chandler jackson,11,1,32,7,2,8,0,3,3,4,3,1,1,2,0,0,3,2,MILW_C_JACKSON_11
+,FLA-MILW-11-24,Milwaukee,Florida,chandler jackson,11,1,29,20,7,10,4,5,2,2,2,0,0,1,0,0,2,3,MILW_C_JACKSON_11
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,chandler jackson,11,1,30,17,4,13,1,4,8,8,4,2,3,1,0,3,1,1,MILW_C_JACKSON_11
 MILW_N_MALOSA_35,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,nate malosa,35,1,20,5,2,3,1,1,0,2,4,0,3,0,2,3,1,2,MILW_N_MALOSA_35
 ,MILW-TCU-11-13,Milwaukee,TCU,nate malosa,35,0,21,10,4,7,2,2,0,0,8,1,1,1,0,3,5,3,MILW_N_MALOSA_35
 ,MILW-USC-11-2,Milwaukee,USC,nate malosa,35,1,24,4,2,8,0,3,0,0,5,0,0,0,0,2,3,3,MILW_N_MALOSA_35
 ,INST-MILW-11-11,Milwaukee,Indiana State,nate malosa,35,0,25,11,4,5,0,0,3,4,7,1,0,0,2,1,6,4,MILW_N_MALOSA_35
+,FLA-MILW-11-24,Milwaukee,Florida,nate malosa,35,0,25,3,1,4,1,2,0,0,4,1,0,2,0,1,3,4,MILW_N_MALOSA_35
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,nate malosa,35,0,21,9,4,6,1,1,0,0,5,0,0,0,1,4,1,2,MILW_N_MALOSA_35
 MILW_A_HEREFORD_1,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,amare hereford,1,1,21,6,1,7,0,2,4,4,1,4,0,0,0,1,0,3,MILW_A_HEREFORD_1
 ,MILW-USC-11-2,Milwaukee,USC,amare hereford,1,0,26,14,5,12,1,3,3,5,3,2,5,0,0,1,2,2,MILW_A_HEREFORD_1
 ,INST-MILW-11-11,Milwaukee,Indiana State,amare hereford,1,1,27,23,8,12,1,3,6,10,7,6,1,0,1,0,7,4,MILW_A_HEREFORD_1
 ,MILW-TCU-11-13,Milwaukee,TCU,amare hereford,1,1,37,18,8,17,1,6,1,1,4,5,4,0,0,0,4,4,MILW_A_HEREFORD_1
+,FLA-MILW-11-24,Milwaukee,Florida,amare hereford,1,1,30,5,2,7,0,3,1,2,2,2,1,0,0,0,2,1,MILW_A_HEREFORD_1
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,amare hereford,1,1,33,9,3,9,0,3,3,4,3,4,1,0,0,0,3,1,MILW_A_HEREFORD_1
 MILW_D_JOVANOVICH_3,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,danilo jovanovich,3,1,22,2,0,4,0,0,2,2,5,1,5,1,0,0,5,0,MILW_D_JOVANOVICH_3
 ,MILW-USC-11-2,Milwaukee,USC,danilo jovanovich,3,1,31,2,1,5,0,1,0,0,5,2,1,1,1,0,5,2,MILW_D_JOVANOVICH_3
 ,MILW-TCU-11-13,Milwaukee,TCU,danilo jovanovich,3,1,36,15,7,12,0,1,1,2,10,2,4,0,3,4,6,1,MILW_D_JOVANOVICH_3
 ,INST-MILW-11-11,Milwaukee,Indiana State,danilo jovanovich,3,1,36,13,6,13,0,0,1,2,6,1,0,0,0,0,6,3,MILW_D_JOVANOVICH_3
+,FLA-MILW-11-24,Milwaukee,Florida,danilo jovanovich,3,1,33,11,5,14,1,2,0,0,0,4,0,1,0,0,0,2,MILW_D_JOVANOVICH_3
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,danilo jovanovich,3,1,34,12,5,8,0,2,2,2,5,1,1,1,1,1,4,3,MILW_D_JOVANOVICH_3
 MILW_B_AKORO_8,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,ben akoro,8,0,23,9,3,6,0,1,3,4,12,0,0,0,0,2,10,1,MILW_B_AKORO_8
@@ -12208,6 +12354,7 @@ MILW_T_NORMAN_5,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-USC-11-2,Milwaukee,USC,tre norman,5,1,25,13,5,13,0,1,3,4,4,1,4,2,0,2,2,2,MILW_T_NORMAN_5
 ,INST-MILW-11-11,Milwaukee,Indiana State,tre norman,5,1,26,10,3,8,0,0,4,7,6,1,3,0,0,3,3,4,MILW_T_NORMAN_5
 ,MILW-SCU-11-4,Milwaukee,Santa Clara,tre norman,5,1,29,9,2,11,0,3,5,8,4,5,5,0,0,3,1,1,MILW_T_NORMAN_5
+,FLA-MILW-11-24,Milwaukee,Florida,tre norman,5,1,32,8,3,10,0,1,2,2,8,4,2,1,0,1,7,1,MILW_T_NORMAN_5
 ,MILW-STMN-11-21,Milwaukee,St. Thomas,tre norman,5,1,27,21,8,14,0,2,5,5,3,3,3,4,0,2,1,1,MILW_T_NORMAN_5
 Minnesota,,Minnesota,,,,,,,,,,,,,,,,,,,,,
 MINN_N_ANDERSON_31,,,,,,,,,,,,,,,,,,,,,,,
@@ -14631,12 +14778,14 @@ UNCO_D_PAINE_15,,,,,,,,,,,,,,,,,,,,,,,
 UNCO_C_BLOGG_9,,,,,,,,,,,,,,,,,,,,,,,
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,campbell blogg,9,0,4,2,1,1,0,0,0,0,0,0,1,0,0,0,0,0,UNCO_C_BLOGG_9
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,campbell blogg,9,0,12,4,0,3,0,2,4,4,2,0,0,0,0,1,1,0,UNCO_C_BLOGG_9
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,campbell blogg,9,0,10,0,0,1,0,1,0,0,0,0,2,0,0,0,0,0,UNCO_C_BLOGG_9
 ,BYU-UNCO-11-18,Northern Colorado,BYU,campbell blogg,9,0,26,8,3,4,2,2,0,0,2,1,0,2,1,0,2,3,UNCO_C_BLOGG_9
 UNCO_T_BRAKETA_10,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,tanner braketa,10,0,4,0,0,3,0,1,0,0,0,0,0,1,0,0,0,0,UNCO_T_BRAKETA_10
 UNCO_K_RAYFIELD_1,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,kaidon rayfield,1,1,8,2,1,2,0,0,0,1,3,0,3,0,1,0,3,0,UNCO_K_RAYFIELD_1
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,kaidon rayfield,1,1,26,8,3,5,1,2,1,6,3,0,1,0,0,1,2,1,UNCO_K_RAYFIELD_1
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,kaidon rayfield,1,0,20,7,2,3,1,1,2,3,1,0,2,1,0,1,0,2,UNCO_K_RAYFIELD_1
 ,BYU-UNCO-11-18,Northern Colorado,BYU,kaidon rayfield,1,0,13,4,1,7,0,2,2,4,4,0,2,1,0,0,4,2,UNCO_K_RAYFIELD_1
 UNCO_C_TRAMBLE_2,,,,,,,,,,,,,,,,,,,,,,,
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,chiante tramble,2,0,11,0,0,2,0,1,0,0,1,3,0,0,0,0,1,0,UNCO_C_TRAMBLE_2
@@ -14644,30 +14793,36 @@ UNCO_C_TRAMBLE_2,,,,,,,,,,,,,,,,,,,,,,,
 UNCO_J_HAMMOND_22,,,,,,,,,,,,,,,,,,,,,,,
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,jeremiah hammond,22,0,14,2,1,2,0,0,0,0,1,0,0,1,0,1,0,0,UNCO_J_HAMMOND_22
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,jeremiah hammond,22,0,17,4,2,4,0,2,0,0,0,0,1,0,0,0,0,2,UNCO_J_HAMMOND_22
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,jeremiah hammond,22,1,26,5,1,8,1,3,2,2,6,2,0,0,1,2,4,0,UNCO_J_HAMMOND_22
 ,BYU-UNCO-11-18,Northern Colorado,BYU,jeremiah hammond,22,1,21,2,1,6,0,1,0,0,0,3,0,0,0,0,0,1,UNCO_J_HAMMOND_22
 UNCO_S_RAMIREZ_5,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,steven ramirez jr,5,0,14,3,0,3,0,3,3,4,2,0,1,0,0,0,2,0,UNCO_S_RAMIREZ_5
 UNCO_M_SHAREEF_23,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,manning shareef,23,0,15,0,0,1,0,1,0,0,4,1,3,0,1,1,3,3,UNCO_M_SHAREEF_23
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,manning shareef,23,0,26,13,5,9,2,4,1,2,4,3,0,0,0,2,2,3,UNCO_M_SHAREEF_23
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,manning shareef,23,1,32,16,5,6,2,3,4,5,3,0,3,0,0,1,2,1,UNCO_M_SHAREEF_23
 ,BYU-UNCO-11-18,Northern Colorado,BYU,manning shareef,23,1,24,11,4,8,3,6,0,2,1,2,3,1,0,0,1,1,UNCO_M_SHAREEF_23
 UNCO_V_DELANO_11,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,vincent delano,11,1,18,0,0,3,0,1,0,0,1,0,1,0,0,0,1,0,UNCO_V_DELANO_11
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,vincent delano,11,1,26,10,4,8,1,2,1,1,1,2,3,0,0,0,1,2,UNCO_V_DELANO_11
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,vincent delano,11,0,25,6,2,5,1,2,1,2,2,1,1,1,0,1,1,2,UNCO_V_DELANO_11
 ,BYU-UNCO-11-18,Northern Colorado,BYU,vincent delano,11,0,29,9,3,7,0,3,3,4,2,2,7,2,0,0,2,1,UNCO_V_DELANO_11
 UNCO_A_MAWIEN_3,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,ariik mawien,3,0,18,0,0,2,0,2,0,0,6,1,0,0,0,2,4,1,UNCO_A_MAWIEN_3
 UNCO_L_REYNOLDS_6,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,langston reynolds,6,1,22,4,1,5,0,1,2,7,2,1,3,0,0,0,2,2,UNCO_L_REYNOLDS_6
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,langston reynolds,6,1,33,7,3,11,0,0,1,3,4,4,3,0,0,1,3,3,UNCO_L_REYNOLDS_6
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,langston reynolds,6,1,34,10,3,8,1,2,3,6,9,5,7,2,0,1,8,5,UNCO_L_REYNOLDS_6
 ,BYU-UNCO-11-18,Northern Colorado,BYU,langston reynolds,6,1,31,9,4,6,0,0,1,2,3,3,3,3,0,0,3,3,UNCO_L_REYNOLDS_6
 UNCO_A_CRAWFORD_42,,,,,,,,,,,,,,,,,,,,,,,
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,andrew crawford,42,1,27,16,6,10,1,3,3,5,5,1,1,3,0,4,1,3,UNCO_A_CRAWFORD_42
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,andrew crawford,42,1,32,10,4,7,1,1,1,2,4,1,2,0,0,1,3,4,UNCO_A_CRAWFORD_42
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,andrew crawford,42,1,26,12,4,5,2,3,2,2,4,1,6,1,0,1,3,4,UNCO_A_CRAWFORD_42
 ,BYU-UNCO-11-18,Northern Colorado,BYU,andrew crawford,42,1,30,9,4,6,1,2,0,3,6,1,7,0,0,0,6,1,UNCO_A_CRAWFORD_42
 UNCO_H_CALDWELL_4,,,,,,,,,,,,,,,,,,,,,,,
 ,ASU-UNCO-11-6,Northern Colorado,Arizona State,hunter caldwell,4,1,28,11,3,11,3,8,2,2,3,0,1,0,0,0,3,5,UNCO_H_CALDWELL_4
 ,SDST-UNCO-11-14,Northern Colorado,South Dakota State,hunter caldwell,4,1,29,13,3,10,2,6,5,6,3,0,1,0,1,1,2,3,UNCO_H_CALDWELL_4
+,SELA-UNCO-11-24,Northern Colorado,Southeastern Louisiana,hunter caldwell,4,1,27,4,1,5,0,3,2,2,6,0,2,1,1,1,5,2,UNCO_H_CALDWELL_4
 ,BYU-UNCO-11-18,Northern Colorado,BYU,hunter caldwell,4,1,26,2,0,3,0,2,2,2,2,0,0,0,0,0,2,2,UNCO_H_CALDWELL_4
 UNCO_E_SHIELDS_33,,,,,,,,,,,,,,,,,,,,,,,
 ,BYU-UNCO-11-18,Northern Colorado,BYU,egan shields,33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,UNCO_E_SHIELDS_33
@@ -15609,6 +15764,7 @@ MISS_D_HASKINS_7,,,,,,,,,,,,,,,,,,,,,,,
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,dasear haskins,7,0,4,1,0,1,0,1,1,2,0,1,0,0,1,0,0,0,MISS_D_HASKINS_7
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,dasear haskins,7,0,7,3,1,1,1,1,0,0,2,0,0,0,0,0,2,0,MISS_D_HASKINS_7
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,dasear haskins,7,0,10,0,0,2,0,1,0,0,2,0,1,0,0,1,1,1,MISS_D_HASKINS_7
+,BYU-MISS-11-24,Ole Miss,BYU,dasear haskins,7,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,MISS_D_HASKINS_7
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,dasear haskins,7,0,9,4,2,2,0,0,0,0,0,1,1,0,0,0,0,1,MISS_D_HASKINS_7
 MISS_J_SAULSBERRY_5,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,jaron saulsberry,5,0,4,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,MISS_J_SAULSBERRY_5
@@ -15625,53 +15781,62 @@ MISS_Y_CONNOR_4,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,yohance connor,4,0,8,5,2,2,1,1,0,0,2,0,1,0,0,0,2,2,MISS_Y_CONNOR_4
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,yohance connor,4,0,8,6,2,2,1,1,1,2,1,1,0,2,0,0,1,2,MISS_Y_CONNOR_4
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,yohance connor,4,0,8,4,2,3,0,1,0,0,1,1,1,1,1,0,1,0,MISS_Y_CONNOR_4
+,BYU-MISS-11-24,Ole Miss,BYU,yohance connor,4,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,MISS_Y_CONNOR_4
 ,CLEM-MISS-11-23,Ole Miss,Clemson,yohance connor,4,0,2,1,0,0,0,0,1,2,0,0,0,1,0,0,0,1,MISS_Y_CONNOR_4
 MISS_C_BROWN_30,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,christian brown,30,0,10,11,4,5,0,0,3,4,3,0,1,1,0,2,1,2,MISS_C_BROWN_30
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,christian brown,30,0,10,12,5,6,0,0,2,4,4,0,0,0,0,3,1,0,MISS_C_BROWN_30
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,christian brown,30,0,12,6,2,3,0,0,2,3,0,0,0,0,0,0,0,2,MISS_C_BROWN_30
+,BYU-MISS-11-24,Ole Miss,BYU,christian brown,30,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,MISS_C_BROWN_30
 ,CLEM-MISS-11-23,Ole Miss,Clemson,christian brown,30,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,MISS_C_BROWN_30
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,christian brown,30,0,11,8,4,5,0,0,0,0,5,0,1,0,0,2,3,3,MISS_C_BROWN_30
 MISS_R_SIULEPA_13,,,,,,,,,,,,,,,,,,,,,,,
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,roman siulepa,13,1,12,9,2,3,0,0,5,7,3,0,2,1,1,2,1,3,MISS_R_SIULEPA_13
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,roman siulepa,13,1,17,0,0,2,0,0,0,0,4,2,1,1,1,1,3,2,MISS_R_SIULEPA_13
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,roman siulepa,13,1,22,4,2,9,0,3,0,0,7,2,1,0,1,2,5,2,MISS_R_SIULEPA_13
+,BYU-MISS-11-24,Ole Miss,BYU,roman siulepa,13,1,18,1,0,4,0,1,1,2,9,0,1,3,0,3,6,4,MISS_R_SIULEPA_13
 ,CLEM-MISS-11-23,Ole Miss,Clemson,roman siulepa,13,1,23,7,3,7,0,3,1,2,5,0,2,3,1,3,2,1,MISS_R_SIULEPA_13
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,roman siulepa,13,1,19,8,4,9,0,1,0,0,8,1,0,2,0,4,4,0,MISS_R_SIULEPA_13
 MISS_B_HENSHALL_10,,,,,,,,,,,,,,,,,,,,,,,
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,ben henshall,10,0,17,5,1,3,0,1,3,3,1,2,0,0,0,0,1,3,MISS_B_HENSHALL_10
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,ben henshall,10,0,20,13,4,8,2,6,3,3,1,3,1,2,0,0,1,1,MISS_B_HENSHALL_10
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,ben henshall,10,0,23,7,3,10,1,4,0,0,3,7,1,3,1,2,1,3,MISS_B_HENSHALL_10
+,BYU-MISS-11-24,Ole Miss,BYU,ben henshall,10,0,28,12,5,9,2,5,0,0,3,1,2,2,1,1,2,2,MISS_B_HENSHALL_10
 ,CLEM-MISS-11-23,Ole Miss,Clemson,ben henshall,10,0,26,15,6,10,2,5,1,1,2,5,2,2,0,0,2,1,MISS_B_HENSHALL_10
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,ben henshall,10,0,26,7,3,8,0,2,1,1,5,6,2,3,1,2,3,2,MISS_B_HENSHALL_10
 MISS_C_STEPHENSON_3,,,,,,,,,,,,,,,,,,,,,,,
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,corey stephenson,3,1,18,10,4,7,0,1,2,4,4,0,0,3,2,2,2,3,MISS_C_STEPHENSON_3
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,corey stephenson,3,1,19,11,5,10,1,2,0,0,7,0,3,1,0,5,2,2,MISS_C_STEPHENSON_3
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,corey stephenson,3,1,24,12,3,8,1,2,5,6,4,1,2,3,2,2,2,4,MISS_C_STEPHENSON_3
+,BYU-MISS-11-24,Ole Miss,BYU,corey stephenson,3,1,34,18,7,16,0,2,4,10,3,1,2,2,3,1,2,4,MISS_C_STEPHENSON_3
 ,CLEM-MISS-11-23,Ole Miss,Clemson,corey stephenson,3,1,27,17,5,10,2,6,5,7,4,1,1,2,2,0,4,2,MISS_C_STEPHENSON_3
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,corey stephenson,3,1,20,8,4,10,0,2,0,1,3,0,2,1,1,1,2,2,MISS_C_STEPHENSON_3
 MISS_S_TROUET_1,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,santiago trouet,1,0,19,12,6,8,0,0,0,1,7,0,0,2,0,1,6,0,MISS_S_TROUET_1
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,santiago trouet,1,0,19,8,3,5,0,1,2,2,7,2,1,1,2,1,6,2,MISS_S_TROUET_1
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,santiago trouet,1,0,22,15,6,8,1,1,2,3,7,5,1,1,0,1,6,1,MISS_S_TROUET_1
+,BYU-MISS-11-24,Ole Miss,BYU,santiago trouet,1,0,26,10,4,8,0,2,2,2,8,0,0,3,0,3,5,3,MISS_S_TROUET_1
 ,CLEM-MISS-11-23,Ole Miss,Clemson,santiago trouet,1,0,25,11,5,5,1,1,0,0,8,1,1,1,0,2,6,3,MISS_S_TROUET_1
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,santiago trouet,1,0,18,16,4,7,0,1,8,9,3,2,0,2,0,0,3,0,MISS_S_TROUET_1
 MISS_I_KAMARDINE_6,,,,,,,,,,,,,,,,,,,,,,,
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,ilias kamardine,6,1,21,3,1,5,1,3,0,0,4,3,0,0,0,0,4,2,MISS_I_KAMARDINE_6
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,ilias kamardine,6,1,26,12,3,8,1,3,5,5,0,7,0,1,0,0,0,0,MISS_I_KAMARDINE_6
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,ilias kamardine,6,1,28,3,1,5,1,4,0,2,1,5,0,4,0,0,1,1,MISS_I_KAMARDINE_6
+,BYU-MISS-11-24,Ole Miss,BYU,ilias kamardine,6,1,32,10,3,8,1,2,3,3,4,3,2,3,0,0,4,3,MISS_I_KAMARDINE_6
 ,CLEM-MISS-11-23,Ole Miss,Clemson,ilias kamardine,6,1,37,13,5,9,3,3,0,0,5,1,1,0,0,1,4,4,MISS_I_KAMARDINE_6
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,ilias kamardine,6,1,20,2,1,5,0,1,0,0,4,5,1,1,0,0,4,4,MISS_I_KAMARDINE_6
 MISS_P_PINKINS_23,,,,,,,,,,,,,,,,,,,,,,,
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,patton pinkins,23,1,24,16,5,7,3,4,3,4,3,2,1,3,0,2,1,1,MISS_P_PINKINS_23
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,patton pinkins,23,1,27,3,1,4,1,2,0,0,2,3,0,2,0,0,2,1,MISS_P_PINKINS_23
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,patton pinkins,23,1,27,19,7,8,4,5,1,1,1,2,0,3,1,0,1,2,MISS_P_PINKINS_23
+,BYU-MISS-11-24,Ole Miss,BYU,patton pinkins,23,1,18,2,1,3,0,1,0,0,1,0,0,0,0,1,0,3,MISS_P_PINKINS_23
 ,CLEM-MISS-11-23,Ole Miss,Clemson,patton pinkins,23,1,24,5,1,4,1,4,2,2,1,3,3,1,1,0,1,3,MISS_P_PINKINS_23
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,patton pinkins,23,1,26,9,4,4,1,1,0,0,5,1,0,0,0,2,3,1,MISS_P_PINKINS_23
 MISS_A_CLARK_0,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Ole Miss,Southeastern Louisiana,adam clark,0,1,25,23,10,13,1,3,2,4,3,3,1,2,0,1,2,2,MISS_A_CLARK_0
 ,ALCN-MISS-11-2,Ole Miss,Alcorn State,adam clark,0,1,26,17,7,12,0,2,3,4,2,7,2,1,1,0,2,3,MISS_A_CLARK_0
 ,CARK-MISS-11-6,Ole Miss,Central Arkansas,adam clark,0,1,30,13,6,14,1,3,0,0,4,6,1,1,0,0,4,2,MISS_A_CLARK_0
+,BYU-MISS-11-24,Ole Miss,BYU,adam clark,0,1,37,20,8,15,0,0,4,4,2,5,1,5,0,0,2,3,MISS_A_CLARK_0
 ,CLEM-MISS-11-23,Ole Miss,Clemson,adam clark,0,1,30,13,6,12,1,2,0,0,2,4,3,4,1,1,1,4,MISS_A_CLARK_0
 ,MISS-NICH-11-17,Ole Miss,Nicholls State,adam clark,0,1,24,9,3,10,1,4,2,2,4,3,2,4,0,1,3,1,MISS_A_CLARK_0
 Oral Roberts,,Oral Roberts,,,,,,,,,,,,,,,,,,,,,
@@ -15734,21 +15899,26 @@ ORE_J_EASTER_1,,,,,,,,,,,,,,,,,,,,,,,
 ,EWU-ORE-11-6,Oregon,Eastern Washington,jerry easter ii,1,0,3,0,0,1,0,1,0,0,1,2,0,0,0,0,1,0,ORE_J_EASTER_1
 ,MONT-ORE-11-2,Oregon,Montana,jerry easter ii,1,0,3,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,ORE_J_EASTER_1
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,jerry easter ii,1,0,11,6,3,4,0,1,0,0,0,2,0,0,0,0,0,2,ORE_J_EASTER_1
+,ORE-SJU-11-24,Oregon,St. Johns,jerry easter ii,1,0,19,14,4,5,0,0,6,8,2,3,1,0,1,0,2,1,ORE_J_EASTER_1
 ORE_P_COMPTON_9,,,,,,,,,,,,,,,,,,,,,,,
 ,MONT-ORE-11-2,Oregon,Montana,pharaoh compton,9,0,4,4,2,2,0,0,0,0,1,0,1,0,1,0,1,1,ORE_P_COMPTON_9
 ,EWU-ORE-11-6,Oregon,Eastern Washington,pharaoh compton,9,0,15,13,6,6,0,0,1,2,4,0,1,2,1,0,4,2,ORE_P_COMPTON_9
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,pharaoh compton,9,0,19,8,4,4,0,0,0,0,2,1,0,0,4,0,2,3,ORE_P_COMPTON_9
+,ORE-SJU-11-24,Oregon,St. Johns,pharaoh compton,9,0,15,6,2,2,0,0,2,4,2,0,0,0,0,1,1,2,ORE_P_COMPTON_9
 ORE_T_ARIZA_0,,,,,,,,,,,,,,,,,,,,,,,
 ,MONT-ORE-11-2,Oregon,Montana,tajh ariza,0,0,11,3,0,0,0,0,3,5,1,3,1,0,0,1,0,0,ORE_T_ARIZA_0
 ,EWU-ORE-11-6,Oregon,Eastern Washington,tajh ariza,0,0,14,7,3,4,0,1,1,2,3,3,1,1,1,1,2,2,ORE_T_ARIZA_0
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,tajh ariza,0,0,16,3,1,3,0,1,1,2,4,1,1,0,0,2,2,3,ORE_T_ARIZA_0
+,ORE-SJU-11-24,Oregon,St. Johns,tajh ariza,0,0,20,4,1,1,0,0,2,4,4,1,2,1,1,2,2,2,ORE_T_ARIZA_0
 ORE_J_JOHNSON_2,,,,,,,,,,,,,,,,,,,,,,,
 ,MONT-ORE-11-2,Oregon,Montana,jasper johnson,2,0,12,1,0,2,0,1,1,2,2,2,3,0,0,0,2,0,ORE_J_JOHNSON_2
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,jasper johnson,2,1,21,17,6,6,5,5,0,0,2,4,2,1,0,0,2,2,ORE_J_JOHNSON_2
 ,EWU-ORE-11-6,Oregon,Eastern Washington,jasper johnson,2,1,21,6,3,7,0,3,0,0,0,1,4,0,0,0,0,2,ORE_J_JOHNSON_2
+,ORE-SJU-11-24,Oregon,St. Johns,jasper johnson,2,1,12,13,6,11,0,4,1,1,1,0,2,1,0,0,1,1,ORE_J_JOHNSON_2
 ORE_S_SPURLOCK_11,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,seven spurlock,11,0,12,5,1,3,1,2,2,2,1,1,0,0,0,0,1,0,ORE_S_SPURLOCK_11
 ,EWU-ORE-11-6,Oregon,Eastern Washington,seven spurlock,11,0,15,4,2,6,0,2,0,0,4,2,0,0,0,2,2,1,ORE_S_SPURLOCK_11
+,ORE-SJU-11-24,Oregon,St. Johns,seven spurlock,11,0,16,3,1,5,1,1,0,0,4,0,1,0,0,2,2,0,ORE_S_SPURLOCK_11
 ORE_S_STEWART_13,,,,,,,,,,,,,,,,,,,,,,,
 ,MONT-ORE-11-2,Oregon,Montana,sean stewart,13,0,13,6,3,3,0,0,0,0,6,0,0,0,0,1,5,0,ORE_S_STEWART_13
 ,EWU-ORE-11-6,Oregon,Eastern Washington,sean stewart,13,0,18,6,3,5,0,0,0,1,9,1,2,1,2,3,6,4,ORE_S_STEWART_13
@@ -15757,25 +15927,31 @@ ORE_T_BOWEN_7,,,,,,,,,,,,,,,,,,,,,,,
 ,EWU-ORE-11-6,Oregon,Eastern Washington,taylor bol bowen,7,1,14,6,2,4,1,2,1,2,5,3,1,0,0,1,4,2,ORE_T_BOWEN_7
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,taylor bol bowen,7,1,16,10,3,6,2,4,2,2,6,4,1,2,0,1,5,0,ORE_T_BOWEN_7
 ,MONT-ORE-11-2,Oregon,Montana,taylor bol bowen,7,1,21,6,2,5,0,1,2,2,5,4,1,1,0,0,5,4,ORE_T_BOWEN_7
+,ORE-SJU-11-24,Oregon,St. Johns,taylor bol bowen,7,1,12,0,0,1,0,1,0,0,0,1,0,0,1,0,0,3,ORE_T_BOWEN_7
 ORE_A_MEADOW_8,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,andrew meadow,8,1,15,9,3,6,3,6,0,0,1,0,1,1,0,0,1,1,ORE_A_MEADOW_8
 ,EWU-ORE-11-6,Oregon,Eastern Washington,andrew meadow,8,1,17,8,3,7,1,3,1,1,0,0,0,1,0,0,0,1,ORE_A_MEADOW_8
 ,MONT-ORE-11-2,Oregon,Montana,andrew meadow,8,1,27,14,6,7,2,3,0,0,1,1,0,0,0,0,1,2,ORE_A_MEADOW_8
+,ORE-SJU-11-24,Oregon,St. Johns,andrew meadow,8,1,20,6,1,6,0,3,4,4,3,0,0,1,0,1,2,0,ORE_A_MEADOW_8
 ORE_M_EWIN_12,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,malique ewin,12,1,17,8,4,5,0,0,0,0,13,3,1,0,2,5,8,0,ORE_M_EWIN_12
 ,EWU-ORE-11-6,Oregon,Eastern Washington,malique ewin,12,1,19,10,3,4,0,0,4,4,7,7,1,0,0,1,6,1,ORE_M_EWIN_12
 ,MONT-ORE-11-2,Oregon,Montana,malique ewin,12,1,24,14,6,11,0,0,2,4,13,2,1,1,0,2,11,0,ORE_M_EWIN_12
+,ORE-SJU-11-24,Oregon,St. Johns,malique ewin,12,1,25,7,3,4,0,0,1,3,4,0,1,0,2,1,3,3,ORE_M_EWIN_12
 ORE_F_PAYNE_4,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,fred payne,4,1,18,9,4,9,1,5,0,0,0,5,0,2,0,0,0,0,ORE_F_PAYNE_4
 ,EWU-ORE-11-6,Oregon,Eastern Washington,fred payne,4,1,25,16,6,9,4,6,0,0,1,2,0,2,0,0,1,2,ORE_F_PAYNE_4
 ,MONT-ORE-11-2,Oregon,Montana,fred payne,4,1,32,12,6,11,0,2,0,0,1,5,0,0,0,0,1,1,ORE_F_PAYNE_4
+,ORE-SJU-11-24,Oregon,St. Johns,fred payne,4,1,29,12,4,10,0,3,4,5,4,2,2,0,1,0,4,0,ORE_F_PAYNE_4
 ORE_D_ARISTODE_3,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,dwayne aristode,3,0,18,9,3,6,2,4,1,1,2,1,1,0,1,0,2,3,ORE_D_ARISTODE_3
 ,EWU-ORE-11-6,Oregon,Eastern Washington,dwayne aristode,3,0,18,2,1,3,0,2,0,0,3,1,1,1,0,1,2,3,ORE_D_ARISTODE_3
+,ORE-SJU-11-24,Oregon,St. Johns,dwayne aristode,3,0,13,5,2,2,1,1,0,0,1,0,3,0,0,0,1,5,ORE_D_ARISTODE_3
 ORE_W_LIN_23,,,,,,,,,,,,,,,,,,,,,,,
 ,MVSU-ORE-11-11,Oregon,Mississippi Valley State,wei lin,23,0,18,8,3,5,2,4,0,0,1,8,1,2,0,0,1,3,ORE_W_LIN_23
 ,MONT-ORE-11-2,Oregon,Montana,wei lin,23,0,18,10,4,5,2,2,0,0,1,1,1,0,0,0,1,2,ORE_W_LIN_23
 ,EWU-ORE-11-6,Oregon,Eastern Washington,wei lin,23,0,21,20,7,9,3,5,3,3,0,4,2,3,0,0,0,1,ORE_W_LIN_23
+,ORE-SJU-11-24,Oregon,St. Johns,wei lin,23,0,19,9,4,8,1,2,0,0,1,2,1,0,0,1,0,3,ORE_W_LIN_23
 ORE_T_RILEY_5,,,,,,,,,,,,,,,,,,,,,,,
 ,MONT-ORE-11-2,Oregon,Montana,tyrone riley iv,5,1,33,17,6,11,1,2,4,6,2,3,1,4,2,1,1,3,ORE_T_RILEY_5
 Oregon State,,Oregon State,,,,,,,,,,,,,,,,,,,,,
@@ -16479,49 +16655,58 @@ PROV_R_SABOL_2,,,,,,,,,,,,,,,,,,,,,,,
 ,BRY-PROV-11-10,Providence,Bryant,ryan sabol,2,0,4,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,PROV_R_SABOL_2
 ,COLO-PROV-11-14,Providence,Colorado,ryan sabol,2,0,5,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,PROV_R_SABOL_2
 ,ME-PROV-11-2,Providence,Maine,ryan sabol,2,0,15,0,0,2,0,2,0,0,0,0,0,1,0,0,0,0,PROV_R_SABOL_2
+,ARIZ-PROV-11-24,Providence,Arizona,ryan sabol,2,0,11,0,0,3,0,3,0,0,0,0,1,0,0,0,0,0,PROV_R_SABOL_2
 ,PROV-VCU-11-23,Providence,VCU,ryan sabol,2,0,5,0,0,0,0,0,0,0,0,0,3,0,0,0,0,0,PROV_R_SABOL_2
 ,PROV-SHU-11-17,Providence,Sacred Heart,ryan sabol,2,0,18,7,1,4,1,4,4,6,0,1,1,1,0,0,0,1,PROV_R_SABOL_2
 PROV_J_BARDWELL_3,,,,,,,,,,,,,,,,,,,,,,,
 ,NEB-PROV-11-7,Providence,Nebraska,javon bardwell,3,0,4,0,0,1,0,1,0,0,1,0,2,0,0,0,1,1,PROV_J_BARDWELL_3
 ,BRY-PROV-11-10,Providence,Bryant,javon bardwell,3,0,6,0,0,0,0,0,0,2,1,0,1,0,0,0,1,2,PROV_J_BARDWELL_3
 ,ME-PROV-11-2,Providence,Maine,javon bardwell,3,0,14,12,4,8,2,3,2,4,3,0,1,0,1,0,3,1,PROV_J_BARDWELL_3
+,ARIZ-PROV-11-24,Providence,Arizona,javon bardwell,3,0,7,2,1,2,0,1,0,0,1,0,0,0,0,0,1,1,PROV_J_BARDWELL_3
 ,PROV-SHU-11-17,Providence,Sacred Heart,javon bardwell,3,0,9,3,1,2,0,1,1,2,4,0,0,0,0,1,3,0,PROV_J_BARDWELL_3
 PROV_A_PAGE_7,,,,,,,,,,,,,,,,,,,,,,,
 ,ME-PROV-11-2,Providence,Maine,arrinten page,7,1,7,2,1,2,0,1,0,0,0,0,0,0,0,0,0,0,PROV_A_PAGE_7
 ,COLO-PROV-11-14,Providence,Colorado,arrinten page,7,0,27,13,5,13,3,7,0,0,6,2,3,0,1,1,5,2,PROV_A_PAGE_7
+,ARIZ-PROV-11-24,Providence,Arizona,arrinten page,7,1,12,5,2,5,1,3,0,0,0,0,1,0,1,0,0,5,PROV_A_PAGE_7
 ,PROV-VCU-11-23,Providence,VCU,arrinten page,7,1,28,13,5,11,1,2,2,4,4,3,5,0,1,0,4,2,PROV_A_PAGE_7
 ,PROV-SHU-11-17,Providence,Sacred Heart,arrinten page,7,1,21,18,7,11,2,6,2,4,7,2,1,0,2,1,6,2,PROV_A_PAGE_7
 PROV_S_ALETAN_20,,,,,,,,,,,,,,,,,,,,,,,
 ,ME-PROV-11-2,Providence,Maine,samson aletan,20,0,7,0,0,1,0,0,0,0,2,0,0,0,1,1,1,4,PROV_S_ALETAN_20
+,ARIZ-PROV-11-24,Providence,Arizona,samson aletan,20,0,13,2,1,3,0,0,0,0,2,1,1,0,0,1,1,2,PROV_S_ALETAN_20
 ,PROV-VCU-11-23,Providence,VCU,samson aletan,20,0,15,4,2,5,0,0,0,0,2,0,0,0,0,1,1,3,PROV_S_ALETAN_20
 ,PROV-SHU-11-17,Providence,Sacred Heart,samson aletan,20,0,14,6,3,3,0,0,0,1,2,1,1,0,0,1,1,2,PROV_S_ALETAN_20
 PROV_E_SAUNDERS_45,,,,,,,,,,,,,,,,,,,,,,,
 ,ME-PROV-11-2,Providence,Maine,elijah saunders,45,0,7,8,3,3,2,2,0,0,1,0,1,0,0,1,0,0,PROV_E_SAUNDERS_45
 ,BRY-PROV-11-10,Providence,Bryant,elijah saunders,45,0,11,4,2,5,0,3,0,0,0,1,0,0,0,0,0,2,PROV_E_SAUNDERS_45
 ,NEB-PROV-11-7,Providence,Nebraska,elijah saunders,45,0,22,2,1,5,0,4,0,0,1,0,0,0,0,1,0,1,PROV_E_SAUNDERS_45
+,ARIZ-PROV-11-24,Providence,Arizona,elijah saunders,45,0,10,8,3,4,2,3,0,0,2,0,1,0,0,1,1,0,PROV_E_SAUNDERS_45
 ,PROV-VCU-11-23,Providence,VCU,elijah saunders,45,0,6,0,0,0,0,0,0,0,2,0,1,0,0,0,2,2,PROV_E_SAUNDERS_45
 PROV_L_MARANGON_13,,,,,,,,,,,,,,,,,,,,,,,
 ,BRY-PROV-11-10,Providence,Bryant,leonardo marangon,13,1,11,0,0,2,0,2,0,0,0,0,1,3,0,0,0,3,PROV_L_MARANGON_13
 ,COLO-PROV-11-14,Providence,Colorado,leonardo marangon,13,1,15,3,1,5,1,4,0,0,3,1,0,0,0,2,1,1,PROV_L_MARANGON_13
 ,NEB-PROV-11-7,Providence,Nebraska,leonardo marangon,13,1,21,12,5,12,2,8,0,0,4,1,3,0,0,2,2,5,PROV_L_MARANGON_13
 ,ME-PROV-11-2,Providence,Maine,leonardo marangon,13,1,23,7,2,9,2,6,1,2,3,3,0,1,1,1,2,3,PROV_L_MARANGON_13
+,ARIZ-PROV-11-24,Providence,Arizona,leonardo marangon,13,0,11,0,0,2,0,2,0,0,4,0,0,0,0,0,4,3,PROV_L_MARANGON_13
 ,PROV-VCU-11-23,Providence,VCU,leonardo marangon,13,0,27,2,1,3,0,2,0,0,9,2,1,1,0,4,5,3,PROV_L_MARANGON_13
 ,PROV-SHU-11-17,Providence,Sacred Heart,leonardo marangon,13,0,15,12,5,9,2,4,0,0,4,2,0,0,0,2,2,1,PROV_L_MARANGON_13
 PROV_C_WALTERS_4,,,,,,,,,,,,,,,,,,,,,,,
 ,BRY-PROV-11-10,Providence,Bryant,clyde walters,4,0,15,9,3,5,0,1,3,3,6,4,2,3,1,3,3,3,PROV_C_WALTERS_4
 ,COLO-PROV-11-14,Providence,Colorado,clyde walters,4,0,19,6,2,4,1,3,1,2,3,0,0,1,1,1,2,1,PROV_C_WALTERS_4
+,ARIZ-PROV-11-24,Providence,Arizona,clyde walters,4,0,3,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,PROV_C_WALTERS_4
 ,PROV-VCU-11-23,Providence,VCU,clyde walters,4,0,11,0,0,0,0,0,0,0,2,0,0,1,0,0,2,2,PROV_C_WALTERS_4
 ,PROV-SHU-11-17,Providence,Sacred Heart,clyde walters,4,1,27,7,2,5,1,3,2,3,2,1,2,0,0,0,2,0,PROV_C_WALTERS_4
 PROV_R_MELA_11,,,,,,,,,,,,,,,,,,,,,,,
 ,COLO-PROV-11-14,Providence,Colorado,ryan mela,11,1,17,7,3,6,1,4,0,0,2,2,5,2,0,0,2,1,PROV_R_MELA_11
 ,ME-PROV-11-2,Providence,Maine,ryan mela,11,1,20,13,4,11,0,2,5,8,6,2,0,0,0,5,1,3,PROV_R_MELA_11
 ,NEB-PROV-11-7,Providence,Nebraska,ryan mela,11,1,27,9,4,12,1,5,0,0,8,2,3,0,1,4,4,2,PROV_R_MELA_11
+,ARIZ-PROV-11-24,Providence,Arizona,ryan mela,11,1,33,22,8,13,2,4,4,8,4,1,2,2,0,2,2,2,PROV_R_MELA_11
 ,PROV-VCU-11-23,Providence,VCU,ryan mela,11,1,38,23,10,15,3,6,0,0,6,2,2,3,0,3,3,1,PROV_R_MELA_11
 PROV_M_BYRD_21,,,,,,,,,,,,,,,,,,,,,,,
 ,NEB-PROV-11-7,Providence,Nebraska,miles byrd,21,1,18,5,1,5,1,5,2,2,2,0,3,0,1,1,1,4,PROV_M_BYRD_21
 ,ME-PROV-11-2,Providence,Maine,miles byrd,21,1,25,10,3,8,2,5,2,2,5,3,0,7,1,0,5,4,PROV_M_BYRD_21
 ,COLO-PROV-11-14,Providence,Colorado,miles byrd,21,1,37,17,6,19,2,13,3,5,7,2,2,10,2,0,7,1,PROV_M_BYRD_21
 ,BRY-PROV-11-10,Providence,Bryant,miles byrd,21,1,37,12,3,9,2,7,4,4,7,5,4,4,1,1,6,1,PROV_M_BYRD_21
+,ARIZ-PROV-11-24,Providence,Arizona,miles byrd,21,1,34,6,2,8,2,6,0,0,5,1,2,3,0,2,3,3,PROV_M_BYRD_21
 ,PROV-VCU-11-23,Providence,VCU,miles byrd,21,1,27,7,2,8,1,7,2,2,3,3,1,2,2,0,3,4,PROV_M_BYRD_21
 ,PROV-SHU-11-17,Providence,Sacred Heart,miles byrd,21,1,34,14,6,12,2,7,0,0,3,6,3,3,2,0,3,2,PROV_M_BYRD_21
 PROV_J_BANNARBIE_10,,,,,,,,,,,,,,,,,,,,,,,
@@ -16529,6 +16714,7 @@ PROV_J_BANNARBIE_10,,,,,,,,,,,,,,,,,,,,,,,
 ,ME-PROV-11-2,Providence,Maine,jacob bannarbie,10,0,25,14,7,7,0,0,0,0,10,1,1,1,0,5,5,4,PROV_J_BANNARBIE_10
 ,COLO-PROV-11-14,Providence,Colorado,jacob bannarbie,10,1,27,6,2,2,0,0,2,4,8,1,2,2,0,3,5,2,PROV_J_BANNARBIE_10
 ,BRY-PROV-11-10,Providence,Bryant,jacob bannarbie,10,1,29,9,4,4,0,0,1,2,10,3,2,2,1,3,7,2,PROV_J_BANNARBIE_10
+,ARIZ-PROV-11-24,Providence,Arizona,jacob bannarbie,10,1,21,6,2,5,0,0,2,2,2,0,0,0,0,0,2,5,PROV_J_BANNARBIE_10
 ,PROV-VCU-11-23,Providence,VCU,jacob bannarbie,10,1,10,2,1,1,0,0,0,0,2,0,1,0,0,0,2,2,PROV_J_BANNARBIE_10
 ,PROV-SHU-11-17,Providence,Sacred Heart,jacob bannarbie,10,1,10,4,2,2,0,0,0,0,4,0,2,0,0,1,3,3,PROV_J_BANNARBIE_10
 PROV_G_HIGHTOWER_9,,,,,,,,,,,,,,,,,,,,,,,
@@ -16536,6 +16722,7 @@ PROV_G_HIGHTOWER_9,,,,,,,,,,,,,,,,,,,,,,,
 ,NEB-PROV-11-7,Providence,Nebraska,gavin hightower,9,0,30,5,1,4,0,1,3,4,5,0,4,1,0,3,2,2,PROV_G_HIGHTOWER_9
 ,ME-PROV-11-2,Providence,Maine,gavin hightower,9,0,30,5,2,7,0,3,1,2,3,7,2,5,0,1,2,5,PROV_G_HIGHTOWER_9
 ,BRY-PROV-11-10,Providence,Bryant,gavin hightower,9,0,32,4,2,5,0,0,0,0,2,2,4,2,0,1,1,1,PROV_G_HIGHTOWER_9
+,ARIZ-PROV-11-24,Providence,Arizona,gavin hightower,9,0,14,8,3,5,0,1,2,3,0,0,0,1,0,0,0,0,PROV_G_HIGHTOWER_9
 ,PROV-VCU-11-23,Providence,VCU,gavin hightower,9,0,18,2,1,1,0,0,0,0,1,0,2,0,0,0,1,1,PROV_G_HIGHTOWER_9
 ,PROV-SHU-11-17,Providence,Sacred Heart,gavin hightower,9,1,23,1,0,0,0,0,1,2,5,1,2,1,0,2,3,3,PROV_G_HIGHTOWER_9
 PROV_D_VANTERPOOL_22,,,,,,,,,,,,,,,,,,,,,,,
@@ -16546,6 +16733,7 @@ PROV_M_MACK_24,,,,,,,,,,,,,,,,,,,,,,,
 ,COLO-PROV-11-14,Providence,Colorado,malik mack,24,1,29,9,3,11,1,6,2,2,4,5,1,1,0,3,1,3,PROV_M_MACK_24
 ,NEB-PROV-11-7,Providence,Nebraska,malik mack,24,1,29,8,1,8,1,4,5,5,2,3,0,1,0,1,1,2,PROV_M_MACK_24
 ,BRY-PROV-11-10,Providence,Bryant,malik mack,24,1,32,19,8,14,3,5,0,0,2,3,1,1,0,1,1,1,PROV_M_MACK_24
+,ARIZ-PROV-11-24,Providence,Arizona,malik mack,24,1,33,7,3,14,0,5,1,1,7,6,2,3,0,5,2,2,PROV_M_MACK_24
 ,PROV-VCU-11-23,Providence,VCU,malik mack,24,1,40,19,8,15,2,5,1,2,2,4,2,2,2,0,2,2,PROV_M_MACK_24
 ,PROV-SHU-11-17,Providence,Sacred Heart,malik mack,24,0,29,14,4,6,2,3,4,4,1,6,1,0,0,0,1,2,PROV_M_MACK_24
 Purdue,,Purdue,,,,,,,,,,,,,,,,,,,,,
@@ -19106,6 +19294,7 @@ Southeastern Louisiana,,Southeastern Louisiana,,,,,,,,,,,,,,,,,,,,,
 SELA_D_AKOUE_10,,,,,,,,,,,,,,,,,,,,,,,
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,daniel akoue,10,0,4,0,0,1,0,1,0,0,0,0,1,0,0,0,0,3,SELA_D_AKOUE_10
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,daniel akoue,10,0,6,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,SELA_D_AKOUE_10
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,daniel akoue,10,0,7,0,0,0,0,0,0,0,1,0,0,0,0,0,1,3,SELA_D_AKOUE_10
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,daniel akoue,10,0,12,0,0,1,0,1,0,0,1,0,0,1,4,0,1,1,SELA_D_AKOUE_10
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,daniel akoue,10,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,SELA_D_AKOUE_10
 SELA_L_SUBER_0,,,,,,,,,,,,,,,,,,,,,,,
@@ -19116,6 +19305,7 @@ SELA_T_BAILEY_4,,,,,,,,,,,,,,,,,,,,,,,
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,tybo bailey,4,0,7,0,0,2,0,2,0,0,0,0,2,1,0,0,0,2,SELA_T_BAILEY_4
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,tybo bailey,4,0,12,3,1,3,1,3,0,0,0,0,0,0,0,0,0,1,SELA_T_BAILEY_4
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,tybo bailey,4,0,13,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,SELA_T_BAILEY_4
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,tybo bailey,4,1,29,13,5,9,2,5,1,1,2,3,2,1,0,1,1,3,SELA_T_BAILEY_4
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,tybo bailey,4,0,30,14,5,9,2,4,2,5,2,0,2,1,0,0,2,2,SELA_T_BAILEY_4
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,tybo bailey,4,0,13,2,1,2,0,1,0,0,0,0,0,1,0,0,0,3,SELA_T_BAILEY_4
 SELA_H_MUHAMMAD_11,,,,,,,,,,,,,,,,,,,,,,,
@@ -19130,42 +19320,49 @@ SELA_G_SANFORD_9,,,,,,,,,,,,,,,,,,,,,,,
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,gio sanford,9,0,14,1,0,0,0,0,1,2,1,0,0,0,0,0,1,3,SELA_G_SANFORD_9
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,gio sanford,9,0,14,4,2,3,0,1,0,0,4,1,2,1,0,3,1,2,SELA_G_SANFORD_9
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,gio sanford,9,0,17,2,1,1,0,0,0,0,0,0,1,0,0,0,0,1,SELA_G_SANFORD_9
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,gio sanford,9,1,18,4,2,5,0,3,0,0,1,0,1,2,0,0,1,3,SELA_G_SANFORD_9
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,gio sanford,9,0,14,7,3,4,0,0,1,1,2,0,1,0,0,1,1,4,SELA_G_SANFORD_9
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,gio sanford,9,0,12,0,0,0,0,0,0,0,2,0,1,0,0,1,1,2,SELA_G_SANFORD_9
 SELA_G_SHOEMAKER_32,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,garrett shoemaker,32,1,15,4,1,1,0,0,2,4,1,0,1,0,0,1,0,3,SELA_G_SHOEMAKER_32
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,garrett shoemaker,32,1,20,2,1,4,0,1,0,2,5,0,0,1,0,4,1,3,SELA_G_SHOEMAKER_32
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,garrett shoemaker,32,1,22,8,3,5,2,3,0,0,6,2,2,2,0,3,3,4,SELA_G_SHOEMAKER_32
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,garrett shoemaker,32,1,18,2,1,3,0,1,0,2,4,0,0,1,0,0,4,2,SELA_G_SHOEMAKER_32
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,garrett shoemaker,32,1,14,0,0,1,0,0,0,0,4,0,1,1,0,1,3,1,SELA_G_SHOEMAKER_32
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,garrett shoemaker,32,1,21,0,0,2,0,2,0,0,4,1,2,0,0,1,3,2,SELA_G_SHOEMAKER_32
 SELA_Q_ALLEN_8,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,quincy allen,8,1,15,3,1,4,1,4,0,0,2,0,3,0,0,0,2,2,SELA_Q_ALLEN_8
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,quincy allen,8,1,23,6,2,7,0,3,2,2,3,4,1,0,1,1,2,0,SELA_Q_ALLEN_8
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,quincy allen,8,1,26,16,5,12,4,8,2,2,3,0,2,1,1,0,3,2,SELA_Q_ALLEN_8
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,quincy allen,8,0,23,6,3,10,0,3,0,0,3,0,2,0,1,0,3,1,SELA_Q_ALLEN_8
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,quincy allen,8,1,13,1,0,3,0,0,1,2,1,0,2,1,0,0,1,0,SELA_Q_ALLEN_8
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,quincy allen,8,1,30,19,7,19,3,8,2,2,10,0,2,0,3,6,4,2,SELA_Q_ALLEN_8
 SELA_Y_NDJONGA_23,,,,,,,,,,,,,,,,,,,,,,,
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,yanis ndjonga,23,1,16,5,2,2,0,0,1,2,2,0,0,0,1,0,2,2,SELA_Y_NDJONGA_23
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,yanis ndjonga,23,1,18,13,5,12,3,6,0,0,6,1,1,0,1,3,3,3,SELA_Y_NDJONGA_23
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,yanis ndjonga,23,1,23,4,2,3,0,0,0,0,2,0,0,1,1,0,2,1,SELA_Y_NDJONGA_23
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,yanis ndjonga,23,1,30,8,4,8,0,0,0,0,4,1,0,2,1,2,2,2,SELA_Y_NDJONGA_23
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,yanis ndjonga,23,1,15,2,1,7,0,1,0,0,1,0,0,1,0,1,0,1,SELA_Y_NDJONGA_23
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,yanis ndjonga,23,1,28,8,4,11,0,1,0,0,8,0,1,3,0,5,3,2,SELA_Y_NDJONGA_23
 SELA_J_FURMAN_1,,,,,,,,,,,,,,,,,,,,,,,
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,jackson furman,1,0,19,5,2,8,1,5,0,0,2,0,1,1,0,1,1,4,SELA_J_FURMAN_1
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,jackson furman,1,0,26,21,6,11,5,9,4,5,3,2,1,1,0,0,3,3,SELA_J_FURMAN_1
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,jackson furman,1,0,29,13,4,9,1,2,4,5,4,0,5,0,2,1,3,2,SELA_J_FURMAN_1
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,jackson furman,1,0,24,5,2,5,1,3,0,0,0,1,1,3,0,0,0,3,SELA_J_FURMAN_1
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,jackson furman,1,1,12,5,0,2,0,2,5,5,0,0,2,1,0,0,0,5,SELA_J_FURMAN_1
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,jackson furman,1,1,28,9,2,9,2,6,3,3,2,1,3,0,0,2,0,4,SELA_J_FURMAN_1
 SELA_A_SIMS_2,,,,,,,,,,,,,,,,,,,,,,,
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,ashley sims ii,2,0,23,3,0,6,0,3,3,4,5,0,2,0,0,2,3,2,SELA_A_SIMS_2
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,ashley sims ii,2,0,25,8,3,7,0,2,2,2,6,2,4,0,1,3,3,1,SELA_A_SIMS_2
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,ashley sims ii,2,0,29,18,7,8,3,3,1,1,2,1,1,0,1,0,2,1,SELA_A_SIMS_2
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,ashley sims ii,2,0,22,6,3,6,0,1,0,2,2,0,0,0,0,0,2,1,SELA_A_SIMS_2
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,ashley sims ii,2,0,19,2,1,3,0,1,0,0,1,2,0,1,0,0,1,0,SELA_A_SIMS_2
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,ashley sims ii,2,0,29,4,2,10,0,4,0,0,4,2,2,0,0,3,1,0,SELA_A_SIMS_2
 SELA_T_ROLISON_3,,,,,,,,,,,,,,,,,,,,,,,
 ,LR-SELA-11-7,Southeastern Louisiana,Little Rock,tyler rolison,3,1,30,16,5,11,2,3,4,6,6,6,6,1,1,2,4,3,SELA_T_ROLISON_3
 ,MISS-SELA-11-10,Southeastern Louisiana,Ole Miss,tyler rolison,3,1,32,7,3,14,0,4,1,2,2,1,4,0,0,1,1,3,SELA_T_ROLISON_3
 ,AUB-SELA-11-4,Southeastern Louisiana,Auburn,tyler rolison,3,1,32,6,2,9,0,4,2,2,1,4,2,1,0,0,1,3,SELA_T_ROLISON_3
+,SELA-UNCO-11-24,Southeastern Louisiana,Northern Colorado,tyler rolison,3,1,29,26,7,12,2,5,10,11,2,4,3,3,0,0,2,3,SELA_T_ROLISON_3
 ,KENN-SELA-11-20,Southeastern Louisiana,Kennesaw State,tyler rolison,3,1,32,18,5,12,0,3,8,12,3,1,3,1,0,0,3,4,SELA_T_ROLISON_3
 ,SELA-TA&M-11-16,Southeastern Louisiana,Texas A&M,tyler rolison,3,1,33,27,8,12,5,8,6,6,2,8,4,3,0,1,1,3,SELA_T_ROLISON_3
 SELA_T_PERRY_6,,,,,,,,,,,,,,,,,,,,,,,
@@ -19515,15 +19712,18 @@ SUU_B_JOHNSON_0,,,,,,,,,,,,,,,,,,,,,,,
 SUU_D_HALL_2,,,,,,,,,,,,,,,,,,,,,,,
 ,HPU-SUU-11-12,Southern Utah,High Point,dezhon hall,2,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,SUU_D_HALL_2
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,dezhon hall,2,0,7,0,0,3,0,2,0,0,0,0,0,0,0,0,0,0,SUU_D_HALL_2
+,FIU-SUU-11-24,Southern Utah,FIU,dezhon hall,2,0,13,0,0,2,0,1,0,0,0,0,1,2,0,0,0,0,SUU_D_HALL_2
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,dezhon hall,2,0,9,6,3,5,0,2,0,0,0,0,1,1,0,0,0,0,SUU_D_HALL_2
 ,SUU-TEX-11-19,Southern Utah,Texas,dezhon hall,2,0,10,0,0,2,0,0,0,0,1,1,1,0,0,1,0,1,SUU_D_HALL_2
 SUU_D_SMITH_6,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,dj smith,6,0,4,2,0,0,0,0,2,4,0,1,0,0,0,0,0,0,SUU_D_SMITH_6
+,FIU-SUU-11-24,Southern Utah,FIU,dj smith,6,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,SUU_D_SMITH_6
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,dj smith,6,0,10,8,3,5,0,0,2,2,2,0,2,0,0,2,0,3,SUU_D_SMITH_6
 ,SUU-TEX-11-19,Southern Utah,Texas,dj smith,6,0,11,2,1,4,0,2,0,0,0,1,1,0,0,0,0,2,SUU_D_SMITH_6
 SUU_M_PROTSENKO_32,,,,,,,,,,,,,,,,,,,,,,,
 ,HPU-SUU-11-12,Southern Utah,High Point,mikhail protsenko,32,0,5,4,2,2,0,0,0,0,0,0,5,0,0,0,0,4,SUU_M_PROTSENKO_32
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,mikhail protsenko,32,0,9,2,0,0,0,0,2,3,1,0,2,1,0,0,1,1,SUU_M_PROTSENKO_32
+,FIU-SUU-11-24,Southern Utah,FIU,mikhail protsenko,32,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,SUU_M_PROTSENKO_32
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,mikhail protsenko,32,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,SUU_M_PROTSENKO_32
 ,SUU-TEX-11-19,Southern Utah,Texas,mikhail protsenko,32,0,3,0,0,0,0,0,0,0,0,0,2,0,0,0,0,3,SUU_M_PROTSENKO_32
 SUU_J_BROWN_10,,,,,,,,,,,,,,,,,,,,,,,
@@ -19534,41 +19734,49 @@ SUU_J_BROWN_10,,,,,,,,,,,,,,,,,,,,,,,
 SUU_D_SANDERS_5,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,dylan sanders,5,1,14,2,1,2,0,0,0,0,2,0,1,1,0,0,2,1,SUU_D_SANDERS_5
 ,HPU-SUU-11-12,Southern Utah,High Point,dylan sanders,5,1,27,7,3,8,1,6,0,0,5,0,2,2,0,3,2,1,SUU_D_SANDERS_5
+,FIU-SUU-11-24,Southern Utah,FIU,dylan sanders,5,1,16,8,2,3,1,1,3,4,2,0,3,0,0,0,2,4,SUU_D_SANDERS_5
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,dylan sanders,5,1,29,17,5,9,5,9,2,2,4,2,0,2,0,3,1,2,SUU_D_SANDERS_5
 ,SUU-TEX-11-19,Southern Utah,Texas,dylan sanders,5,1,28,11,4,8,3,6,0,0,3,3,2,1,0,1,2,1,SUU_D_SANDERS_5
 SUU_J_NICHOLLS_7,,,,,,,,,,,,,,,,,,,,,,,
 ,HPU-SUU-11-12,Southern Utah,High Point,jajuan nicholls,7,1,15,3,1,4,0,0,1,4,2,1,3,0,1,0,2,4,SUU_J_NICHOLLS_7
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,jajuan nicholls,7,1,26,12,5,16,0,1,2,4,10,0,3,0,2,3,7,2,SUU_J_NICHOLLS_7
+,FIU-SUU-11-24,Southern Utah,FIU,jajuan nicholls,7,1,34,16,7,16,0,0,2,3,11,0,0,0,0,2,9,1,SUU_J_NICHOLLS_7
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,jajuan nicholls,7,1,15,4,1,2,0,0,2,3,5,1,1,0,0,1,4,4,SUU_J_NICHOLLS_7
 ,SUU-TEX-11-19,Southern Utah,Texas,jajuan nicholls,7,1,25,12,6,8,0,0,0,1,4,1,2,0,2,1,3,2,SUU_J_NICHOLLS_7
 SUU_C_DEGRAFFENRIED_33,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,chase degraffenried,33,1,15,7,2,3,2,2,1,2,1,2,0,0,0,1,0,3,SUU_C_DEGRAFFENRIED_33
 ,HPU-SUU-11-12,Southern Utah,High Point,chase degraffenried,33,1,16,8,2,3,2,3,2,2,2,1,2,1,0,1,1,0,SUU_C_DEGRAFFENRIED_33
+,FIU-SUU-11-24,Southern Utah,FIU,chase degraffenried,33,0,24,0,0,6,0,3,0,0,5,0,0,1,0,4,1,1,SUU_C_DEGRAFFENRIED_33
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,chase degraffenried,33,0,19,11,4,8,1,5,2,3,2,3,0,1,1,0,2,0,SUU_C_DEGRAFFENRIED_33
 ,SUU-TEX-11-19,Southern Utah,Texas,chase degraffenried,33,0,13,3,1,2,1,2,0,0,0,0,0,0,0,0,0,1,SUU_C_DEGRAFFENRIED_33
 SUU_J_RIAK_11,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,juok riak,11,0,17,3,1,4,0,1,1,2,1,1,0,0,0,0,1,1,SUU_J_RIAK_11
 ,HPU-SUU-11-12,Southern Utah,High Point,juok riak,11,0,19,0,0,2,0,1,0,0,2,2,1,0,0,1,1,3,SUU_J_RIAK_11
+,FIU-SUU-11-24,Southern Utah,FIU,juok riak,11,0,14,8,4,5,0,1,0,0,3,0,2,1,0,3,0,1,SUU_J_RIAK_11
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,juok riak,11,0,13,2,1,3,0,0,0,2,3,1,2,0,0,2,1,2,SUU_J_RIAK_11
 ,SUU-TEX-11-19,Southern Utah,Texas,juok riak,11,0,11,3,1,5,1,5,0,0,1,0,0,1,0,0,1,5,SUU_J_RIAK_11
 SUU_A_BRELAND_22,,,,,,,,,,,,,,,,,,,,,,,
 ,HPU-SUU-11-12,Southern Utah,High Point,anthony breland,22,0,18,10,4,9,2,5,0,0,5,1,4,0,0,3,2,1,SUU_A_BRELAND_22
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,anthony breland,22,0,20,7,2,8,1,4,2,2,1,0,1,0,0,1,0,0,SUU_A_BRELAND_22
+,FIU-SUU-11-24,Southern Utah,FIU,anthony breland,22,0,17,12,5,10,1,2,1,1,1,2,1,1,0,0,1,2,SUU_A_BRELAND_22
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,anthony breland,22,0,13,4,1,3,1,3,1,2,2,2,2,0,0,0,2,3,SUU_A_BRELAND_22
 ,SUU-TEX-11-19,Southern Utah,Texas,anthony breland,22,0,13,6,1,4,0,0,4,7,1,2,1,0,0,1,0,0,SUU_A_BRELAND_22
 SUU_C_BARCLAY_24,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,cale barclay,24,1,20,3,0,2,0,2,3,4,3,1,0,1,0,3,0,4,SUU_C_BARCLAY_24
 ,HPU-SUU-11-12,Southern Utah,High Point,cale barclay,24,1,25,10,4,9,0,2,2,4,3,2,1,1,1,1,2,3,SUU_C_BARCLAY_24
+,FIU-SUU-11-24,Southern Utah,FIU,cale barclay,24,1,20,5,1,3,0,0,3,4,1,3,3,0,0,0,1,1,SUU_C_BARCLAY_24
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,cale barclay,24,1,24,15,7,8,0,1,1,2,3,2,1,0,0,1,2,3,SUU_C_BARCLAY_24
 ,SUU-TEX-11-19,Southern Utah,Texas,cale barclay,24,1,18,3,1,2,0,0,1,3,1,1,3,1,1,1,0,3,SUU_C_BARCLAY_24
 SUU_R_DAVIS_3,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,rashaad davis,3,0,22,2,1,3,0,1,0,0,0,4,3,0,0,0,0,2,SUU_R_DAVIS_3
 ,HPU-SUU-11-12,Southern Utah,High Point,rashaad davis,3,0,24,1,0,8,0,1,1,4,3,6,5,1,0,2,1,1,SUU_R_DAVIS_3
+,FIU-SUU-11-24,Southern Utah,FIU,rashaad davis,3,1,28,8,3,6,0,1,2,2,3,4,4,4,0,1,2,1,SUU_R_DAVIS_3
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,rashaad davis,3,1,31,17,7,15,1,3,2,3,4,3,4,1,0,1,3,4,SUU_R_DAVIS_3
 ,SUU-TEX-11-19,Southern Utah,Texas,rashaad davis,3,1,30,10,3,9,2,3,2,2,4,5,5,2,0,0,4,2,SUU_R_DAVIS_3
 SUU_J_FEROAH_35,,,,,,,,,,,,,,,,,,,,,,,
 ,SUU-WAKE-11-14,Southern Utah,Wake Forest,jaiden feroah,35,1,29,6,2,6,0,2,2,2,0,0,1,1,0,0,0,1,SUU_J_FEROAH_35
 ,HPU-SUU-11-12,Southern Utah,High Point,jaiden feroah,35,1,32,8,3,5,1,3,1,3,10,2,2,1,2,4,6,2,SUU_J_FEROAH_35
+,FIU-SUU-11-24,Southern Utah,FIU,jaiden feroah,35,1,31,9,2,7,1,2,4,4,8,1,4,0,1,2,6,3,SUU_J_FEROAH_35
 ,ARST-SUU-11-23,Southern Utah,Arkansas State,jaiden feroah,35,1,33,18,6,11,1,3,5,7,11,2,4,2,3,7,4,3,SUU_J_FEROAH_35
 ,SUU-TEX-11-19,Southern Utah,Texas,jaiden feroah,35,1,33,15,5,9,2,4,3,4,9,0,3,1,0,1,8,3,SUU_J_FEROAH_35
 SUU_Z_KIDD_4,,,,,,,,,,,,,,,,,,,,,,,
@@ -19664,6 +19872,7 @@ SJU_B_SANE_0,,,,,,,,,,,,,,,,,,,,,,,
 ,SJU-SYR-11-15,St. Johns,Syracuse,babacar sane,0,0,4,0,0,2,0,0,0,0,2,0,1,0,0,0,2,1,SJU_B_SANE_0
 ,MONM-SJU-11-2,St. Johns,Monmouth,babacar sane,0,0,10,5,2,5,0,0,1,2,2,0,0,0,0,1,1,0,SJU_B_SANE_0
 ,COLG-SJU-11-11,St. Johns,Colgate,babacar sane,0,0,16,9,4,7,1,2,0,0,6,0,3,1,0,3,3,3,SJU_B_SANE_0
+,ORE-SJU-11-24,St. Johns,Oregon,babacar sane,0,0,6,2,1,1,0,0,0,0,1,0,1,0,0,0,1,1,SJU_B_SANE_0
 ,SIE-SJU-11-18,St. Johns,Siena,babacar sane,0,0,19,10,5,8,0,2,0,0,4,1,0,1,0,2,2,1,SJU_B_SANE_0
 SJU_L_STOJKOVIC_30,,,,,,,,,,,,,,,,,,,,,,,
 ,COLG-SJU-11-11,St. Johns,Colgate,lazar stojkovic,30,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,SJU_L_STOJKOVIC_30
@@ -19681,50 +19890,59 @@ SJU_R_BAILEY_13,,,,,,,,,,,,,,,,,,,,,,,
 ,COLG-SJU-11-11,St. Johns,Colgate,reed bailey,13,0,16,2,1,1,0,0,0,0,0,0,0,0,0,0,0,2,SJU_R_BAILEY_13
 ,IONA-SJU-11-8,St. Johns,Iona,reed bailey,13,0,16,4,2,7,0,0,0,0,3,3,0,0,0,1,2,0,SJU_R_BAILEY_13
 ,MONM-SJU-11-2,St. Johns,Monmouth,reed bailey,13,0,16,5,1,2,0,0,3,4,5,0,1,1,0,2,3,4,SJU_R_BAILEY_13
+,ORE-SJU-11-24,St. Johns,Oregon,reed bailey,13,0,11,2,1,2,0,0,0,0,0,1,0,1,1,0,0,1,SJU_R_BAILEY_13
 ,SIE-SJU-11-18,St. Johns,Siena,reed bailey,13,0,10,0,0,0,0,0,0,0,1,2,0,0,0,0,1,0,SJU_R_BAILEY_13
 SJU_T_EDEMA_23,,,,,,,,,,,,,,,,,,,,,,,
 ,IONA-SJU-11-8,St. Johns,Iona,theo edema,23,0,10,2,0,0,0,0,2,2,0,0,0,0,0,0,0,3,SJU_T_EDEMA_23
+,ORE-SJU-11-24,St. Johns,Oregon,theo edema,23,0,8,0,0,1,0,0,0,0,1,0,1,0,0,0,1,1,SJU_T_EDEMA_23
 ,SIE-SJU-11-18,St. Johns,Siena,theo edema,23,0,14,4,2,2,0,0,0,0,2,1,1,0,2,0,2,3,SJU_T_EDEMA_23
 SJU_L_LIOTOPOULOS_31,,,,,,,,,,,,,,,,,,,,,,,
 ,SJU-SYR-11-15,St. Johns,Syracuse,lefteris liotopoulos,31,0,12,7,1,3,0,2,5,6,1,1,1,0,0,0,1,1,SJU_L_LIOTOPOULOS_31
 ,COLG-SJU-11-11,St. Johns,Colgate,lefteris liotopoulos,31,0,14,13,4,6,3,4,2,2,3,1,0,1,0,1,2,0,SJU_L_LIOTOPOULOS_31
 ,IONA-SJU-11-8,St. Johns,Iona,lefteris liotopoulos,31,0,17,10,2,4,2,3,4,5,3,0,0,0,0,0,3,1,SJU_L_LIOTOPOULOS_31
 ,MONM-SJU-11-2,St. Johns,Monmouth,lefteris liotopoulos,31,0,19,3,1,6,1,3,0,0,1,0,0,1,0,0,1,1,SJU_L_LIOTOPOULOS_31
+,ORE-SJU-11-24,St. Johns,Oregon,lefteris liotopoulos,31,0,19,2,0,1,0,0,2,2,2,0,2,1,0,0,2,3,SJU_L_LIOTOPOULOS_31
 ,SIE-SJU-11-18,St. Johns,Siena,lefteris liotopoulos,31,0,23,21,7,12,3,7,4,4,2,1,2,0,0,0,2,1,SJU_L_LIOTOPOULOS_31
 SJU_Z_MARONKA_8,,,,,,,,,,,,,,,,,,,,,,,
 ,COLG-SJU-11-11,St. Johns,Colgate,zsombor maronka,8,0,14,0,0,3,0,3,0,0,3,2,0,0,1,2,1,0,SJU_Z_MARONKA_8
 ,MONM-SJU-11-2,St. Johns,Monmouth,zsombor maronka,8,1,14,0,0,2,0,2,0,1,2,2,1,1,2,0,2,2,SJU_Z_MARONKA_8
 ,IONA-SJU-11-8,St. Johns,Iona,zsombor maronka,8,0,18,12,3,4,2,3,4,5,0,1,0,0,0,0,0,2,SJU_Z_MARONKA_8
+,ORE-SJU-11-24,St. Johns,Oregon,zsombor maronka,8,0,10,3,1,1,1,1,0,0,1,0,0,0,1,0,1,3,SJU_Z_MARONKA_8
 ,SIE-SJU-11-18,St. Johns,Siena,zsombor maronka,8,0,20,8,3,5,2,4,0,0,4,3,0,0,0,2,2,2,SJU_Z_MARONKA_8
 SJU_I_JACKSON_11,,,,,,,,,,,,,,,,,,,,,,,
 ,COLG-SJU-11-11,St. Johns,Colgate,ian jackson,11,1,20,17,6,10,3,5,2,2,3,1,0,1,0,1,2,0,SJU_I_JACKSON_11
 ,IONA-SJU-11-8,St. Johns,Iona,ian jackson,11,1,20,17,7,12,3,8,0,0,3,0,0,0,0,0,3,0,SJU_I_JACKSON_11
 ,MONM-SJU-11-2,St. Johns,Monmouth,ian jackson,11,1,22,15,6,12,3,5,0,0,2,0,2,1,0,0,2,5,SJU_I_JACKSON_11
 ,SJU-SYR-11-15,St. Johns,Syracuse,ian jackson,11,1,29,14,5,12,2,6,2,2,1,3,2,2,1,0,1,0,SJU_I_JACKSON_11
+,ORE-SJU-11-24,St. Johns,Oregon,ian jackson,11,1,30,21,7,13,1,5,6,6,4,4,0,0,0,0,4,2,SJU_I_JACKSON_11
 ,SIE-SJU-11-18,St. Johns,Siena,ian jackson,11,1,22,22,9,15,3,8,1,1,1,3,1,0,0,1,0,0,SJU_I_JACKSON_11
 SJU_R_PREY_17,,,,,,,,,,,,,,,,,,,,,,,
 ,COLG-SJU-11-11,St. Johns,Colgate,ruben prey,17,1,21,11,3,7,1,4,4,6,8,1,2,1,2,3,5,2,SJU_R_PREY_17
 ,IONA-SJU-11-8,St. Johns,Iona,ruben prey,17,1,23,5,2,4,0,1,1,3,5,3,1,1,0,3,2,2,SJU_R_PREY_17
 ,MONM-SJU-11-2,St. Johns,Monmouth,ruben prey,17,1,25,2,0,5,0,1,2,2,4,1,3,1,0,3,1,1,SJU_R_PREY_17
 ,SJU-SYR-11-15,St. Johns,Syracuse,ruben prey,17,1,32,11,3,9,1,4,4,4,6,2,1,2,3,0,6,3,SJU_R_PREY_17
+,ORE-SJU-11-24,St. Johns,Oregon,ruben prey,17,1,29,15,4,6,0,0,7,8,4,2,2,1,0,3,1,3,SJU_R_PREY_17
 ,SIE-SJU-11-18,St. Johns,Siena,ruben prey,17,1,16,0,0,1,0,0,0,0,6,3,1,0,0,1,5,2,SJU_R_PREY_17
 SJU_T_YESSOUFOU_24,,,,,,,,,,,,,,,,,,,,,,,
 ,IONA-SJU-11-8,St. Johns,Iona,tounde yessoufou,24,1,21,23,9,14,4,7,1,3,7,1,0,3,2,3,4,0,SJU_T_YESSOUFOU_24
 ,MONM-SJU-11-2,St. Johns,Monmouth,tounde yessoufou,24,0,22,12,3,8,1,4,5,6,5,2,1,2,1,1,4,1,SJU_T_YESSOUFOU_24
 ,COLG-SJU-11-11,St. Johns,Colgate,tounde yessoufou,24,1,24,15,5,10,2,5,3,4,4,0,1,3,0,2,2,0,SJU_T_YESSOUFOU_24
 ,SJU-SYR-11-15,St. Johns,Syracuse,tounde yessoufou,24,1,38,19,8,11,1,2,2,2,14,1,3,1,0,3,11,3,SJU_T_YESSOUFOU_24
+,ORE-SJU-11-24,St. Johns,Oregon,tounde yessoufou,24,1,24,14,5,13,0,2,4,4,6,2,0,2,2,4,2,3,SJU_T_YESSOUFOU_24
 ,SIE-SJU-11-18,St. Johns,Siena,tounde yessoufou,24,1,15,12,4,10,3,7,1,2,7,2,0,2,0,3,4,2,SJU_T_YESSOUFOU_24
 SJU_K_HALL_7,,,,,,,,,,,,,,,,,,,,,,,
 ,IONA-SJU-11-8,St. Johns,Iona,keyshawn hall,7,1,23,13,5,10,1,3,2,2,4,0,0,0,0,2,2,0,SJU_K_HALL_7
 ,COLG-SJU-11-11,St. Johns,Colgate,keyshawn hall,7,1,24,17,5,9,2,4,5,7,3,4,3,0,0,1,2,2,SJU_K_HALL_7
 ,MONM-SJU-11-2,St. Johns,Monmouth,keyshawn hall,7,1,33,26,9,16,1,3,7,7,9,2,3,2,0,3,6,1,SJU_K_HALL_7
 ,SJU-SYR-11-15,St. Johns,Syracuse,keyshawn hall,7,1,37,18,8,18,1,4,1,1,7,5,2,1,1,3,4,2,SJU_K_HALL_7
+,ORE-SJU-11-24,St. Johns,Oregon,keyshawn hall,7,1,29,17,6,11,1,2,4,5,3,3,2,0,0,0,3,2,SJU_K_HALL_7
 ,SIE-SJU-11-18,St. Johns,Siena,keyshawn hall,7,1,22,20,7,14,2,9,4,4,5,5,0,1,0,1,4,1,SJU_K_HALL_7
 SJU_Q_ELLIS_4,,,,,,,,,,,,,,,,,,,,,,,
 ,IONA-SJU-11-8,St. Johns,Iona,quinn ellis,4,1,24,7,3,5,0,1,1,2,5,11,1,3,0,0,5,2,SJU_Q_ELLIS_4
 ,COLG-SJU-11-11,St. Johns,Colgate,quinn ellis,4,1,32,6,2,7,0,2,2,2,6,9,0,4,1,0,6,2,SJU_Q_ELLIS_4
 ,MONM-SJU-11-2,St. Johns,Monmouth,quinn ellis,4,1,34,8,3,5,0,2,2,3,5,7,1,5,0,0,5,1,SJU_Q_ELLIS_4
 ,SJU-SYR-11-15,St. Johns,Syracuse,quinn ellis,4,1,39,10,4,6,0,0,2,3,2,6,3,3,0,0,2,3,SJU_Q_ELLIS_4
+,ORE-SJU-11-24,St. Johns,Oregon,quinn ellis,4,1,34,14,6,9,0,1,2,2,8,8,3,1,0,0,8,5,SJU_Q_ELLIS_4
 ,SIE-SJU-11-18,St. Johns,Siena,quinn ellis,4,1,22,14,6,10,2,5,0,0,5,10,1,2,1,0,5,3,SJU_Q_ELLIS_4
 SJU_F_KONSTANTINIDIS_2,,,,,,,,,,,,,,,,,,,,,,,
 ,SIE-SJU-11-18,St. Johns,Siena,fotis konstantinidis,2,0,1,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,SJU_F_KONSTANTINIDIS_2
@@ -20280,11 +20498,13 @@ TCU_R_HUNT_33,,,,,,,,,,,,,,,,,,,,,,,
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,ryan hunt,33,0,11,5,2,2,0,0,1,2,1,0,0,0,0,1,0,0,TCU_R_HUNT_33
 ,LIN-TCU-11-2,TCU,Lindenwood,ryan hunt,33,0,14,5,2,4,0,0,1,2,8,1,1,1,1,3,5,2,TCU_R_HUNT_33
 ,SOU-TCU-11-6,TCU,Southern,ryan hunt,33,0,19,7,3,3,0,0,1,2,5,1,1,0,1,0,5,0,TCU_R_HUNT_33
+,MIA-TCU-11-24,TCU,Miami FL,ryan hunt,33,0,13,6,3,3,0,0,0,0,1,0,0,1,0,1,0,2,TCU_R_HUNT_33
 TCU_T_LINCOLN_0,,,,,,,,,,,,,,,,,,,,,,,
 ,MILW-TCU-11-13,TCU,Milwaukee,trent lincoln,0,0,11,1,0,1,0,0,1,2,2,1,1,0,0,0,2,1,TCU_T_LINCOLN_0
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,trent lincoln,0,0,12,0,0,1,0,1,0,0,1,2,0,0,0,0,1,1,TCU_T_LINCOLN_0
 ,SOU-TCU-11-6,TCU,Southern,trent lincoln,0,0,21,8,2,7,1,4,3,4,0,2,0,2,0,0,0,1,TCU_T_LINCOLN_0
 ,LIN-TCU-11-2,TCU,Lindenwood,trent lincoln,0,0,29,12,4,7,3,4,1,2,3,3,2,1,0,1,2,0,TCU_T_LINCOLN_0
+,MIA-TCU-11-24,TCU,Miami FL,trent lincoln,0,0,7,2,1,1,0,0,0,0,1,0,0,0,0,0,1,2,TCU_T_LINCOLN_0
 ,TA&M-TCU-11-19,TCU,Texas A&M,trent lincoln,0,0,7,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,TCU_T_LINCOLN_0
 TCU_R_AIZPURS_8,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,ricards aizpurs,8,0,12,7,2,6,0,2,3,3,0,0,0,1,0,0,0,0,TCU_R_AIZPURS_8
@@ -20294,6 +20514,7 @@ TCU_X_EDMONDS_24,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,xavier edmonds,24,1,22,13,5,10,1,1,2,2,11,1,3,1,2,5,6,3,TCU_X_EDMONDS_24
 ,MILW-TCU-11-13,TCU,Milwaukee,xavier edmonds,24,1,28,18,6,15,0,1,6,8,13,1,1,2,3,4,9,3,TCU_X_EDMONDS_24
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,xavier edmonds,24,1,37,17,4,12,1,5,8,15,9,4,3,1,2,4,5,4,TCU_X_EDMONDS_24
+,MIA-TCU-11-24,TCU,Miami FL,xavier edmonds,24,1,32,12,4,9,1,3,3,6,7,3,5,1,2,2,5,3,TCU_X_EDMONDS_24
 ,TA&M-TCU-11-19,TCU,Texas A&M,xavier edmonds,24,1,29,16,6,11,2,4,2,5,6,2,1,0,3,0,6,4,TCU_X_EDMONDS_24
 TCU_L_BAMGBOYE_9,,,,,,,,,,,,,,,,,,,,,,,
 ,LIN-TCU-11-2,TCU,Lindenwood,luke bamgboye,9,1,13,0,0,2,0,0,0,0,3,0,0,2,0,1,2,3,TCU_L_BAMGBOYE_9
@@ -20301,32 +20522,38 @@ TCU_G_SYKES_11,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,gavin sykes,11,0,16,11,2,7,2,5,5,5,1,4,0,2,1,0,1,4,TCU_G_SYKES_11
 ,MILW-TCU-11-13,TCU,Milwaukee,gavin sykes,11,0,27,11,2,8,2,6,5,6,4,0,1,0,0,0,4,0,TCU_G_SYKES_11
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,gavin sykes,11,0,38,14,3,10,3,8,5,6,3,2,1,0,0,1,2,0,TCU_G_SYKES_11
+,MIA-TCU-11-24,TCU,Miami FL,gavin sykes,11,0,27,14,4,9,3,5,3,4,3,1,0,0,0,0,3,2,TCU_G_SYKES_11
 ,TA&M-TCU-11-19,TCU,Texas A&M,gavin sykes,11,0,28,14,4,7,4,7,2,2,1,2,0,1,0,0,1,2,TCU_G_SYKES_11
 TCU_B_HARDING_2,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,brock harding,2,1,22,10,4,7,2,4,0,0,2,12,1,1,0,0,2,0,TCU_B_HARDING_2
 ,LIN-TCU-11-2,TCU,Lindenwood,brock harding,2,1,26,17,4,10,2,3,7,8,5,5,4,1,0,1,4,3,TCU_B_HARDING_2
 ,MILW-TCU-11-13,TCU,Milwaukee,brock harding,2,1,34,13,4,8,1,2,4,6,4,7,3,3,0,1,3,1,TCU_B_HARDING_2
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,brock harding,2,1,45,14,5,15,2,5,2,2,3,8,2,3,0,1,2,2,TCU_B_HARDING_2
+,MIA-TCU-11-24,TCU,Miami FL,brock harding,2,1,35,8,2,6,0,2,4,4,2,9,1,3,0,1,1,4,TCU_B_HARDING_2
 ,TA&M-TCU-11-19,TCU,Texas A&M,brock harding,2,1,40,18,5,11,3,7,5,6,2,11,4,2,1,0,2,1,TCU_B_HARDING_2
 TCU_T_TOOLSON_55,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,tanner toolson,55,1,25,13,4,8,2,3,3,4,3,3,0,1,0,2,1,2,TCU_T_TOOLSON_55
 ,MILW-TCU-11-13,TCU,Milwaukee,tanner toolson,55,1,27,6,2,6,1,4,1,4,5,0,0,1,0,3,2,1,TCU_T_TOOLSON_55
 ,LIN-TCU-11-2,TCU,Lindenwood,tanner toolson,55,1,27,10,3,8,0,3,4,5,3,1,1,0,1,1,2,2,TCU_T_TOOLSON_55
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,tanner toolson,55,1,32,11,3,10,1,5,4,5,3,4,1,4,0,2,1,4,TCU_T_TOOLSON_55
+,MIA-TCU-11-24,TCU,Miami FL,tanner toolson,55,1,13,2,1,1,0,0,0,0,1,0,1,1,0,0,1,0,TCU_T_TOOLSON_55
 ,TA&M-TCU-11-19,TCU,Texas A&M,tanner toolson,55,1,33,13,4,10,2,4,3,4,5,3,0,1,1,2,3,3,TCU_T_TOOLSON_55
 TCU_M_ROBINSON_5,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,micah robinson,5,1,25,18,5,6,4,5,4,5,2,3,1,3,0,0,2,5,TCU_M_ROBINSON_5
 ,LIN-TCU-11-2,TCU,Lindenwood,micah robinson,5,1,26,19,5,7,2,3,7,10,3,4,3,1,1,0,3,3,TCU_M_ROBINSON_5
 ,MILW-TCU-11-13,TCU,Milwaukee,micah robinson,5,1,34,12,6,14,0,4,0,1,7,2,3,2,1,2,5,0,TCU_M_ROBINSON_5
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,micah robinson,5,1,44,27,9,17,2,6,7,10,5,0,4,2,2,3,2,3,TCU_M_ROBINSON_5
+,MIA-TCU-11-24,TCU,Miami FL,micah robinson,5,1,37,27,7,13,1,3,12,14,5,1,3,1,0,0,5,4,TCU_M_ROBINSON_5
 ,TA&M-TCU-11-19,TCU,Texas A&M,micah robinson,5,1,34,14,4,9,3,6,3,4,4,2,5,2,0,0,4,4,TCU_M_ROBINSON_5
 TCU_D_THOMAS_15,,,,,,,,,,,,,,,,,,,,,,,
 ,SOU-TCU-11-6,TCU,Southern,dj thomas,15,1,27,11,2,4,0,1,7,7,3,0,3,1,0,1,2,2,TCU_D_THOMAS_15
 ,MILW-TCU-11-13,TCU,Milwaukee,dj thomas,15,1,28,15,3,10,0,2,9,9,4,0,2,1,2,1,3,0,TCU_D_THOMAS_15
 ,LIN-TCU-11-2,TCU,Lindenwood,dj thomas,15,0,28,19,5,11,2,3,7,7,3,1,1,5,0,2,1,2,TCU_D_THOMAS_15
 ,TCU-ULM-11-10,TCU,Louisiana Monroe,dj thomas,15,1,29,10,3,7,1,2,3,4,5,0,0,0,0,1,4,2,TCU_D_THOMAS_15
+,MIA-TCU-11-24,TCU,Miami FL,dj thomas,15,0,11,2,0,1,0,1,2,2,2,1,1,0,0,0,2,2,TCU_D_THOMAS_15
 ,TA&M-TCU-11-19,TCU,Texas A&M,dj thomas,15,0,20,7,2,5,0,2,3,3,2,0,2,0,0,1,1,2,TCU_D_THOMAS_15
 TCU_R_AVILA_21,,,,,,,,,,,,,,,,,,,,,,,
+,MIA-TCU-11-24,TCU,Miami FL,robbie avila,21,1,25,11,4,6,2,4,1,2,2,1,0,0,2,0,2,3,TCU_R_AVILA_21
 ,TA&M-TCU-11-19,TCU,Texas A&M,robbie avila,21,1,34,10,3,8,0,4,4,6,4,2,0,0,0,0,4,0,TCU_R_AVILA_21
 Temple,,Temple,,,,,,,,,,,,,,,,,,,,,
 TEM_E_SUAREZ_23,,,,,,,,,,,,,,,,,,,,,,,
