@@ -1,36 +1,36 @@
 ,,,,,
-,TEAM1,TEAM2,,MM,11
-Teams,Southern Utah,FIU,,DD,30
-Acronyms,SUU,FIU,,YYYY,2026
-Conference,WAC,CUSA,,,
-Coach,Rob Jeter,Joey Cantens,,,
+,TEAM1,TEAM2,,MM,12
+Teams,Kent State,Wyoming,,DD,1
+Acronyms,KENT,WYO,,YYYY,2026
+Conference,MAC,Mountain West,,,
+Coach,Rob Senderoff,Sundance Wicks,,,
 Location,ERROR,ERROR,,,
-HAN,NEUTRAL,NEUTRAL,,ID,FIU-SUU-11-30
+HAN,NEUTRAL,NEUTRAL,,ID,KENT-WYO-12-1
 ML,ERROR,ERROR,,Location,ERROR
 Spread,,,,Home,ERROR
 OverUnder,ERROR,ERROR,,Favorite,ERROR
-1H,40,39,,Line,ERROR
-2H,26,42,,OverUnder,ERROR
+1H,34,36,,Line,ERROR
+2H,44,39,,OverUnder,ERROR
 OT,NA,NA,,ML1,ERROR
-TOTAL,66,81,,ML2,ERROR
-FGM,24,30,,1,ERROR
-FGA,58,61,,2,ERROR
-3M,3,7,,,
-3A,11,26,,,
-FTM,15,14,,,
-FTA,18,16,,66,81
-REB,34,33,,,
-OREB,12,10,,,
-DREB,22,23,,,
-AST,10,17,,,
-STL,9,11,,,
-BLK,1,6,,,
-TURN,20,15,,,
-POTURN,10,29,,,
-FBPTS,6,17,,,
-PTSPNT,38,40,,,
-FOUL,15,19,,,
+TOTAL,78,75,,ML2,ERROR
+FGM,30,24,,1,ERROR
+FGA,58,49,,2,ERROR
+3M,9,10,,,
+3A,19,24,,,
+FTM,9,17,,,
+FTA,16,19,,78,75
+REB,28,30,,,
+OREB,13,10,,,
+DREB,15,20,,,
+AST,19,18,,,
+STL,12,4,,,
+BLK,4,0,,,
+TURN,11,18,,,
+POTURN,21,8,,,
+FBPTS,15,5,,,
+PTSPNT,36,28,,,
+FOUL,19,15,,,
 TECH,0,0,,,
-FLAG,0,0,,,
-LLEAD,6,18,,,
-PLEAD,45,52,,,
+FLAG,1,0,,,
+LLEAD,9,3,,,
+PLEAD,66,18,,,
