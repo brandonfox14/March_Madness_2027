@@ -1,36 +1,36 @@
 ,,,,,
-,TEAM1,TEAM2,,MM,12
-Teams,Kent State,Wyoming,,DD,1
-Acronyms,KENT,WYO,,YYYY,2026
-Conference,MAC,Mountain West,,,
-Coach,Rob Senderoff,Sundance Wicks,,,
+,TEAM1,TEAM2,,MM,11
+Teams,Tarleton State,Weber State,,DD,25
+Acronyms,TAR,WEB,,YYYY,2026
+Conference,WAC,Big Sky,,,
+Coach,Eric Haut,Eric Duft,,,
 Location,ERROR,ERROR,,,
-HAN,NEUTRAL,NEUTRAL,,ID,KENT-WYO-12-1
+HAN,NEUTRAL,NEUTRAL,,ID,TAR-WEB-11-25
 ML,ERROR,ERROR,,Location,ERROR
 Spread,,,,Home,ERROR
 OverUnder,ERROR,ERROR,,Favorite,ERROR
-1H,34,36,,Line,ERROR
-2H,44,39,,OverUnder,ERROR
-OT,NA,NA,,ML1,ERROR
-TOTAL,78,75,,ML2,ERROR
-FGM,30,24,,1,ERROR
-FGA,58,49,,2,ERROR
-3M,9,10,,,
-3A,19,24,,,
-FTM,9,17,,,
-FTA,16,19,,78,75
-REB,28,30,,,
-OREB,13,10,,,
-DREB,15,20,,,
-AST,19,18,,,
-STL,12,4,,,
-BLK,4,0,,,
-TURN,11,18,,,
-POTURN,21,8,,,
-FBPTS,15,5,,,
-PTSPNT,36,28,,,
-FOUL,19,15,,,
+1H,34,44,,Line,ERROR
+2H,41,31,,OverUnder,ERROR
+OT,12,14,,ML1,ERROR
+TOTAL,87,89,,ML2,ERROR
+FGM,33,31,,1,ERROR
+FGA,67,64,,2,ERROR
+3M,9,8,,,
+3A,26,27,,,
+FTM,12,19,,,
+FTA,18,23,,87,89
+REB,33,39,,,
+OREB,9,12,,,
+DREB,24,27,,,
+AST,17,17,,,
+STL,12,10,,,
+BLK,4,2,,,
+TURN,16,19,,,
+POTURN,21,11,,,
+FBPTS,12,15,,,
+PTSPNT,44,42,,,
+FOUL,21,15,,,
 TECH,0,0,,,
-FLAG,1,0,,,
-LLEAD,9,3,,,
-PLEAD,66,18,,,
+FLAG,0,0,,,
+LLEAD,3,16,,,
+PLEAD,8,83,,,
