@@ -1,36 +1,36 @@
 ,,,,,
 ,TEAM1,TEAM2,,MM,11
-Teams,Tarleton State,Weber State,,DD,25
-Acronyms,TAR,WEB,,YYYY,2026
-Conference,WAC,Big Sky,,,
-Coach,Eric Haut,Eric Duft,,,
-Location,ERROR,ERROR,,,
-HAN,NEUTRAL,NEUTRAL,,ID,TAR-WEB-11-25
-ML,ERROR,ERROR,,Location,ERROR
-Spread,,,,Home,ERROR
-OverUnder,ERROR,ERROR,,Favorite,ERROR
-1H,34,44,,Line,ERROR
-2H,41,31,,OverUnder,ERROR
-OT,12,14,,ML1,ERROR
-TOTAL,87,89,,ML2,ERROR
-FGM,33,31,,1,ERROR
-FGA,67,64,,2,ERROR
-3M,9,8,,,
-3A,26,27,,,
-FTM,12,19,,,
-FTA,18,23,,87,89
-REB,33,39,,,
-OREB,9,12,,,
-DREB,24,27,,,
-AST,17,17,,,
-STL,12,10,,,
-BLK,4,2,,,
-TURN,16,19,,,
-POTURN,21,11,,,
-FBPTS,12,15,,,
-PTSPNT,44,42,,,
-FOUL,21,15,,,
+Teams,Stanford,Saint Louis,,DD,25
+Acronyms,STAN,SLU,,YYYY,2026
+Conference,ACC,A10,,,
+Coach,Kyle Smith,Josh Schertz,,,
+Location,"Palm Springs, CA","Palm Springs, CA",,,
+HAN,NEUTRAL,NEUTRAL,,ID,SLU-STAN-11-25
+ML,164,-198,,Location,"Palm Springs, CA"
+Spread,4.5,-4.5,,Home,Neutral
+OverUnder,152.5,152.5,,Favorite,SLU
+1H,33,36,,Line,-4.5
+2H,31,30,,OverUnder,152.5
+OT,NA,NA,,ML1,164
+TOTAL,64,66,,ML2,-198
+FGM,22,24,,1,Stanford
+FGA,62,53,,2,Saint Louis
+3M,9,5,,,
+3A,29,23,,,
+FTM,11,13,,,
+FTA,17,17,,64,66
+REB,34,34,,,
+OREB,9,5,,,
+DREB,25,29,,,
+AST,13,16,,,
+STL,9,3,,,
+BLK,4,11,,,
+TURN,9,11,,,
+POTURN,15,6,,,
+FBPTS,9,7,,,
+PTSPNT,22,34,,,
+FOUL,13,11,,,
 TECH,0,0,,,
 FLAG,0,0,,,
-LLEAD,3,16,,,
-PLEAD,8,83,,,
+LLEAD,10,10,,,
+PLEAD,28,68,,,
