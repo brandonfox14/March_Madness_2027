@@ -1,20 +1,20 @@
 ,,,,,
-,TEAM1,TEAM2,,MM,11
-Teams,Stanford,Saint Louis,,DD,25
+,TEAM1,TEAM2,,MM,12
+Teams,Stanford,Saint Louis,,DD,3
 Acronyms,STAN,SLU,,YYYY,2026
 Conference,ACC,A10,,,
 Coach,Kyle Smith,Josh Schertz,,,
-Location,"Palm Springs, CA","Palm Springs, CA",,,
-HAN,NEUTRAL,NEUTRAL,,ID,SLU-STAN-11-25
-ML,164,-198,,Location,"Palm Springs, CA"
-Spread,4.5,-4.5,,Home,Neutral
-OverUnder,152.5,152.5,,Favorite,SLU
-1H,33,36,,Line,-4.5
-2H,31,30,,OverUnder,152.5
-OT,NA,NA,,ML1,164
-TOTAL,64,66,,ML2,-198
-FGM,22,24,,1,Stanford
-FGA,62,53,,2,Saint Louis
+Location,ERROR,ERROR,,,
+HAN,NEUTRAL,NEUTRAL,,ID,SLU-STAN-12-3
+ML,ERROR,ERROR,,Location,ERROR
+Spread,,,,Home,ERROR
+OverUnder,ERROR,ERROR,,Favorite,ERROR
+1H,33,36,,Line,ERROR
+2H,31,30,,OverUnder,ERROR
+OT,NA,NA,,ML1,ERROR
+TOTAL,64,66,,ML2,ERROR
+FGM,22,24,,1,ERROR
+FGA,62,53,,2,ERROR
 3M,9,5,,,
 3A,29,23,,,
 FTM,11,13,,,

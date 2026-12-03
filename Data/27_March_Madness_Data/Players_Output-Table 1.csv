@@ -1,36 +1,36 @@
 GameID,TEAM,OPP,PLAYER,NUMBER,STARTER,MIN,PTS,FGM,FGA,FG3M,FG3A,FTM,FTA,REB,AST,TO,STL,BLKS,OREB,DREB,PF
-SLU-STAN-11-25,Stanford,Saint Louis,evan stinson,33,1,18,4,1,3,1,2,1,2,1,1,1,1,0,0,1,1
-SLU-STAN-11-25,Stanford,Saint Louis,nick townsend,41,1,37,7,3,9,1,3,0,2,7,7,3,2,1,2,5,3
-SLU-STAN-11-25,Stanford,Saint Louis,austin maurer,34,1,22,0,0,3,0,1,0,0,1,0,1,1,0,0,1,4
-SLU-STAN-11-25,Stanford,Saint Louis,aziz olajuwon,4,1,34,14,6,15,1,6,1,3,8,0,0,1,1,3,5,1
-SLU-STAN-11-25,Stanford,Saint Louis,julius price,5,1,35,31,9,16,5,11,8,8,5,0,1,1,0,1,4,0
-SLU-STAN-11-25,Stanford,Saint Louis,drew anderson,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-SLU-STAN-11-25,Stanford,Saint Louis,donavin young,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
-SLU-STAN-11-25,Stanford,Saint Louis,aidan cammann,52,0,17,3,1,4,0,0,1,2,4,1,0,2,1,2,2,2
-SLU-STAN-11-25,Stanford,Saint Louis,tallis toure,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
-SLU-STAN-11-25,Stanford,Saint Louis,elias obenyah,8,0,13,0,0,1,0,0,0,0,2,1,0,0,0,0,2,1
-SLU-STAN-11-25,Stanford,Saint Louis,isaiah rogers,21,0,10,2,1,3,0,1,0,0,1,0,0,0,1,0,1,0
-SLU-STAN-11-25,Stanford,Saint Louis,christian bliss,24,0,12,3,1,7,1,5,0,0,3,3,0,1,0,1,2,0
-SLU-STAN-11-25,Saint Louis,Stanford,sheek pearson,6,1,16,4,1,2,0,0,2,2,1,0,0,0,0,0,1,0
-SLU-STAN-11-25,Saint Louis,Stanford,ishan sharma,9,1,28,8,3,8,2,6,0,0,2,0,2,1,2,0,2,1
-SLU-STAN-11-25,Saint Louis,Stanford,amari mccottry,4,1,27,19,7,13,1,5,4,4,8,4,2,1,1,0,8,3
-SLU-STAN-11-25,Saint Louis,Stanford,quentin jones,1,1,30,6,2,4,0,1,2,2,5,2,1,0,2,2,3,4
-SLU-STAN-11-25,Saint Louis,Stanford,trey green,3,1,33,9,3,9,1,4,2,2,3,6,2,0,0,0,3,0
-SLU-STAN-11-25,Saint Louis,Stanford,jax kerr,15,0,24,9,4,9,1,5,0,2,1,1,2,0,4,1,0,0
-SLU-STAN-11-25,Saint Louis,Stanford,luke laczkowski,14,0,5,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0
-SLU-STAN-11-25,Saint Louis,Stanford,cam hutson,24,0,17,2,1,3,0,1,0,1,3,1,0,1,2,1,2,2
-SLU-STAN-11-25,Saint Louis,Stanford,kellen thames,0,0,20,9,3,5,0,1,3,4,6,2,1,0,0,1,5,1
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
-SLU-STAN-11-25,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,Stanford,Saint Louis,evan stinson,33,1,18,4,1,3,1,2,1,2,1,1,1,1,0,0,1,1
+SLU-STAN-12-3,Stanford,Saint Louis,nick townsend,41,1,37,7,3,9,1,3,0,2,7,7,3,2,1,2,5,3
+SLU-STAN-12-3,Stanford,Saint Louis,austin maurer,34,1,22,0,0,3,0,1,0,0,1,0,1,1,0,0,1,4
+SLU-STAN-12-3,Stanford,Saint Louis,aziz olajuwon,4,1,34,14,6,15,1,6,1,3,8,0,0,1,1,3,5,1
+SLU-STAN-12-3,Stanford,Saint Louis,julius price,5,1,35,31,9,16,5,11,8,8,5,0,1,1,0,1,4,0
+SLU-STAN-12-3,Stanford,Saint Louis,drew anderson,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SLU-STAN-12-3,Stanford,Saint Louis,donavin young,2,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+SLU-STAN-12-3,Stanford,Saint Louis,aidan cammann,52,0,17,3,1,4,0,0,1,2,4,1,0,2,1,2,2,2
+SLU-STAN-12-3,Stanford,Saint Louis,tallis toure,3,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+SLU-STAN-12-3,Stanford,Saint Louis,elias obenyah,8,0,13,0,0,1,0,0,0,0,2,1,0,0,0,0,2,1
+SLU-STAN-12-3,Stanford,Saint Louis,isaiah rogers,21,0,10,2,1,3,0,1,0,0,1,0,0,0,1,0,1,0
+SLU-STAN-12-3,Stanford,Saint Louis,christian bliss,24,0,12,3,1,7,1,5,0,0,3,3,0,1,0,1,2,0
+SLU-STAN-12-3,Saint Louis,Stanford,sheek pearson,6,1,16,4,1,2,0,0,2,2,1,0,0,0,0,0,1,0
+SLU-STAN-12-3,Saint Louis,Stanford,ishan sharma,9,1,28,8,3,8,2,6,0,0,2,0,2,1,2,0,2,1
+SLU-STAN-12-3,Saint Louis,Stanford,amari mccottry,4,1,27,19,7,13,1,5,4,4,8,4,2,1,1,0,8,3
+SLU-STAN-12-3,Saint Louis,Stanford,quentin jones,1,1,30,6,2,4,0,1,2,2,5,2,1,0,2,2,3,4
+SLU-STAN-12-3,Saint Louis,Stanford,trey green,3,1,33,9,3,9,1,4,2,2,3,6,2,0,0,0,3,0
+SLU-STAN-12-3,Saint Louis,Stanford,jax kerr,15,0,24,9,4,9,1,5,0,2,1,1,2,0,4,1,0,0
+SLU-STAN-12-3,Saint Louis,Stanford,luke laczkowski,14,0,5,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0
+SLU-STAN-12-3,Saint Louis,Stanford,cam hutson,24,0,17,2,1,3,0,1,0,1,3,1,0,1,2,1,2,2
+SLU-STAN-12-3,Saint Louis,Stanford,kellen thames,0,0,20,9,3,5,0,1,3,4,6,2,1,0,0,1,5,1
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
+SLU-STAN-12-3,,,,,,,,,,,,,,,,,,,,,
