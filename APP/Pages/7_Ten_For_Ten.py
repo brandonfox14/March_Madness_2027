@@ -25,7 +25,9 @@ TRACK_PATH = v.DATA / "TEN4TEN-Table 1.csv"
 CORRECT_FILES = ["Correct_Rate-Table 1.csv", "Correct_Rate.csv", "Correct_Rate-THE_TABLE.csv"]
 TARGET = 0.99
 MAX_ADJUST = 15.0
-MAX_PICKS = 10
+MIN_BUSY_PICKS = 10
+BUSY_GAME_THRESHOLD = 30
+MIN_QUIET_CONFIDENCE = 0.90
 # Guardrails for model uncertainty in the absence of independent backtests.
 MIN_MARGIN_SD = 16.0
 MIN_TOTAL_SD = 22.0
@@ -35,6 +37,9 @@ TRACK_COLUMNS = [
     "ModelProbability", "ModelProbability90", "ModelProbability95",
     "Line95", "Line90", "ProjectedPTS1", "ProjectedPTS2", "MarginSD",
     "TotalSD", "ValidationGames", "ModelVersion", "SnapshotDate",
+    "ExpertAgreement", "ConvictionIndex", "ConfidenceTier", "AllStatsSupport",
+    "CalibratedProbability", "ExpertBonus", "ValidationHitRate", "ValidationMarketGames",
+    "NeutralMargin", "Venue", "ScenarioMinChance",
 ]
 
 
@@ -212,10 +217,18 @@ def aggressive_line(kind, direction, reference, threshold, mm, sm, mt, st):
 
 
 def make_candidate(kind, direction, reference, fixture, acr, team, mm, sm, mt, st):
+    """Prefer a credible 99% line, otherwise return the safest permitted line.
+
+    Important: a fallback line is NOT misrepresented as a 99% line.
+    """
     line = aggressive_line(kind, direction, reference, TARGET, mm, sm, mt, st)
     if line is None:
-        return None
-    p = probability(kind, direction, np.nan if kind == "ML" else line, mm, sm, mt, st)
+        options = alt_lines(kind, direction, reference)
+        if not options:
+            return None
+        # For ML the only candidate is the original market.
+        line = max(options, key=lambda x: probability(kind, direction, x, mm, sm, mt, st))
+    p = probability(kind, direction, line, mm, sm, mt, st)
     line95 = aggressive_line(kind, direction, reference, 0.95, mm, sm, mt, st)
     line90 = aggressive_line(kind, direction, reference, 0.90, mm, sm, mt, st)
     if kind == "ML":
@@ -226,21 +239,128 @@ def make_candidate(kind, direction, reference, fixture, acr, team, mm, sm, mt, s
         pick = f"{'Over' if direction == 1 else 'Under'} {line:.1f}"
     return {"Pick": pick, "PickType": "MONEYLINE" if kind == "ML" else
             ("SPREAD" if kind == "SPREAD" else ("OVER" if direction == 1 else "UNDER")),
-            "SideAcronym": acr if kind != "TOTAL" else "",
-            "Line": line, "MarketReference": reference,
+            "SideAcronym": acr if kind != "TOTAL" else "", "Line": line,
+            "MarketReference": reference,
             "Adjustment": abs(line-reference) if kind != "ML" else 0.0,
             "ModelProbability": p,
-            "ModelProbability90": probability(kind, direction, np.nan if kind == "ML" else line90,
-                                              mm, sm, mt, st) if line90 is not None else np.nan,
-            "ModelProbability95": probability(kind, direction, np.nan if kind == "ML" else line95,
-                                              mm, sm, mt, st) if line95 is not None else np.nan,
+            "ModelProbability90": probability(kind, direction, line90, mm, sm, mt, st)
+                                  if line90 is not None else np.nan,
+            "ModelProbability95": probability(kind, direction, line95, mm, sm, mt, st)
+                                  if line95 is not None else np.nan,
             "Line90": (line90 if kind == "ML" else line_text(line90) if kind == "SPREAD" else
                        f"{'Over' if direction == 1 else 'Under'} {line90:.1f}") if line90 is not None else "Not within ±15",
             "Line95": (line95 if kind == "ML" else line_text(line95) if kind == "SPREAD" else
                        f"{'Over' if direction == 1 else 'Under'} {line95:.1f}") if line95 is not None else "Not within ±15"}
 
 
-def build_candidates(sources, day, confidence, only_90=False):
+def team_stat(catalog, acr, field, default=np.nan):
+    if acr not in catalog.index or field not in catalog.columns:
+        return default
+    x = numeric(catalog.loc[acr, field])
+    return float(x) if np.isfinite(x) else default
+
+
+def team_profile(catalog, acr):
+    wins = team_stat(catalog, acr, 'Win', 0)
+    losses = team_stat(catalog, acr, 'Loss', 0)
+    gp = max(1., wins+losses)
+    # All_Stats counting columns are season TOTALS; normalize to each game.
+    return {
+        'net': team_stat(catalog, acr, 'NET_EFF', 0),
+        'off': team_stat(catalog, acr, 'OFF_EFF', 100),
+        'def': team_stat(catalog, acr, 'DEF_EFF', 100),
+        'win': wins/gp if wins+losses else 0.5,
+        'pts': team_stat(catalog, acr, 'PTS', 70*gp)/gp,
+        'allowed': team_stat(catalog, acr, 'OPP_PTS', 70*gp)/gp,
+        'pace': team_stat(catalog, acr, 'EST_POSS', 70*gp)/gp,
+        'reb': team_stat(catalog, acr, 'REB_SHARE', .5),
+        'turn': team_stat(catalog, acr, 'TURN_RATE', .15),
+        'core': team_stat(catalog, acr, 'CORE_PTS_PERC', np.nan),
+        'gp': wins+losses,
+    }
+
+
+def expert_consensus(candidate, profile1, profile2, mm, mt, sm, st, neutral=False):
+    """Thirty *programmatic* perspectives; these are NOT thirty independent people.
+
+    Ten market/risk scenarios, ten statistical scenarios, ten basketball scenarios.
+    Agreement means the scenario rates the same pick >=90%, not a 90% forecast
+    accuracy estimate. No team-brand/name is an explanatory signal.
+    """
+    kind = candidate['PickType']
+    selected_line = numeric(candidate['Line'])
+    chosen = candidate['SideAcronym']
+    side = 1 if chosen == candidate['Team1Acronym'] else -1
+    sign = 1 if kind == 'OVER' else -1
+    # Derived from efficiency, win %, rebounding, turnover rates and scoring.
+    # Small sample teams are shrunk toward zero differential.
+    shrink = min(1., (profile1['gp'] + profile2['gp']) / 16.)
+    quality_margin = shrink * np.clip(
+        .22*(profile1['net']-profile2['net']) +
+        8*(profile1['win']-profile2['win']) +
+        3*(profile1['reb']-profile2['reb']) -
+        8*(profile1['turn']-profile2['turn']), -18, 18)
+    scoring_margin = .5 * ((profile1['pts']-profile2['allowed']) -
+                            (profile2['pts']-profile1['allowed']))
+    quality_total = .5*(profile1['pts'] + profile2['allowed']) + .5*(profile2['pts'] + profile1['allowed'])
+    # Scenarios vary modeled score, All_Stats blend, and tail conservatism.
+    scenarios = []
+    for i in range(10):  # Betting lens: progressively higher uncertainty
+        scenarios.append((mm, mt, sm*(1.0 + i*.045), st*(1.0 + i*.045)))
+    for i in range(10):  # Professor lens: model vs fundamentals / shrinkage
+        w = .15 + .065*i
+        scenarios.append(((1-w)*mm + w*quality_margin,
+                          (1-w)*mt + w*quality_total,
+                          sm*(1.1 + i*.025), st*(1.1 + i*.025)))
+    for i in range(10):  # Analyst lens: point trends and efficiency mix
+        w = .15 + i*.06
+        scenarios.append(((1-w)*mm + w*(.5*quality_margin+.5*scoring_margin),
+                          (1-w)*mt + w*quality_total,
+                          sm*(1.05 + i*.035), st*(1.05 + i*.035)))
+    results = []
+    for scen_mm, scen_mt, scen_sm, scen_st in scenarios:
+        direction = side if kind in ('MONEYLINE', 'SPREAD') else sign
+        group = 'ML' if kind == 'MONEYLINE' else 'SPREAD' if kind == 'SPREAD' else 'TOTAL'
+        q = probability(group, direction, selected_line, scen_mm, scen_sm, scen_mt, scen_st)
+        results.append(q)
+    agreement = sum(q >= .90 for q in results) / 30
+    # Conviction index is a selection heuristic, NOT an event probability.
+    # Agreement contributes up to +10 index points.
+    bonus = 10*agreement
+    index = min(110., max(0., 100*candidate['ModelProbability'] + bonus))
+    support = float(np.mean(results))
+    return {'ScenarioMinChance': round(float(min(results)), 5), 'ExpertAgreement': round(agreement, 4), 'ExpertBonus': round(bonus, 2),
+            'ConvictionIndex': round(index, 2), 'AllStatsSupport': round(support, 5)}
+
+
+def historical_market_reliability(kind, graded):
+    """Past pregame picks provide a conservative market-level calibration check."""
+    if graded is None or graded.empty:
+        return np.nan, 0
+    subs = graded.loc[(graded['PickType'].eq(kind)) & graded['Hit'].notna()]
+    if subs.empty:
+        return np.nan, 0
+    return float(subs['Hit'].mean()), len(subs)
+
+
+def calibrate_candidate(candidate, market_history):
+    """Avoid training from game outcomes that occurred on the prediction day."""
+    rate, count = historical_market_reliability(candidate['PickType'], market_history)
+    # Only shrink toward past hit rate after an initial meaningful sample.
+    # Weight historical results at most 30%, with 60-pick prior strength.
+    w = min(.30, count/(count+150)) if count >= 30 else 0.
+    adjusted = (1-w)*candidate['ModelProbability'] + w*rate if np.isfinite(rate) else candidate['ModelProbability']
+    candidate['CalibratedProbability'] = round(float(adjusted), 6)
+    candidate['ValidationHitRate'] = round(rate, 5) if np.isfinite(rate) else np.nan
+    candidate['ValidationMarketGames'] = count
+    candidate['ConfidenceTier'] = ('99% modeled target' if adjusted >= .99 else
+                                   '95–99% modeled' if adjusted >= .95 else
+                                   '90–95% modeled' if adjusted >= .90 else
+                                   'Below 90% modeled — forced on busy day')
+    return candidate
+
+
+def build_candidates(sources, day, confidence, market_history=None):
     """Use precisely the V3 date-filtered training and matchup score blend."""
     todays = game_rows(sources, day)
     if todays.empty:
@@ -297,6 +417,7 @@ def build_candidates(sources, day, confidence, only_90=False):
             if np.isfinite(total_line):
                 combos += [("TOTAL", 1, float(total_line), "", ""),
                            ("TOTAL", -1, float(total_line), "", "")]
+            profile1, profile2 = team_profile(catalog, a), team_profile(catalog, b)
             for kind, direction, ref, acr, team in combos:
                 candidate = make_candidate(kind, direction, ref, f, acr, team, mm, sm, mt, stot)
                 if candidate is None:
@@ -313,29 +434,59 @@ def build_candidates(sources, day, confidence, only_90=False):
                     "ProjectedPTS2": round(float(scores[1]), 2),
                     "MarginSD": round(sm, 2), "TotalSD": round(stot, 2),
                     "ValidationGames": int(confidence["n"]),
-                    "ModelVersion": "V3/Ten4Ten conservative normal v1",
+                    "ModelVersion": "V3/Ten4Ten consensus+calibration v2",
                     "SnapshotDate": day.strftime("%m/%d/%Y"),
                 })
+                candidate.update(expert_consensus(candidate, profile1, profile2, mm, mt, sm, stot))
+                candidate["NeutralMargin"] = round(float(np.clip(
+                    .22*(profile1["net"]-profile2["net"]) +
+                    8*(profile1["win"]-profile2["win"]), -25, 25)), 2)
+                candidate["Venue"] = clean(f.get("Location", ""))
+                calibrate_candidate(candidate, market_history)
                 items.append(candidate)
         except (ValueError, KeyError, TypeError, IndexError, FloatingPointError) as exc:
             failures.append(f"{gid}: {exc}")
     return pd.DataFrame(items), len(todays), failures
 
 
-def select_picks(candidates):
+def select_picks(candidates, scheduled_games):
+    """>=30 scheduled games => >=10 distinct games when 10 are forecastable.
+
+    Less than 30 games => no forced low-confidence picks. If unusually many
+    games clear the high threshold, include them all, not a hard 10 cap.
+    """
     if candidates.empty:
         return pd.DataFrame(columns=TRACK_COLUMNS)
     c = candidates.copy()
-    # Slightly favor less-adjusted lines on similarly high probabilities.
-    c["selection_score"] = c["ModelProbability"] - 0.0003*c["Adjustment"]
-    c = c.sort_values(["selection_score", "ModelProbability", "Adjustment"],
-                      ascending=[False, False, True], kind="stable")
-    c = c.drop_duplicates("GameID", keep="first").head(MAX_PICKS).copy()
-    c = c.drop(columns=["selection_score"])
+    # The +10 consensus bump is solely a confidence INDEX, never a probability.
+    c['selection_score'] = (c['ConvictionIndex'] +
+                            8*c['AllStatsSupport'] +
+                            3*c['CalibratedProbability'] -
+                            .025*c['Adjustment'])
+    c = c.sort_values(['selection_score', 'CalibratedProbability', 'Adjustment'],
+                      ascending=[False, False, True], kind='stable')
+    c = c.drop_duplicates('GameID', keep='first')
+    qualifying = c.loc[(c['CalibratedProbability'] >= TARGET) &
+                       (c['ExpertAgreement'] >= .5)].copy()
+    if scheduled_games >= BUSY_GAME_THRESHOLD:
+        # Include all truly compelling lines PLUS enough best remaining choices.
+        required = min(MIN_BUSY_PICKS, len(c))
+        if len(qualifying) < required:
+            addition = c.loc[~c['GameID'].isin(qualifying['GameID'])].head(required-len(qualifying))
+            picks = pd.concat([qualifying, addition], ignore_index=True)
+        else:
+            picks = qualifying
+    else:
+        # For smaller slates use only substantial, consensus-supported confidence.
+        picks = c.loc[(c['CalibratedProbability'] >= MIN_QUIET_CONFIDENCE) &
+                      (c['ExpertAgreement'] >= .30)].copy()
+    picks = picks.sort_values(['selection_score', 'CalibratedProbability'],
+                              ascending=[False,False], kind='stable')
+    picks = picks.drop(columns=['selection_score'])
     for name in TRACK_COLUMNS:
-        if name not in c:
-            c[name] = np.nan
-    return c[TRACK_COLUMNS].reset_index(drop=True)
+        if name not in picks:
+            picks[name] = np.nan
+    return picks[TRACK_COLUMNS].reset_index(drop=True)
 
 
 def existing_archive(df):
@@ -402,7 +553,7 @@ def wilson_lower(wins, total, z=1.96):
 
 # ----------------------- STREAMLIT INTERFACE -------------------------------
 st.title("March Metrics — Ten For Ten")
-st.caption("Conservative alternate-line candidates · up to 10 different games · saved results in TEN4TEN")
+st.caption("30 statistical perspectives · ten or more picks on slates of 30+ games · accountable pregame archives")
 st.warning("No sports bet is guaranteed. The displayed percentages are MODEL estimates, not "
            "verified 99% success probabilities. Alternate lines and their prices must be "
            "checked at a sportsbook. Never treat a simulated 99% as a promise.")
@@ -421,23 +572,34 @@ except (KeyError, ValueError, TypeError) as exc:
 actual = completed_game_map(sources.get("season"), day)
 calibration = archive_calibration(day, actual)
 old = existing_archive(safe_file(TRACK_PATH))
+# Grade *only* forecasts from past games; never let today's final scores enter selection.
+market_history = grade_archive(old, actual) if not old.empty else pd.DataFrame()
 with st.expander("Methodology and the 30-expert evaluation framework", expanded=False):
     st.markdown("""
-    **Three lenses, ten criteria each (a structured checklist, not 30 real people):**
+    **Three lenses, ten numerical scenarios each (30 simulated perspectives, not 30 real people):**
 
-    **Sports-betting lens:** price availability, vig, market baseline, maximum 15-point
-    adjustment, alternate-line liquidity, parlay correlation, effective sample size,
-    push rules, closing-line changes, and avoiding picks forced to fill ten slots.
+    **Betting/risk lens:** ten progressively stricter uncertainty assumptions,
+    with the original market as the reference and a hard 15-point alternate limit.
 
-    **Statistical lens:** pregame-only data, chronological validation, opponent adjustments,
-    coaching history, model uncertainty, residual errors, sample-size uncertainty,
-    probability calibration, multiple-comparison selection, and confidence intervals.
+    **Statistical lens:** ten blends between V3 score predictions and All_Stats
+    efficiency, win-rate, rebounding and turnover strength, with sample-size shrinkage.
 
-    **Basketball lens:** home advantage, opponent ability, efficiency, pace, rebounding,
-    turnovers, shooting mix, core players, coaching, overtime/tail outcomes, and schedule context.
+    **Basketball lens:** ten blends of V3 margin/total forecasts, All_Stats scoring
+    and opponent defense, and efficiency-based neutral-site estimates.
 
-    Every game uses the **same V3 blended score forecast** as Today's Games. A conservative
-    normal tail model is fitted over the forecast with an uncertainty floor of **16 points
+    Every game uses the **same V3 blended score forecast** as Today's Games, then
+    cross-checks its outcomes against season-long All_Stats team efficiency, win rates,
+    scoring, rebounds, turnovers, and adjusted uncertainty in 30 numerical scenarios.
+    The agreement fraction earns a **0 to +10 point bonus to an index**, not
+    a guaranteed increase in true win probability.
+
+    On slates of **30+ games**, the selector picks at least 10 distinct games if at
+    least ten can be modeled. If more than ten pass the 99%+consensus screen,
+    it includes all qualifying games. On smaller slates, no pick is forced.
+    Picks below 99% are explicitly labeled. Historical, saved TEN4TEN misses
+    are used to calibrate later picks by market after at least 30 graded bets.
+
+    A conservative normal tail model is fitted over the forecast with an uncertainty floor of **16 points
     for margins** and **22 points for totals**; out-of-sample saved forecast errors can
     increase those floors but cannot decrease them. Exact 99% confidence is not verified
     merely because a model outputs 0.99. Only one line per game can be selected.
@@ -459,36 +621,52 @@ if calibration["n"] < 30:
             "Uncertainty is intentionally conservative, and 99% accuracy is unverified. "
             "As archived forecasts accumulate, historical errors can increase the model's uncertainty.")
 
-st.subheader("Today's very-high-confidence candidates")
+st.subheader("Today's expert-ranked alternate lines")
 try:
     with st.spinner("Running V3 forecasts and evaluating alternate-line thresholds..."):
-        candidates, n_games, failures = build_candidates(sources, day, calibration)
+        candidates, n_games, failures = build_candidates(sources, day, calibration, market_history)
 except Exception as exc:
     st.error(f"Could not produce candidates: {exc}")
     st.stop()
 
-picks = select_picks(candidates)
+picks = select_picks(candidates, n_games)
 st.caption(f"{n_games} scheduled games · {0 if candidates.empty else candidates.GameID.nunique()} "
-           f"games with modeled ≥99% candidate lines · {len(picks)} selections "
-           f"(maximum {MAX_PICKS}, no forced picks).")
+           f"forecastable games · {len(picks)} selected · "
+           f"{int((picks.CalibratedProbability >= .99).sum()) if not picks.empty else 0} model-estimated ≥99%")
+if n_games >= BUSY_GAME_THRESHOLD and len(picks) < MIN_BUSY_PICKS:
+    st.error("The slate contains 30+ games but fewer than ten MATCHABLE, forecastable games. "
+             "Cannot responsibly invent predictions; check team acronyms, input CSVs, and V3 history.")
+elif n_games >= BUSY_GAME_THRESHOLD:
+    st.info("Busy-slate rule enabled: minimum ten different games. Lower-confidence fallback "
+            "picks are clearly labeled; ten picks does not mean ten statistically proven locks.")
 if failures:
     with st.expander(f"{len(failures)} matchup data notes"):
         st.write("\n".join(failures[:40]))
 
 if picks.empty:
-    st.info("No candidate met the conservative model's 99% threshold within the permitted "
-            "line-adjustment limits. No bets are recommended by this page today.")
+    st.info("No lines met the smaller-slate 90% modeled + consensus screen, or no games were forecastable.")
 else:
-    display = picks[["Pick", "Team1", "Team2", "ModelProbability", "Line95", "Line90",
+    display = picks[["Pick", "Team1", "Team2", "ModelProbability", "CalibratedProbability",
+                     "ExpertAgreement", "ConvictionIndex", "ScenarioMinChance", "ConfidenceTier", "Line95", "Line90",
                      "MarketReference", "Adjustment"]].copy()
     display["ModelProbability"] = display["ModelProbability"].map(lambda x: f"{x:.2%}")
-    display = display.rename(columns={"ModelProbability": "Estimated chance",
+    display["CalibratedProbability"] = display["CalibratedProbability"].map(lambda x: f"{x:.2%}")
+    display["ExpertAgreement"] = display["ExpertAgreement"].map(lambda x: f"{x:.0%}")
+    display["ScenarioMinChance"] = display["ScenarioMinChance"].map(lambda x: f"{x:.1%}")
+    display = display.rename(columns={"ModelProbability": "Raw model chance",
+                                      "CalibratedProbability": "Calibrated estimate",
+                                      "ExpertAgreement": "30-perspective agreement",
+                                      "ConvictionIndex": "Conviction index",
+                                      "ScenarioMinChance": "Worst-case scenario estimate",
+                                      "ConfidenceTier": "Evidence tier",
                                       "Line95": "95% modeled line", "Line90": "90% modeled line",
                                       "MarketReference": "Market line", "Adjustment": "Moved (pts)"})
     st.dataframe(display, hide_index=True, use_container_width=True)
-    st.caption("For spreads, 95%/90% reference values are signed handicaps for the same "
+    st.caption("The conviction index includes up to +10 consensus points. It is NOT a "
+               "percentage chance. A forced pick below 99% remains labeled below target. "
+               "For spreads, 95%/90% reference values are signed handicaps for the same "
                "team. For totals, Over/Under is written explicitly. ML has no alternate line.")
-    independent_joint = float(np.prod(picks["ModelProbability"].to_numpy(float)))
+    independent_joint = float(np.prod(picks["CalibratedProbability"].to_numpy(float)))
     st.metric("Naive modeled probability all legs win", f"{independent_joint:.2%}")
     st.caption("This product assumes independent legs and calibrated probabilities—neither "
                "is established. It is NOT a validated parlay probability. Selection also "
@@ -541,6 +719,31 @@ else:
                 "threshold yet. The page will keep reporting results without hiding misses.")
     st.dataframe(days.sort_index(ascending=False).reset_index(),
                  hide_index=True, use_container_width=True)
+    if not finals.empty:
+        by_market = finals.groupby('PickType', dropna=False).agg(
+            Graded=('Hit', 'count'), ActualHitRate=('Hit', 'mean'),
+            AverageModelProbability=('ModelProbability', 'mean')).reset_index()
+        by_market['OverconfidenceGap'] = (by_market['AverageModelProbability'] -
+                                           by_market['ActualHitRate'])
+        st.markdown('**Evidence check: outcomes vs forecast confidence by market**')
+        st.dataframe(by_market.style.format({
+            'ActualHitRate':'{:.1%}', 'AverageModelProbability':'{:.1%}',
+            'OverconfidenceGap':'{:+.1%}'}, na_rep='N/A'),
+            hide_index=True, use_container_width=True)
+        st.caption('Positive overconfidence gap means the model expected more wins than occurred. '
+                   'V3 learns uncertainty from past saved score errors; TEN4TEN also uses '
+                   'market-specific past hit rates after 30 graded picks in that market.')
+        if 'ExpertAgreement' in finals:
+            q = finals.copy()
+            q['ConsensusGroup'] = pd.cut(pd.to_numeric(q['ExpertAgreement'], errors='coerce'),
+                [-.001, .49, .79, 1.001], labels=['Under 50%', '50–79%', '80–100%'])
+            agreements = q.groupby('ConsensusGroup', observed=True).agg(
+                Graded=('Hit','count'), ActualHitRate=('Hit','mean'),
+                EstimatedHitRate=('CalibratedProbability','mean')).reset_index()
+            st.markdown('**Which confidence levels are actually working?**')
+            st.dataframe(agreements.style.format({
+                'ActualHitRate':'{:.1%}', 'EstimatedHitRate':'{:.1%}'}, na_rep='N/A'),
+                hide_index=True, use_container_width=True)
     detail = ["Date", "GameID", "Pick", "ModelProbability", "ProjectedPTS1",
               "ProjectedPTS2", "ActualPTS1", "ActualPTS2", "Result", "Hit"]
     st.dataframe(graded[detail], hide_index=True, use_container_width=True)
