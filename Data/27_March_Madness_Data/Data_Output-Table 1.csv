@@ -1,20 +1,20 @@
 ,,,,,
-,TEAM1,TEAM2,,MM,11
-Teams,Georgetown,UCLA,,DD,27
+,TEAM1,TEAM2,,MM,12
+Teams,Georgetown,UCLA,,DD,5
 Acronyms,GTWN,UCLA,,YYYY,2026
 Conference,Big East,Big Ten,,,
 Coach,Ed Cooley,Mick Cronin,,,
-Location,"San Diego, CA","San Diego, CA",,,
-HAN,NEUTRAL,NEUTRAL,,ID,GTWN-UCLA-11-27
-ML,270,-340,,Location,"San Diego, CA"
-Spread,7.5,-7.5,,Home,Neutral
-OverUnder,149.5,149.5,,Favorite,UCLA
-1H,24,31,,Line,-7.5
-2H,39,44,,OverUnder,149.5
-OT,NA,NA,,ML1,-340
-TOTAL,63,75,,ML2,270
-FGM,18,26,,1,UCLA
-FGA,52,64,,2,Georgetown
+Location,ERROR,ERROR,,,
+HAN,NEUTRAL,NEUTRAL,,ID,GTWN-UCLA-12-5
+ML,ERROR,ERROR,,Location,ERROR
+Spread,,,,Home,ERROR
+OverUnder,ERROR,ERROR,,Favorite,ERROR
+1H,24,31,,Line,ERROR
+2H,39,44,,OverUnder,ERROR
+OT,NA,NA,,ML1,ERROR
+TOTAL,63,75,,ML2,ERROR
+FGM,18,26,,1,ERROR
+FGA,52,64,,2,ERROR
 3M,9,7,,,
 3A,28,24,,,
 FTM,18,16,,,
